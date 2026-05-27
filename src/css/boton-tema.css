@@ -1,0 +1,114 @@
+/* Toggle switch: sol (inicio) -> luna (activo) - icono más grande */
+
+/* Contenedor */
+.container-boton-cambiar-tema {
+  width: 100%;
+  max-width: 100px; /* algo más ancho para que el icono grande no se choque */
+  padding: 0 8px;
+  box-sizing: border-box;
+  display: inline-block;
+}
+
+/* Variables por componente */
+.toggle-switch {
+  --track-width: 90px;       /* ancho total del track */
+  --track-height: 36px;      /* alto del track */
+  --track-padding: 6px;      /* espacio desde bordes hasta el knob */
+  --knob-size: calc(var(--track-height) - (var(--track-padding) * 2)); /* tamaño del knob */
+  --color-track-off: #e9eef2; /* track en modo claro (por defecto) */
+  --color-track-on: #28292c;  /* track en modo oscuro (checked) */
+  --color-knob-off: #ffffff;  /* knob claro (por defecto) */
+  --color-knob-on: #1e1e20;   /* knob oscuro cuando está checked */
+  --sun-fill: #FDB813;        /* color del sol */
+  --moon-fill: #ffffff;       /* color de la luna (sobre knob oscuro) */
+
+  display: inline-block;
+  width: var(--track-width);
+  height: var(--track-height);
+  position: relative;
+  box-sizing: content-box;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Input real ocupa todo, accesible */
+.toggle-switch .checkbox {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  z-index: 3;
+  cursor: pointer;
+}
+
+/* Track visual (pill) */
+.toggle-switch .slider {
+  position: absolute;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  border-radius: calc(var(--track-height) / 2);
+  background-color: var(--color-track-off);
+  transition: background-color 220ms ease;
+  box-sizing: border-box;
+  overflow: visible;
+  z-index: 1;
+}
+
+/* Knob circular con icono grande (usamos ::before) */
+.toggle-switch .slider::before {
+  content: "";
+  position: absolute;
+  left: var(--track-padding);      /* posición inicial (lado izquierdo) */
+  top: var(--track-padding);
+  width: var(--knob-size);
+  height: var(--knob-size);
+  border-radius: 50%;
+  background-color: var(--color-knob-off);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+  transition:
+    transform 260ms cubic-bezier(.2,.9,.3,1),
+    left 260ms ease,
+    background-color 220ms ease,
+    box-shadow 220ms ease;
+  pointer-events: none;
+
+  /* ICONO: Sol (SVG inline) — mayor tamaño usando background-size */
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%23FDB813' d='M6.76 4.84l-1.8-1.79L3.17 4.84l1.79 1.79 1.8-1.79zM1 13h3v-2H1v2zm10-9h2V1h-2v3zm7.03 1.05l1.79-1.79-1.79-1.79-1.79 1.79 1.79 1.79zM17 13v-2h-2v2h2zm-5 6a5 5 0 110-10 5 5 0 010 10zm4.24-2.84l1.8 1.79 1.79-1.79-1.79-1.79-1.8 1.79zM4.24 17.16l1.79 1.79 1.8-1.79-1.8-1.79-1.79 1.79zM12 21h2v-3h-2v3z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 72%; /* ICONO MÁS GRANDE */
+}
+
+/* Estado ON (checked): track oscuro, knob oscuro y mostrará la luna */
+.toggle-switch .checkbox:checked ~ .slider {
+  background-color: var(--color-track-on);
+}
+
+/* Mover knob al extremo derecho y cambiar icono a luna */
+.toggle-switch .checkbox:checked ~ .slider::before {
+  /* desplazamiento horizontal proporcional */
+  transform: translateX(calc(var(--track-width) - var(--knob-size) - (var(--track-padding) * 2)));
+  background-color: var(--color-knob-on);
+  box-shadow: 0 3px 8px rgba(0,0,0,0.26);
+
+  /* ICONO: Luna blanca (visible sobre knob oscuro) */
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%23ffffff' d='M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z'/></svg>");
+  background-size: 72%; /* mismo tamaño de icono */
+}
+
+/* Focus visible (accesible) */
+.toggle-switch .checkbox:focus + .slider,
+.toggle-switch .checkbox:focus-visible + .slider {
+  outline: 3px solid rgba(27,129,112,0.14);
+  outline-offset: 4px;
+}
+
+/* Motion reduce */
+@media (prefers-reduced-motion: reduce) {
+  .toggle-switch .slider,
+  .toggle-switch .slider::before {
+    transition: none;
+  }
+}

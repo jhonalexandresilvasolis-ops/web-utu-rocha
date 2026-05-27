@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-K6FZK27B');</script>
+    <!-- End Google Tag Manager -->
+    </script>
+    <link rel="stylesheet" href="./css/acordeon.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- PRIMER SCRIPT: Compatibilidad -->
+    <script src="js/core-utils.js" defer></script>
+    <script src="js/animations-core.js" defer></script>
+    <script src="js/visual-effects.js" defer></script>
+    <script src="js/particle-system.js" defer></script>
+    <script src="./js/compatibilidad-navegadores.js"></script>
+
+    <title>Momentos UTU</title>
+    <link rel="icon" href="img/icono.ico" type="image/x-icon">
+
+    <!-- CSS General -->
+    <link rel="stylesheet" href="./css/generales.css">
+    <link rel="stylesheet" href="./css/barra-de-buscada.css">
+    <link rel="stylesheet" href="./css/sidebar-navigation.css">
+    <link rel="stylesheet" href="./css/botones.css">
+    <link rel="stylesheet" href="./css/boton-tema.css">
+    <link rel="stylesheet" href="./css/pantalla-de-carga.css">
+    <link rel="stylesheet" href="./css/redes-sociales.css">
+
+    <!-- CSS Específico -->
+    <link rel="stylesheet" href="./css/momentos_utu.css">
+
+    <!-- CSS de Soporte -->
+    <link rel="stylesheet" href="./css/colores-temas.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <link rel="stylesheet" href="./css/accesibilidad.css">
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K6FZK27B" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <div id="preloader-placeholder"></div>
+    <div id="header-placeholder"></div>
+    <div id="theme-toggle-placeholder"></div>
+    <div id="arrow-button-placeholder"></div>
+
+    <main id="main-content" tabindex="-1">
+        <div class="gallery-hero">
+            <h1 class="gallery-title">Momentos UTU</h1>
+            <p class="gallery-subtitle">Capturando los mejores momentos de nuestra comunidad educativa</p>
+        </div>
+
+        <!-- Menú de filtros -->
+        <div class="filter-menu" id="filter-menu">
+            <div class="filter-container">
+                <h3 class="filter-title">Filtrar por categoría:</h3>
+                <div class="filter-buttons" id="filter-buttons">
+                    <!-- Los botones se generan dinámicamente -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal para vista ampliada -->
+        <div id="photo-modal" class="photo-modal" role="dialog" aria-labelledby="modal-title" aria-hidden="true">
+            <div class="modal-content">
+                <button class="modal-close" aria-label="Cerrar modal">&times;</button>
+                <button class="modal-nav modal-prev" aria-label="Imagen anterior">&#8249;</button>
+                <button class="modal-nav modal-next" aria-label="Imagen siguiente">&#8250;</button>
+                <div class="modal-media-container">
+                    <!-- El contenido multimedia se insertará aquí dinámicamente -->
+                </div>
+                <div class="modal-info">
+                    <h3 id="modal-title" class="modal-image-title"></h3>
+                    <p class="modal-image-description"></p>
+                </div>
+            </div>
+            <div class="modal-backdrop"></div>
+        </div>
+
+        <!-- Sección: Muestras de fin de año -->
+        <section class="gallery-section" data-category="muestras-fin-año">
+            <h2 class="section-title">Muestras de fin de año</h2>
+            <div class="gallery-grid" id="muestras-fin-año">
+                <!-- Las imágenes se generan dinámicamente -->
+            </div>
+        </section>
+
+        <!-- Sección: Actividades de la escuela -->
+        <section class="gallery-section" data-category="actividades-escuela">
+            <h2 class="section-title">Actividades de la escuela</h2>
+            <div class="gallery-grid" id="actividades-escuela">
+                <!-- Las imágenes se generan dinámicamente -->
+            </div>
+        </section>
+
+        <!-- Sección: Huerta UTU -->
+        <section class="gallery-section" data-category="huerta-utu">
+            <h2 class="section-title">Huerta UTU</h2>
+            <div class="gallery-grid" id="huerta-utu">
+                <!-- Las imágenes se generan dinámicamente -->
+            </div>
+        </section>
+
+        <!-- Sección: Actividades de los cursos -->
+        <section class="gallery-section" data-category="actividades-cursos">
+            <h2 class="section-title">Actividades de los cursos</h2>
+            <div class="gallery-grid" id="actividades-cursos">
+                <!-- Las imágenes se generan dinámicamente -->
+            </div>
+        </section>
+
+        <!-- Sección: Presentaciones -->
+        <section class="gallery-section" data-category="presentaciones">
+            <h2 class="section-title">Presentaciones</h2>
+            <div class="gallery-grid" id="presentaciones">
+                <!-- Las imágenes se generan dinámicamente -->
+            </div>
+        </section>
+
+        <!-- Sección: Proyectos de egreso -->
+        <section class="gallery-section" data-category="proyectos-egreso">
+            <h2 class="section-title">Proyectos de egreso</h2>
+            <div class="gallery-grid" id="proyectos-egreso">
+                <!-- Las imágenes se generan dinámicamente -->
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <!-- JavaScript Principal -->
+    <script src="js/header.js"></script>
+    <script src="js/footer.js"></script>
+    <script src="js/preloader.js"></script>
+    <script src="js/themeToggle.js"></script>
+    <script src="js/main.js"></script>
+    <script src="./js/errores.js"></script>
+
+    <!-- JavaScript Específico -->
+    <script src="./js/momentos_utu.js"></script>
+    <script src="./js/acordeon.js"></script>
+    <script src="./js/sidebar-navigation.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,1228 @@
+/* ================================================
+   VARIABLES CSS - TEMA DEPORTES NÁUTICOS
+================================================ */
+:root {
+    /* Colores Principales - Temática Náutica */
+    --primary-color: #0077be;
+    --secondary-color: #00a8cc;
+    --accent-color: #ff6b35;
+    --success-color: #2ecc71;
+    --warning-color: #f39c12;
+    --danger-color: #e74c3c;
+    
+    /* Colores de Fondo */
+    --bg-light: #f8fdff;
+    --bg-medium: #e3f2fd;
+    --bg-dark: #0d47a1;
+    --bg-darker: #01579b;
+    
+    /* Colores de Texto */
+    --text-light: #ffffff;
+    --text-dark: #263238;
+    --text-medium: #546e7a;
+    --text-muted: #78909c;
+    
+    /* Gradientes Náuticos */
+    --gradient-ocean: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    --gradient-sunset: linear-gradient(135deg, var(--accent-color) 0%, var(--warning-color) 100%);
+    --gradient-deep: linear-gradient(180deg, var(--bg-dark) 0%, var(--bg-darker) 100%);
+    --gradient-light: linear-gradient(180deg, var(--bg-light) 0%, var(--bg-medium) 100%);
+    
+    /* Efectos */
+    --shadow-light: 0 2px 10px rgba(0, 119, 190, 0.1);
+    --shadow-medium: 0 4px 20px rgba(0, 119, 190, 0.15);
+    --shadow-heavy: 0 8px 30px rgba(0, 119, 190, 0.2);
+    --shadow-floating: 0 10px 40px rgba(0, 119, 190, 0.25);
+    
+    /* Transiciones */
+    --transition-fast: 0.2s ease;
+    --transition-medium: 0.4s ease;
+    --transition-slow: 0.6s ease;
+    --transition-wave: 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Tema Oscuro - Modo Nocturno Marítimo */
+[data-bs-theme="oscuro"] {
+    --primary-color: #4fc3f7;
+    --secondary-color: #29b6f6;
+    --bg-light: #0a1929;
+    --bg-medium: #1a2332;
+    --bg-dark: #0d1421;
+    --bg-darker: #020408;
+    --text-light: #e1f5fe;
+    --text-dark: #e1f5fe;
+    --text-medium: #81d4fa;
+    --text-muted: #4fc3f7;
+    
+    --gradient-ocean: linear-gradient(135deg, var(--bg-darker) 0%, var(--primary-color) 100%);
+    --gradient-light: linear-gradient(180deg, var(--bg-dark) 0%, var(--bg-medium) 100%);
+    
+    /* Sombras adaptadas para modo oscuro */
+    --shadow-light: 0 2px 10px rgba(0, 0, 0, 0.5);
+    --shadow-medium: 0 4px 20px rgba(0, 0, 0, 0.6);
+    --shadow-heavy: 0 8px 30px rgba(0, 0, 0, 0.7);
+    --shadow-floating: 0 10px 40px rgba(0, 0, 0, 0.8);
+}
+
+/* ================================================
+   HERO SECTION - SECCIÓN PRINCIPAL
+================================================ */
+.hero-nautico {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: var(--gradient-ocean);
+}
+
+.hero-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+/* Animación de Ondas */
+.water-animation {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 200%;
+    height: 100px;
+    background: linear-gradient(90deg, 
+        transparent,
+        rgba(255, 255, 255, 0.1),
+        transparent,
+        rgba(255, 255, 255, 0.05),
+        transparent
+    );
+    border-radius: 50%;
+    animation: waveMotion 4s ease-in-out infinite;
+}
+
+.wave-1 {
+    animation-delay: 0s;
+    opacity: 0.3;
+}
+
+.wave-2 {
+    animation-delay: -2s;
+    opacity: 0.2;
+    height: 80px;
+}
+
+.wave-3 {
+    animation-delay: -1s;
+    opacity: 0.1;
+    height: 60px;
+}
+
+@keyframes waveMotion {
+    0%, 100% { transform: translateX(-50%) translateY(0px); }
+    50% { transform: translateX(-50%) translateY(-20px); }
+}
+
+/* Elementos Flotantes */
+.floating-elements {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.floating-elements > div {
+    position: absolute;
+    font-size: 2rem;
+    opacity: 0.6;
+    animation: float 6s ease-in-out infinite;
+}
+
+.sail-boat {
+    top: 20%;
+    left: 80%;
+    animation-delay: 0s;
+}
+
+.kayak {
+    top: 60%;
+    left: 15%;
+    animation-delay: -2s;
+}
+
+.compass {
+    top: 30%;
+    left: 10%;
+    animation-delay: -4s;
+}
+
+.anchor {
+    top: 70%;
+    right: 20%;
+    animation-delay: -1s;
+}
+
+.wave-icon {
+    top: 45%;
+    right: 10%;
+    animation-delay: -3s;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    25% { transform: translateY(-20px) rotate(5deg); }
+    75% { transform: translateY(-10px) rotate(-3deg); }
+}
+
+/* Contenido del Hero */
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 8vw, 4.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.title-highlight {
+    display: block;
+    color: var(--text-light);
+    opacity: 0.9;
+    font-size: 0.7em;
+}
+
+.title-main {
+    display: block;
+    color: var(--text-light);
+    text-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+    background: linear-gradient(135deg, #ffffff 0%, #e1f5fe 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.title-subtitle {
+    display: block;
+    color: var(--accent-color);
+    font-size: 0.6em;
+    font-weight: 600;
+    margin-top: 0.5rem;
+}
+
+.hero-description {
+    font-size: 1.2rem;
+    color: var(--text-light);
+    text-align: center;
+    margin-bottom: 2.5rem;
+    opacity: 0.95;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+    text-shadow: 0 1px 10px rgba(0, 0, 0, 0.2);
+}
+
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+/* ================================================
+   BOTONES NÁUTICOS
+================================================ */
+.btn-nautico {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all var(--transition-medium);
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--shadow-medium);
+}
+
+.btn-nautico::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left var(--transition-medium);
+}
+
+.btn-nautico:hover::before {
+    left: 100%;
+}
+
+.btn-primary {
+    background: var(--gradient-sunset);
+    color: var(--text-light);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-floating);
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.15);
+    color: var(--text-light);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.25);
+    border-color: rgba(255, 255, 255, 0.4);
+    transform: translateY(-2px);
+}
+
+/* ================================================
+   SECCIÓN PLAN DE ESTUDIOS
+================================================ */
+.plan-estudios {
+    padding: 6rem 0;
+    background: var(--gradient-light);
+    position: relative;
+}
+
+/* Fondo oscuro para plan de estudios en modo oscuro */
+[data-bs-theme="oscuro"] .plan-estudios {
+    background: var(--bg-dark) !important; /* Fondo oscuro en modo oscuro */
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.section-title {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+/* Títulos de sección en modo oscuro */
+[data-bs-theme="oscuro"] .section-title {
+    color: var(--text-dark) !important; /* #e1f5fe - texto claro */
+}
+
+.section-title .icon {
+    font-size: 1.2em;
+}
+
+.section-subtitle {
+    font-size: 1.2rem;
+    color: var(--text-medium);
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Subtítulos de sección en modo oscuro */
+[data-bs-theme="oscuro"] .section-subtitle {
+    color: var(--text-medium) !important; /* #81d4fa - azul claro */
+}
+
+.semester-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ================================================
+   TARJETAS DE SEMESTRE - MODO CLARO
+================================================ */
+.semester-card {
+    background: var(--text-light);
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: var(--shadow-light);
+    transition: all var(--transition-medium);
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(0, 119, 190, 0.1);
+}
+
+.semester-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: var(--gradient-ocean);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform var(--transition-medium);
+}
+
+.semester-card:hover::before {
+    transform: scaleX(1);
+}
+
+.semester-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-heavy);
+}
+
+.card-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.semester-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    opacity: 0.8;
+}
+
+.semester-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 0.5rem;
+}
+
+.semester-subtitle {
+    font-size: 1rem;
+    color: var(--primary-color);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.card-content {
+    margin-bottom: 2rem;
+}
+
+.semester-description {
+    color: var(--text-medium);
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+}
+
+.subjects-preview {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.subject-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--bg-medium);
+    color: var(--text-dark);
+    padding: 0.5rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    border: 1px solid rgba(0, 119, 190, 0.1);
+    transition: all var(--transition-fast);
+}
+
+.subject-tag:hover {
+    background: var(--primary-color);
+    color: var(--text-light);
+    transform: scale(1.05);
+}
+
+.card-footer {
+    text-align: center;
+}
+
+.btn-details {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: none;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 0.75rem 1.5rem;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: all var(--transition-fast);
+    cursor: pointer;
+}
+
+.btn-details:hover {
+    background: var(--primary-color);
+    color: var(--text-light);
+}
+
+.btn-details .arrow {
+    transition: transform var(--transition-fast);
+}
+
+.btn-details:hover .arrow {
+    transform: translateX(5px);
+}
+
+/* ================================================
+   TARJETAS - MODO OSCURO (SOLUCIÓN CRÍTICA)
+   Ratio de contraste WCAG AA: mínimo 4.5:1 para texto normal
+================================================ */
+
+/* Tarjetas de Semestre en Modo Oscuro */
+[data-bs-theme="oscuro"] .semester-card {
+    background: var(--bg-medium) !important; /* #1a2332 - fondo oscuro */
+    border-color: rgba(79, 195, 247, 0.2) !important;
+    box-shadow: var(--shadow-heavy) !important;
+}
+
+[data-bs-theme="oscuro"] .semester-card::before {
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+}
+
+/* Textos en tarjetas de semestre - modo oscuro */
+[data-bs-theme="oscuro"] .semester-title {
+    color: var(--text-dark) !important; /* #e1f5fe - texto claro */
+}
+
+[data-bs-theme="oscuro"] .semester-subtitle {
+    color: var(--primary-color) !important; /* #4fc3f7 - azul claro */
+}
+
+[data-bs-theme="oscuro"] .semester-description {
+    color: var(--text-medium) !important; /* #81d4fa - azul medio claro */
+}
+
+/* Tags de materias en modo oscuro */
+[data-bs-theme="oscuro"] .subject-tag {
+    background: rgba(79, 195, 247, 0.15) !important;
+    color: var(--text-dark) !important; /* #e1f5fe */
+    border-color: rgba(79, 195, 247, 0.3) !important;
+}
+
+[data-bs-theme="oscuro"] .subject-tag:hover {
+    background: var(--primary-color) !important;
+    color: var(--bg-darker) !important; /* Texto oscuro sobre fondo claro */
+    border-color: var(--primary-color) !important;
+}
+
+/* Botón de detalles en modo oscuro */
+[data-bs-theme="oscuro"] .btn-details {
+    border-color: var(--primary-color) !important;
+    color: var(--primary-color) !important;
+}
+
+[data-bs-theme="oscuro"] .btn-details:hover {
+    background: var(--primary-color) !important;
+    color: var(--bg-darker) !important;
+}
+
+/* ================================================
+   SECCIÓN ESPECIALIDADES
+================================================ */
+.especialidades {
+    padding: 6rem 0;
+    background: var(--text-light);
+}
+
+/* Fondo oscuro para la sección de especialidades en modo oscuro */
+[data-bs-theme="oscuro"] .especialidades {
+    background: var(--bg-light) !important; /* #0a1929 - fondo oscuro profundo */
+}
+
+.specialties-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.specialty-card {
+    background: var(--gradient-light);
+    border-radius: 20px;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    transition: all var(--transition-medium);
+    border: 2px solid transparent;
+    position: relative;
+    overflow: hidden;
+}
+
+.specialty-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--gradient-ocean);
+    opacity: 0;
+    transition: opacity var(--transition-medium);
+    z-index: 1;
+}
+
+.specialty-card:hover::before {
+    opacity: 0.05;
+}
+
+.specialty-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary-color);
+    box-shadow: var(--shadow-heavy);
+}
+
+.specialty-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    position: relative;
+    z-index: 2;
+}
+
+.specialty-card h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+    position: relative;
+    z-index: 2;
+}
+
+.specialty-card p {
+    color: var(--text-medium);
+    line-height: 1.6;
+    position: relative;
+    z-index: 2;
+}
+
+/* ================================================
+   TARJETAS DE ESPECIALIDAD - MODO OSCURO
+   Contraste optimizado: títulos #e1f5fe, texto #81d4fa sobre #1a2332
+================================================ */
+[data-bs-theme="oscuro"] .specialty-card {
+    background: var(--bg-medium) !important; /* #1a2332 */
+    border-color: rgba(79, 195, 247, 0.25) !important;
+    box-shadow: var(--shadow-medium) !important;
+}
+
+[data-bs-theme="oscuro"] .specialty-card::before {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    opacity: 0.08 !important;
+}
+
+[data-bs-theme="oscuro"] .specialty-card:hover {
+    border-color: var(--primary-color) !important;
+    box-shadow: var(--shadow-heavy) !important;
+    transform: translateY(-8px);
+}
+
+[data-bs-theme="oscuro"] .specialty-card:hover::before {
+    opacity: 0.12 !important;
+}
+
+/* Iconos de especialidades en modo oscuro */
+[data-bs-theme="oscuro"] .specialty-icon {
+    opacity: 0.9;
+    filter: brightness(1.2);
+}
+
+/* Títulos h3 dentro de tarjetas de especialidad */
+[data-bs-theme="oscuro"] .specialty-card h3 {
+    color: var(--text-dark) !important; /* #e1f5fe - 14.2:1 contraste */
+}
+
+/* Párrafos dentro de tarjetas de especialidad */
+[data-bs-theme="oscuro"] .specialty-card p {
+    color: var(--text-medium) !important; /* #81d4fa - 9.8:1 contraste */
+}
+
+/* ================================================
+   CALL TO ACTION
+================================================ */
+.cta-section {
+    padding: 6rem 0;
+    background: var(--gradient-deep);
+    position: relative;
+    overflow: hidden;
+}
+
+.cta-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.cta-waves {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 150px;
+}
+
+.cta-wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 200%;
+    height: 80px;
+    background: linear-gradient(90deg,
+        transparent,
+        rgba(255, 255, 255, 0.05),
+        transparent,
+        rgba(255, 255, 255, 0.03),
+        transparent
+    );
+    border-radius: 50%;
+    animation: ctaWave 5s linear infinite;
+}
+
+.cta-wave:nth-child(2) {
+    animation-delay: -2.5s;
+    height: 60px;
+    opacity: 0.7;
+}
+
+@keyframes ctaWave {
+    0% { transform: translateX(-50%) rotate(0deg); }
+    100% { transform: translateX(-50%) rotate(360deg); }
+}
+
+.cta-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.cta-title {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 800;
+    color: var(--text-light);
+    margin-bottom: 1.5rem;
+    text-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+}
+
+.cta-description {
+    font-size: 1.3rem;
+    color: var(--text-light);
+    margin-bottom: 3rem;
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+.cta-actions {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.btn-cta-primary {
+    background: var(--gradient-sunset);
+    color: var(--text-light);
+    font-size: 1.2rem;
+    padding: 1.2rem 2.5rem;
+}
+
+.btn-cta-primary:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 50px rgba(255, 107, 53, 0.4);
+}
+
+.btn-cta-secondary {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--text-light);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(15px);
+    font-size: 1.2rem;
+    padding: 1.2rem 2.5rem;
+}
+
+.btn-cta-secondary:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* ================================================
+   ANIMACIONES ESPECIALES
+================================================ */
+.semester-card.animate-in {
+    animation: slideInUp 0.6s ease forwards;
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.specialty-card.animate-in {
+    animation: fadeInScale 0.5s ease forwards;
+}
+
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.celebration-effect {
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+}
+
+.celebration-particle {
+    position: absolute;
+    font-size: 1.5rem;
+    animation: celebrate 2s ease-out forwards;
+}
+
+@keyframes celebrate {
+    0% {
+        opacity: 1;
+        transform: scale(0) rotate(0deg);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.2) rotate(180deg);
+    }
+    100% {
+        opacity: 0;
+        transform: scale(0.8) rotate(360deg) translateY(-100px);
+    }
+}
+
+/* ================================================
+   RESPONSIVE DESIGN
+================================================ */
+@media (max-width: 768px) {
+    .hero-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .btn-nautico {
+        width: 100%;
+        max-width: 300px;
+        justify-content: center;
+    }
+    
+    .semester-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .specialties-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    .cta-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .btn-cta-primary,
+    .btn-cta-secondary {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .floating-elements > div {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-nautico {
+        min-height: 80vh;
+    }
+    
+    .hero-description {
+        font-size: 1rem;
+    }
+    
+    .semester-card {
+        padding: 1.5rem;
+    }
+    
+    .specialty-card {
+        padding: 1.5rem 1rem;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .section-subtitle {
+        font-size: 1rem;
+    }
+}
+
+/* ================================================
+   ACCESIBILIDAD
+================================================ */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    
+    .wave,
+    .floating-elements > div,
+    .cta-wave {
+        animation: none;
+    }
+}
+
+/* Focus styles para navegación por teclado */
+.btn-nautico:focus,
+.btn-details:focus {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
+/* Alto contraste para mejor legibilidad */
+@media (prefers-contrast: high) {
+    .semester-card,
+    .specialty-card {
+        border-width: 2px;
+        border-style: solid;
+    }
+    
+    .subject-tag {
+        border-width: 2px;
+    }
+}
+
+/* ================================================
+   UTILIDADES
+================================================ */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.mb-0 { margin-bottom: 0; }
+.mb-1 { margin-bottom: 1rem; }
+.mb-2 { margin-bottom: 2rem; }
+.mb-3 { margin-bottom: 3rem; }
+
+.mt-0 { margin-top: 0; }
+.mt-1 { margin-top: 1rem; }
+.mt-2 { margin-top: 2rem; }
+.mt-3 { margin-top: 3rem; }
+
+.loading {
+    opacity: 0.7;
+    pointer-events: none;
+    filter: grayscale(50%);
+}
+/* ================================================
+   ESTILOS DE IMPRESIÓN - DEPORTES NÁUTICOS
+================================================ */
+@media print {
+    /* Reseteo general para impresión */
+    * {
+        background: white !important;
+        color: black !important;
+        box-shadow: none !important;
+        text-shadow: none !important;
+    }
+    
+    /* Ocultar elementos innecesarios */
+    #preloader-placeholder,
+    #header-placeholder,
+    #theme-toggle-placeholder,
+    #arrow-button-placeholder,
+    #footer-placeholder,
+    .hero-background,
+    .water-animation,
+    .floating-elements,
+    .cta-background,
+    .cta-waves,
+    .btn-nautico,
+    .btn-details,
+    .btn-cta-primary,
+    .btn-cta-secondary,
+    .hero-actions,
+    .cta-actions,
+    button {
+        display: none !important;
+    }
+    
+    /* Configuración de página */
+    @page {
+        margin: 2cm;
+        size: A4 portrait;
+    }
+    
+    body {
+        font-size: 12pt;
+        line-height: 1.5;
+        color: black;
+        background: white;
+    }
+    
+    /* Hero Section - Simplificado */
+    .hero-nautico {
+        min-height: auto;
+        padding: 2cm 0 1cm 0;
+        background: white !important;
+        page-break-after: avoid;
+    }
+    
+    .hero-content {
+        width: 100%;
+    }
+    
+    .hero-title {
+        font-size: 24pt;
+        color: black !important;
+        margin-bottom: 0.5cm;
+        text-align: center;
+    }
+    
+    .title-highlight,
+    .title-main,
+    .title-subtitle {
+        color: black !important;
+        background: none !important;
+        -webkit-text-fill-color: initial !important;
+    }
+    
+    .hero-description {
+        font-size: 12pt;
+        color: black !important;
+        margin-bottom: 1cm;
+        text-align: center;
+        opacity: 1 !important;
+    }
+    
+    /* Secciones principales */
+    .plan-estudios,
+    .especialidades,
+    .cta-section {
+        padding: 1cm 0;
+        background: white !important;
+    }
+    
+    .container {
+        max-width: 100%;
+        padding: 0;
+    }
+    
+    /* Títulos de sección */
+    .section-header {
+        margin-bottom: 1cm;
+        page-break-after: avoid;
+    }
+    
+    .section-title {
+        font-size: 18pt;
+        color: black !important;
+        margin-bottom: 0.3cm;
+        border-bottom: 2pt solid black;
+        padding-bottom: 0.2cm;
+    }
+    
+    .section-title .icon {
+        display: none;
+    }
+    
+    .section-subtitle {
+        font-size: 11pt;
+        color: #333 !important;
+    }
+    
+    /* Tarjetas de Semestre */
+    .semester-grid {
+        display: block;
+    }
+    
+    .semester-card {
+        background: white !important;
+        border: 2pt solid black !important;
+        border-radius: 0;
+        padding: 0.5cm;
+        margin-bottom: 0.5cm;
+        page-break-inside: avoid;
+    }
+    
+    .semester-card::before {
+        display: none;
+    }
+    
+    .card-header {
+        margin-bottom: 0.3cm;
+        text-align: left;
+    }
+    
+    .semester-icon {
+        display: none;
+    }
+    
+    .semester-title {
+        font-size: 14pt;
+        font-weight: bold;
+        color: black !important;
+        margin-bottom: 0.2cm;
+    }
+    
+    .semester-subtitle {
+        font-size: 10pt;
+        color: #333 !important;
+        text-transform: uppercase;
+    }
+    
+    .semester-description {
+        font-size: 11pt;
+        color: black !important;
+        line-height: 1.5;
+        margin-bottom: 0.3cm;
+    }
+    
+    .subjects-preview {
+        display: block;
+    }
+    
+    .subject-tag {
+        display: inline-block;
+        background: white !important;
+        color: black !important;
+        border: 1pt solid black !important;
+        padding: 0.1cm 0.2cm;
+        margin: 0.1cm 0.2cm 0.1cm 0;
+        font-size: 9pt;
+    }
+    
+    .card-footer {
+        display: none;
+    }
+    
+    /* Tarjetas de Especialidades */
+    .specialties-grid {
+        display: block;
+    }
+    
+    .specialty-card {
+        background: white !important;
+        border: 1pt solid black !important;
+        border-radius: 0;
+        padding: 0.4cm;
+        margin-bottom: 0.4cm;
+        page-break-inside: avoid;
+    }
+    
+    .specialty-card::before {
+        display: none;
+    }
+    
+    .specialty-icon {
+        display: none;
+    }
+    
+    .specialty-card h3 {
+        font-size: 12pt;
+        font-weight: bold;
+        color: black !important;
+        margin-bottom: 0.2cm;
+    }
+    
+    .specialty-card p {
+        font-size: 10pt;
+        color: black !important;
+        line-height: 1.4;
+    }
+    
+    /* Call to Action - Simplificado */
+    .cta-content {
+        text-align: center;
+    }
+    
+    .cta-title {
+        font-size: 16pt;
+        color: black !important;
+        margin-bottom: 0.3cm;
+    }
+    
+    .cta-description {
+        font-size: 11pt;
+        color: black !important;
+        margin-bottom: 0.5cm;
+        opacity: 1 !important;
+    }
+    
+    /* Evitar saltos de página inapropiados */
+    h1, h2, h3, h4, h5, h6 {
+        page-break-after: avoid;
+        page-break-inside: avoid;
+    }
+    
+    /* Asegurar que los enlaces sean visibles */
+    a {
+        color: black !important;
+        text-decoration: underline;
+    }
+    
+    /* Optimización de imágenes (si las hubiera) */
+    img {
+        max-width: 100% !important;
+        page-break-inside: avoid;
+    }
+}

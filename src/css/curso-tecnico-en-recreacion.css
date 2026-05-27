@@ -1,0 +1,896 @@
+/* Variables CSS para Técnico en Recreación */
+:root {
+  /* Colores principales */
+  --primary-color: #FF6B35;
+  --secondary-color: #F7931E;
+  --accent-color: #32CD32;
+  --highlight-color: #FF1493;
+  
+  /* Colores complementarios */
+  --warm-orange: #FF8C42;
+  --bright-yellow: #FFD23F;
+  --lime-green: #7CB342;
+  --sky-blue: #29B6F6;
+  --vibrant-red: #E53935;
+  --fun-purple: #AB47BC;
+  
+  /* Fondos */
+  --bg-light: #FFF8F0;
+  --bg-gradient: linear-gradient(135deg, #FF6B35 0%, #F7931E 25%, #32CD32 50%, #29B6F6 75%, #FF1493 100%);
+  --card-bg: rgba(255, 255, 255, 0.95);
+  --card-shadow: 0 8px 32px rgba(255, 107, 53, 0.15);
+  
+  /* Textos */
+  --text-dark: #2E2E2E;
+  --text-light: #FFFFFF;
+  --text-muted: #666666;
+  
+  /* Efectos */
+  --border-radius: 16px;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --shadow-hover: 0 12px 48px rgba(255, 107, 53, 0.25);
+}
+
+/* Tema oscuro */
+[data-bs-theme="oscuro"] {
+  --bg-light: #1A1A1A;
+  --card-bg: rgba(42, 42, 42, 0.95);
+  --text-dark: #FFFFFF;
+  --text-muted: #CCCCCC;
+  --card-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  --shadow-hover: 0 12px 48px rgba(255, 107, 53, 0.4);
+}
+
+/* Fondo animado */
+.animated-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background: var(--bg-light);
+  overflow: hidden;
+}
+
+.floating-element {
+  position: absolute;
+  font-size: 2rem;
+  animation: float 8s ease-in-out infinite;
+  opacity: 0.1;
+  pointer-events: none;
+}
+
+.floating-element:nth-child(1) { top: 10%; left: 10%; animation-delay: 0s; }
+.floating-element:nth-child(2) { top: 20%; right: 15%; animation-delay: 1s; }
+.floating-element:nth-child(3) { top: 60%; left: 8%; animation-delay: 2s; }
+.floating-element:nth-child(4) { top: 70%; right: 20%; animation-delay: 3s; }
+.floating-element:nth-child(5) { top: 40%; left: 75%; animation-delay: 4s; }
+.floating-element:nth-child(6) { top: 80%; left: 60%; animation-delay: 5s; }
+.floating-element:nth-child(7) { top: 15%; left: 50%; animation-delay: 6s; }
+.floating-element:nth-child(8) { top: 85%; right: 10%; animation-delay: 7s; }
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); opacity: 0.1; }
+  25% { transform: translateY(-20px) rotate(90deg); opacity: 0.2; }
+  50% { transform: translateY(-40px) rotate(180deg); opacity: 0.15; }
+  75% { transform: translateY(-20px) rotate(270deg); opacity: 0.2; }
+}
+
+/* Layout principal */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Hero Section */
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  background: var(--bg-gradient);
+  color: var(--text-light);
+  overflow: hidden;
+}
+
+.hero-section .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  z-index: 2;
+}
+
+.hero-title {
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 900;
+  line-height: 0.9;
+  margin-bottom: 1.5rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.title-main {
+  display: block;
+  background: linear-gradient(45deg, #FFFFFF, #FFD23F);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.title-sub {
+  display: block;
+  font-size: 0.6em;
+  color: var(--bright-yellow);
+  margin-top: 0.5rem;
+}
+
+.hero-description {
+  font-size: 1.3rem;
+  margin-bottom: 2.5rem;
+  line-height: 1.6;
+  opacity: 0.95;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Escena visual del hero */
+.hero-visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 400px;
+}
+
+.recreation-scene {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.scene-element {
+  position: absolute;
+  font-size: 3rem;
+  animation: orbit 6s linear infinite;
+}
+
+.scene-element:nth-child(1) { animation-delay: 0s; }
+.scene-element:nth-child(2) { animation-delay: 1.5s; }
+.scene-element:nth-child(3) { animation-delay: 3s; }
+.scene-element:nth-child(4) { animation-delay: 4.5s; }
+
+@keyframes orbit {
+  0% { transform: rotate(0deg) translateX(120px) rotate(0deg); }
+  100% { transform: rotate(360deg) translateX(120px) rotate(-360deg); }
+}
+
+/* Botones temáticos */
+.btn {
+  padding: 15px 30px;
+  border-radius: var(--border-radius);
+  font-weight: 700;
+  font-size: 1.1rem;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary-color), var(--highlight-color));
+  color: var(--text-light);
+  box-shadow: var(--card-shadow);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--text-light);
+  border: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--bright-yellow);
+}
+
+.btn-lg {
+  padding: 20px 40px;
+  font-size: 1.3rem;
+}
+
+/* Secciones */
+section {
+  padding: 80px 0;
+}
+
+.section-title {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: var(--text-dark);
+  font-weight: 800;
+  background: var(--bg-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Benefits Section */
+.benefits-section {
+  background: var(--bg-light);
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.benefit-card {
+  background: var(--card-bg);
+  padding: 2.5rem;
+  border-radius: var(--border-radius);
+  text-align: center;
+  box-shadow: var(--card-shadow);
+  transition: var(--transition);
+  border: 3px solid transparent;
+}
+
+.benefit-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--primary-color);
+}
+
+.benefit-icon {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  display: block;
+}
+
+.benefit-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--text-dark);
+  font-weight: 700;
+}
+
+.benefit-card p {
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+/* Curriculum Section */
+.curriculum-section {
+  background: linear-gradient(135deg, rgba(255, 107, 53, 0.05), rgba(50, 205, 50, 0.05));
+}
+
+.year-card {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  margin-bottom: 2rem;
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+  transition: var(--transition);
+}
+
+.year-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.year-header {
+  background: var(--bg-gradient);
+  color: var(--text-light);
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.year-number {
+  font-size: 3rem;
+  font-weight: 900;
+  background: rgba(255, 255, 255, 0.2);
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.year-header h3 {
+  font-size: 1.8rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+.year-content {
+  padding: 2.5rem;
+}
+
+.year-description {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--text-dark);
+  margin-bottom: 2rem;
+}
+
+.subjects-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.subject-tag {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: var(--text-light);
+  padding: 0.6rem 1.2rem;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: var(--transition);
+}
+
+.subject-tag:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+}
+
+/* Skills Section */
+.skills-section {
+  background: var(--bg-light);
+}
+
+.skills-infographic {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.skill-item {
+  text-align: center;
+  padding: 2rem;
+}
+
+.skill-icon {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: var(--bg-gradient);
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  transition: var(--transition);
+}
+
+.skill-item:hover .skill-icon {
+  transform: scale(1.1) rotate(360deg);
+}
+
+.skill-item h4 {
+  font-size: 1.4rem;
+  margin-bottom: 0.8rem;
+  color: var(--text-dark);
+  font-weight: 700;
+}
+
+.skill-item p {
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* Final CTA */
+.final-cta {
+  background: var(--bg-gradient);
+  color: var(--text-light);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  font-weight: 800;
+}
+
+.cta-content p {
+  font-size: 1.3rem;
+  margin-bottom: 2.5rem;
+  opacity: 0.9;
+}
+
+.celebration-particles {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.particle {
+  position: absolute;
+  font-size: 2rem;
+  animation: celebrate 4s ease-in-out infinite;
+  opacity: 0.7;
+}
+
+.particle:nth-child(1) { top: 20%; left: 10%; animation-delay: 0s; }
+.particle:nth-child(2) { top: 60%; right: 15%; animation-delay: 1s; }
+.particle:nth-child(3) { top: 40%; left: 80%; animation-delay: 2s; }
+.particle:nth-child(4) { top: 80%; right: 70%; animation-delay: 3s; }
+
+@keyframes celebrate {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  50% { transform: translateY(-30px) scale(1.2); }
+}
+
+/* Animaciones de entrada */
+[data-animation] {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-animation].animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+[data-animation="slide-up"].animate {
+  transform: translateY(0);
+}
+
+[data-animation="fade-in"].animate {
+  transform: translateY(0);
+}
+
+[data-animation="bounce-in"].animate {
+  animation: bounceIn 1s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+@keyframes bounceIn {
+  0% { transform: scale(0.3) translateY(30px); opacity: 0; }
+  50% { transform: scale(1.05) translateY(-10px); }
+  70% { transform: scale(0.9) translateY(0); }
+  100% { transform: scale(1) translateY(0); opacity: 1; }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-section .container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+  
+  .hero-buttons {
+    justify-content: center;
+  }
+  
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .year-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+  
+  .skills-infographic {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+  
+  .section-title {
+    font-size: 2.2rem;
+  }
+  
+  .hero-title {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+  }
+}
+
+@media (max-width: 480px) {
+  section {
+    padding: 60px 0;
+  }
+  
+  .container {
+    padding: 0 15px;
+  }
+  
+  .benefit-card,
+  .year-content {
+    padding: 1.5rem;
+  }
+  
+  .btn {
+    padding: 12px 24px;
+    font-size: 1rem;
+  }
+  
+  .btn-lg {
+    padding: 16px 32px;
+    font-size: 1.1rem;
+  }
+}
+
+/* Mejoras de accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  .floating-element,
+  .scene-element,
+  .particle {
+    animation: none;
+  }
+}
+
+/* Focus states para accesibilidad */
+.btn:focus,
+.benefit-card:focus,
+.year-card:focus {
+  outline: 3px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+/* Estados hover adicionales */
+.subject-tag:focus {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 2px;
+}
+
+/* Mejoras de contraste en tema oscuro */
+[data-bs-theme="oscuro"] .benefit-card,
+[data-bs-theme="oscuro"] .year-card {
+  background: rgba(60, 60, 60, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+[data-bs-theme="oscuro"] .year-description,
+[data-bs-theme="oscuro"] .benefit-card p {
+  color: #E0E0E0;
+}
+
+/* Efectos adicionales para elementos interactivos */
+.hero-visual:hover .recreation-scene {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+.final-cta:hover .celebration-particles .particle {
+  animation-duration: 2s;
+}
+
+/* Gradientes adicionales para variedad */
+.benefit-card:nth-child(1) .benefit-icon { background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); }
+.benefit-card:nth-child(2) .benefit-icon { background: linear-gradient(135deg, var(--accent-color), var(--sky-blue)); }
+.benefit-card:nth-child(3) .benefit-icon { background: linear-gradient(135deg, var(--highlight-color), var(--fun-purple)); }
+.benefit-card:nth-child(4) .benefit-icon { background: linear-gradient(135deg, var(--bright-yellow), var(--warm-orange)); }
+
+.skill-item:nth-child(1) .skill-icon { background: linear-gradient(135deg, var(--vibrant-red), var(--primary-color)); }
+.skill-item:nth-child(2) .skill-icon { background: linear-gradient(135deg, var(--lime-green), var(--accent-color)); }
+.skill-item:nth-child(3) .skill-icon { background: linear-gradient(135deg, var(--sky-blue), var(--fun-purple)); }
+.skill-item:nth-child(4) .skill-icon { background: linear-gradient(135deg, var(--warm-orange), var(--bright-yellow)); }
+/* ============================================
+   ESTILOS DE IMPRESIÓN - TÉCNICO EN RECREACIÓN
+   ============================================ */
+
+@media print {
+  /* RESET GENERAL - Eliminar efectos visuales */
+  * {
+    background: transparent !important;
+    color: #000 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+
+  /* OCULTAR ELEMENTOS DE NAVEGACIÓN E INTERACTIVOS */
+  #header-placeholder,
+  #footer-placeholder,
+  #theme-toggle-placeholder,
+  #arrow-button-placeholder,
+  #preloader-placeholder,
+  .animated-background,
+  .floating-element,
+  .hero-buttons,
+  .btn,
+  .celebration-particles,
+  .particle,
+  nav,
+  header,
+  footer,
+  aside,
+  .sidebar,
+  button {
+    display: none !important;
+  }
+
+  /* CONFIGURACIÓN DE PÁGINA */
+  @page {
+    margin: 2cm;
+    size: A4 portrait;
+  }
+
+  /* BODY Y CONTENEDOR PRINCIPAL */
+  body {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 12pt;
+    line-height: 1.6;
+    color: #000;
+    background: #fff;
+    margin: 0;
+    padding: 0;
+  }
+
+  main {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* HERO SECTION */
+  .hero-section {
+    min-height: auto;
+    background: #fff !important;
+    color: #000 !important;
+    padding: 20pt 0;
+    page-break-after: avoid;
+  }
+
+  .hero-section .container {
+    display: block;
+    grid-template-columns: none;
+  }
+
+  .hero-visual,
+  .recreation-scene,
+  .scene-element {
+    display: none !important;
+  }
+
+  .hero-title {
+    font-size: 24pt;
+    font-weight: bold;
+    margin-bottom: 12pt;
+    text-shadow: none;
+    color: #000 !important;
+    background: none !important;
+    -webkit-text-fill-color: #000 !important;
+  }
+
+  .title-main,
+  .title-sub {
+    display: block;
+    color: #000 !important;
+    background: none !important;
+    -webkit-text-fill-color: #000 !important;
+  }
+
+  .title-sub {
+    font-size: 14pt;
+    margin-top: 6pt;
+  }
+
+  .hero-description {
+    font-size: 12pt;
+    margin-bottom: 16pt;
+    color: #000;
+  }
+
+  /* TÍTULOS DE SECCIÓN */
+  .section-title {
+    font-size: 18pt;
+    font-weight: bold;
+    margin-bottom: 12pt;
+    margin-top: 16pt;
+    color: #000 !important;
+    text-align: left;
+    background: none !important;
+    -webkit-text-fill-color: #000 !important;
+    page-break-after: avoid;
+  }
+
+  /* SECCIONES */
+  section {
+    padding: 12pt 0;
+    page-break-inside: avoid;
+  }
+
+  /* TARJETAS DE BENEFICIOS */
+  .benefits-section,
+  .skills-section,
+  .curriculum-section {
+    background: #fff !important;
+  }
+
+  .benefits-grid,
+  .skills-infographic {
+    display: block;
+  }
+
+  .benefit-card,
+  .skill-item {
+    background: #fff !important;
+    border: 1px solid #ccc;
+    padding: 10pt;
+    margin-bottom: 10pt;
+    page-break-inside: avoid;
+  }
+
+  .benefit-icon,
+  .skill-icon {
+    font-size: 16pt;
+    margin-bottom: 6pt;
+    background: none !important;
+    display: inline-block;
+  }
+
+  .benefit-card h3,
+  .skill-item h4 {
+    font-size: 14pt;
+    font-weight: bold;
+    margin-bottom: 6pt;
+    color: #000;
+  }
+
+  .benefit-card p,
+  .skill-item p {
+    font-size: 11pt;
+    color: #333;
+    line-height: 1.5;
+  }
+
+  /* PLAN DE ESTUDIOS */
+  .year-card {
+    background: #fff !important;
+    border: 2px solid #000;
+    margin-bottom: 16pt;
+    page-break-inside: avoid;
+  }
+
+  .year-header {
+    background: #f0f0f0 !important;
+    color: #000 !important;
+    padding: 10pt;
+    border-bottom: 1px solid #000;
+    display: flex;
+    align-items: center;
+    gap: 10pt;
+  }
+
+  .year-number {
+    font-size: 18pt;
+    font-weight: bold;
+    background: #e0e0e0 !important;
+    color: #000 !important;
+    width: 40pt;
+    height: 40pt;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #000;
+  }
+
+  .year-header h3 {
+    font-size: 14pt;
+    font-weight: bold;
+    margin: 0;
+    color: #000;
+  }
+
+  .year-content {
+    padding: 10pt;
+  }
+
+  .year-description {
+    font-size: 11pt;
+    line-height: 1.5;
+    color: #000;
+    margin-bottom: 10pt;
+  }
+
+  .subjects-list {
+    display: block;
+  }
+
+  .subject-tag {
+    display: inline-block;
+    background: #f5f5f5 !important;
+    color: #000 !important;
+    border: 1px solid #999;
+    padding: 4pt 8pt;
+    margin: 2pt;
+    border-radius: 4pt;
+    font-size: 10pt;
+  }
+
+  /* CTA FINAL */
+  .final-cta {
+    display: none !important;
+  }
+
+  /* ENLACES */
+  a {
+    color: #000;
+    text-decoration: underline;
+  }
+
+  a[href]:after {
+    content: " (" attr(href) ")";
+    font-size: 9pt;
+    color: #666;
+  }
+
+  /* SALTOS DE PÁGINA */
+  h1, h2, h3 {
+    page-break-after: avoid;
+  }
+
+  .benefit-card,
+  .year-card,
+  .skill-item {
+    page-break-inside: avoid;
+  }
+
+  /* OPTIMIZACIÓN DE MÁRGENES */
+  img {
+    max-width: 100%;
+    page-break-inside: avoid;
+  }
+
+  /* MEJORAR CONTRASTE PARA IMPRESIÓN */
+  strong, b {
+    font-weight: bold;
+    color: #000;
+  }
+
+  em, i {
+    font-style: italic;
+    color: #000;
+  }
+}

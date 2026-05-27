@@ -1,0 +1,356 @@
+/* =====================================
+  BOTONES.CSS - Sistema de botones UTU
+  ===================================== */
+
+/* ============================
+  CONTENEDORES
+  ============================ */
+
+.container-boton-centro {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+/* ============================
+  BOTÓN BASE UTU
+  ============================ */
+  
+.boton-1 {
+  font-size: 17px;
+  padding: 1em 2.7em;
+  font-weight: 500;
+  background: var(--btn-bg-utu);
+  color: var(--btn-text-utu);
+  border: none;
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.6em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+/* ============================
+  BOTÓN FLECHA - VARIABLES
+  ============================ */
+
+/* Variables para modo claro */
+[data-bs-theme="claro"] {
+  --flecha-bg: #0F4C81;
+  --flecha-bg-hover: #CA8A04;
+  --flecha-icon: #FFFFFF;
+  --flecha-icon-hover: #FFFFFF;
+  --flecha-shadow: 0 4px 15px rgba(15, 76, 129, 0.3);
+  --flecha-shadow-hover: 0 6px 20px rgba(202, 138, 4, 0.4);
+  --flecha-focus-outline: #1D4ED8;
+}
+
+/* Variables para modo oscuro */
+[data-bs-theme="oscuro"] {
+  --flecha-bg: #60A5FA;
+  --flecha-bg-hover: #FCD34D;
+  --flecha-icon: #0F172A;
+  --flecha-icon-hover: #0F172A;
+  --flecha-shadow: 0 4px 15px rgba(96, 165, 250, 0.3);
+  --flecha-shadow-hover: 0 6px 20px rgba(252, 211, 77, 0.4);
+  --flecha-focus-outline: #FCD34D;
+}
+
+/* ============================
+   CONTENEDOR PRINCIPAL - MÁXIMA ESPECIFICIDAD
+   ============================ */
+
+#boton-flecha-inicio.boton-flecha-container,
+.boton-flecha-container {
+  /* POSICIONAMIENTO CRÍTICO */
+  position: fixed !important;
+  bottom: 30px !important;
+  right: 30px !important;
+  
+  /* Z-INDEX MÁXIMO */
+  z-index: 2147483647 !important;
+  
+  /* Estado inicial: oculto */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  
+  /* Transiciones suaves */
+  transition: opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+              visibility 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+              transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  /* Pointer events deshabilitados cuando está oculto */
+  pointer-events: none;
+  
+  /* Aislamiento para evitar conflictos */
+  isolation: isolate !important;
+  
+  /* Optimización de renderizado */
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+  
+  /* Evitar que el contenedor se salga */
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Estado visible */
+#boton-flecha-inicio.boton-flecha-container.visible,
+.boton-flecha-container.visible {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: translateY(0) !important;
+  pointer-events: auto !important;
+}
+
+/* ============================
+   BOTÓN FLECHA - DISEÑO
+   ============================ */
+
+.boton-flecha {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--flecha-bg);
+  color: var(--flecha-icon);
+  box-shadow: var(--flecha-shadow);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  animation: suave-latido 3s ease-in-out infinite;
+}
+
+/* ============================
+   ESTADOS INTERACTIVOS
+   ============================ */
+
+.boton-flecha:hover {
+  background: var(--flecha-bg-hover);
+  color: var(--flecha-icon-hover);
+  box-shadow: var(--flecha-shadow-hover);
+  transform: scale(1.1);
+  animation-play-state: paused;
+}
+
+.boton-flecha:focus,
+.boton-flecha:focus-visible {
+  outline: 3px solid var(--flecha-focus-outline);
+  outline-offset: 4px;
+  animation-play-state: paused;
+}
+
+.boton-flecha:active {
+  transform: scale(0.95);
+  transition: transform 0.1s ease;
+}
+
+/* ============================
+   ICONO DE FLECHA
+   ============================ */
+
+.flecha-icono {
+  width: 24px;
+  height: 24px;
+  color: inherit;
+  transition: transform 0.3s ease;
+  display: block;
+}
+
+.boton-flecha:hover .flecha-icono {
+  transform: translateY(-2px);
+}
+
+/* ============================
+   ANIMACIONES
+   ============================ */
+
+@keyframes suave-latido {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: var(--flecha-shadow);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: var(--flecha-shadow-hover);
+  }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ============================
+   RESPONSIVE DESIGN
+   ============================ */
+
+@media (max-width: 768px) {
+  #boton-flecha-inicio.boton-flecha-container,
+  .boton-flecha-container {
+    bottom: 20px !important;
+    right: 20px !important;
+  }
+  
+  .boton-flecha {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .flecha-icono {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  #boton-flecha-inicio.boton-flecha-container,
+  .boton-flecha-container {
+    bottom: 15px !important;
+    right: 15px !important;
+  }
+  
+  .boton-flecha {
+    width: 48px;
+    height: 48px;
+  }
+  
+  .flecha-icono {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+/* ============================
+   ACCESIBILIDAD
+   ============================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .boton-flecha-container {
+    transition: opacity 0.3s ease !important;
+  }
+  
+  .boton-flecha {
+    animation: none !important;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease !important;
+  }
+  
+  .boton-flecha:hover {
+    transform: none !important;
+  }
+  
+  .flecha-icono {
+    transition: none !important;
+  }
+  
+  .boton-flecha:hover .flecha-icono {
+    transform: none !important;
+  }
+}
+
+@media (prefers-contrast: high) {
+  [data-bs-theme="claro"] {
+    --flecha-bg: #000000;
+    --flecha-bg-hover: #333333;
+    --flecha-icon: #FFFFFF;
+    --flecha-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  }
+  
+  [data-bs-theme="oscuro"] {
+    --flecha-bg: #FFFFFF;
+    --flecha-bg-hover: #CCCCCC;
+    --flecha-icon: #000000;
+    --flecha-shadow: 0 4px 15px rgba(255, 255, 255, 0.5);
+  }
+}
+
+/* ============================
+   ESTADOS ESPECIALES
+   ============================ */
+
+.boton-flecha.loading {
+  pointer-events: none;
+  opacity: 0.7;
+  animation: none;
+}
+
+.boton-flecha.disabled {
+  opacity: 0.4;
+  pointer-events: none;
+  cursor: not-allowed;
+  animation: none;
+}
+
+/* ============================
+   SCROLL BEHAVIOR
+   ============================ */
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* ============================
+  EFECTOS VISUALES BOTÓN BASE
+  ============================ */
+
+.gradient {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  border-radius: 0.6em;
+  margin-top: -0.25em;
+  background-image: linear-gradient(
+    var(--btn-gradient-top),
+    var(--btn-gradient-top),
+    var(--btn-gradient-bottom)
+  );
+}
+
+.label {
+  position: relative;
+  top: -1px;
+}
+
+.transition {
+  transition-timing-function: cubic-bezier(0, 0, 0.2, 1);
+  transition-duration: 500ms;
+  background-color: var(--btn-hover-bg-utu);
+  border-radius: 9999px;
+  width: 0;
+  height: 0;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.boton-1:hover .transition {
+  width: 14em;
+  height: 14em;
+}
+
+.boton-1:active {
+  transform: scale(0.97);
+}

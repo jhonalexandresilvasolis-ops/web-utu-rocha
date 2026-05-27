@@ -1,0 +1,567 @@
+/* Contenedor principal de noticias */
+.news-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Encabezado de la sección de noticias */
+.news-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.news-header h2 {
+    color: var(--heading-color);
+    font-weight: 700;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.news-header p {
+    color: var(--text-muted);
+    margin: 0;
+    font-weight: 500;
+}
+
+/* Tarjetas de noticias */
+.news-card {
+    background: var(--bg-primary);
+    border: 2px solid var(--border-soft);
+    border-radius: 16px;
+    box-shadow: var(--shadow-soft);
+    margin-bottom: 24px;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    cursor: pointer;
+    position: relative;
+    transform: translateY(0);
+    scroll-margin-top: 100px; /* Para el scroll automático */
+}
+
+.news-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, transparent, rgba(var(--accent-color-rgb), 0.05));
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.news-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.18);
+    border-color: var(--accent-color);
+}
+
+.news-card:hover::before {
+    opacity: 1;
+}
+
+/* ========================
+   EFECTO DE RESALTADO PARA NOTICIAS COMPARTIDAS
+   ======================== */
+
+.news-card.news-highlighted {
+    animation: highlightPulse 4s ease-in-out;
+    border-color: var(--accent-yellow) !important;
+    box-shadow: 
+        0 0 0 4px rgba(252, 211, 77, 0.3),
+        0 15px 40px rgba(252, 211, 77, 0.2),
+        var(--shadow-soft) !important;
+    position: relative;
+}
+
+.news-card.news-highlighted::before {
+    background: linear-gradient(135deg, 
+        rgba(252, 211, 77, 0.1), 
+        rgba(15, 76, 129, 0.05)) !important;
+    opacity: 1 !important;
+}
+
+.news-card.news-highlighted::after {
+    content: '📍';
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 24px;
+    z-index: 10;
+    animation: bounceIn 0.6s ease-out 0.5s both;
+    background: rgba(252, 211, 77, 0.9);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Animaciones para el efecto de resaltado */
+@keyframes highlightPulse {
+    0% {
+        transform: scale(1);
+        border-color: var(--border-soft);
+        box-shadow: var(--shadow-soft);
+    }
+    10% {
+        transform: scale(1.02);
+        border-color: var(--accent-yellow);
+        box-shadow: 
+            0 0 0 4px rgba(252, 211, 77, 0.4),
+            0 15px 40px rgba(252, 211, 77, 0.3);
+    }
+    20% {
+        transform: scale(1);
+    }
+    30% {
+        transform: scale(1.01);
+    }
+    40%, 100% {
+        transform: scale(1);
+        border-color: var(--accent-yellow);
+        box-shadow: 
+            0 0 0 4px rgba(252, 211, 77, 0.3),
+            0 15px 40px rgba(252, 211, 77, 0.2);
+    }
+}
+
+@keyframes bounceIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.3) rotate(-180deg);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.1) rotate(-10deg);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+/* Modo oscuro para el efecto de resaltado */
+[data-bs-theme="oscuro"] .news-card.news-highlighted {
+    border-color: var(--accent-yellow) !important;
+    box-shadow: 
+        0 0 0 4px rgba(252, 211, 77, 0.4),
+        0 15px 40px rgba(252, 211, 77, 0.3),
+        0 8px 25px rgba(0, 0, 0, 0.6) !important;
+}
+
+[data-bs-theme="oscuro"] .news-card.news-highlighted::after {
+    background: rgba(252, 211, 77, 0.95);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Imagen de la noticia */
+.news-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    position: relative;
+    z-index: 2;
+}
+
+.news-card:hover .news-image {
+    transform: scale(1.08);
+}
+
+/* Contenido de la tarjeta */
+.news-content {
+    padding: 20px;
+    position: relative;
+    z-index: 2;
+}
+
+/* Título de la noticia */
+.news-title {
+    color: var(--heading-color);
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0 0 12px 0;
+    line-height: 1.4;
+    transition: color 0.3s ease;
+}
+
+.news-card:hover .news-title {
+    color: var(--accent-color);
+}
+
+/* Resumen de la noticia */
+.news-summary {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin: 0 0 16px 0;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.news-card:hover .news-summary {
+    color: var(--text-primary);
+}
+
+/* Pie de la tarjeta */
+.news-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 16px;
+    border-top: 1px solid var(--border-soft);
+    transition: border-color 0.3s ease;
+}
+
+.news-card:hover .news-footer {
+    border-top-color: var(--accent-color);
+}
+
+/* Fuente de la noticia */
+.news-source {
+    color: var(--text-muted);
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.news-card:hover .news-source {
+    color: var(--accent-color);
+}
+
+/* Botones de acción */
+.news-actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.action-btn {
+    background: transparent;
+    border: 1px solid var(--border-soft);
+    border-radius: 8px;
+    padding: 8px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.action-btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: var(--accent-color);
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+.action-btn:hover {
+    border-color: var(--accent-color);
+    color: white;
+    transform: translateY(-3px);
+}
+
+.action-btn:hover::before {
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+}
+
+.share-btn:hover {
+    background: #3498db;
+    border-color: #3498db;
+}
+
+.share-btn:hover::before {
+    background: #3498db;
+}
+
+/* Estados de focus para accesibilidad */
+.action-btn:focus {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
+.news-card:focus {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 4px;
+}
+
+/* Modo oscuro */
+[data-bs-theme="oscuro"] .news-card {
+    background: var(--bg-primary);
+    border-color: var(--surface-border);
+    box-shadow: var(--shadow-soft);
+}
+
+[data-bs-theme="oscuro"] .news-card::before {
+    background: linear-gradient(135deg, transparent, rgba(var(--accent-color-rgb), 0.08));
+}
+
+[data-bs-theme="oscuro"] .news-card:hover {
+    box-shadow: 0 15px 40px rgba(255, 255, 255, 0.12);
+    border-color: var(--accent-color);
+}
+
+[data-bs-theme="oscuro"] .action-btn {
+    border-color: var(--surface-border);
+    color: var(--text-muted);
+}
+
+[data-bs-theme="oscuro"] .news-footer {
+    border-top-color: var(--surface-border);
+}
+
+/* Responsive breakpoints */
+@media (min-width: 768px) {
+    .news-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+        grid-template-rows: auto auto;
+    }
+    
+    .news-header {
+        grid-column: 1 / -1;
+        margin-bottom: 20px;
+    }
+    
+    .news-card {
+        margin-bottom: 0;
+    }
+}
+
+@media (min-width: 1024px) {
+    .news-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+    
+    .news-image {
+        height: 220px;
+    }
+    
+    .news-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+    }
+    
+    /* Ajustar tamaño del indicador en pantallas grandes */
+    .news-card.news-highlighted::after {
+        width: 45px;
+        height: 45px;
+        font-size: 26px;
+        top: 20px;
+        right: 20px;
+    }
+}
+
+@media (max-width: 767px) {
+    .news-container {
+        padding: 15px;
+        margin-top: 30px;
+    }
+    
+    .news-header h2 {
+        font-size: 1.75rem;
+    }
+    
+    .news-content {
+        padding: 16px;
+    }
+    
+    .news-title {
+        font-size: 1.1rem;
+    }
+    
+    .news-summary {
+        font-size: 0.9rem;
+    }
+    
+    .news-image {
+        height: 180px;
+    }
+    
+    .news-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    }
+    
+    /* Ajustar indicador en móviles */
+    .news-card.news-highlighted::after {
+        width: 35px;
+        height: 35px;
+        font-size: 20px;
+        top: 10px;
+        right: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .news-container {
+        padding: 10px;
+    }
+    
+    .news-card {
+        margin-bottom: 20px;
+        border-radius: 12px;
+    }
+    
+    .news-content {
+        padding: 14px;
+    }
+    
+    .news-footer {
+        flex-direction: column;
+        gap: 12px;
+        align-items: flex-start;
+    }
+    
+    .news-actions {
+        align-self: flex-end;
+    }
+    
+    .action-btn {
+        padding: 6px;
+    }
+}
+
+/* Animaciones mejoradas para la carga */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.news-card {
+    animation: fadeInUp 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+    opacity: 0;
+}
+
+.news-header {
+    animation: slideInLeft 0.6s ease forwards;
+}
+
+/* Animaciones escalonadas */
+.news-card:nth-child(2) { animation-delay: 0.1s; }
+.news-card:nth-child(3) { animation-delay: 0.2s; }
+.news-card:nth-child(4) { animation-delay: 0.3s; }
+.news-card:nth-child(5) { animation-delay: 0.4s; }
+.news-card:nth-child(6) { animation-delay: 0.5s; }
+.news-card:nth-child(7) { animation-delay: 0.6s; }
+
+/* Prefers reduced motion para accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+    .news-card,
+    .news-image,
+    .action-btn,
+    .news-title,
+    .news-summary,
+    .news-source,
+    .news-footer {
+        transition: none;
+        animation: none;
+    }
+    
+    .news-card {
+        opacity: 1;
+        transform: none;
+    }
+    
+    .news-card:hover {
+        transform: none;
+    }
+    
+    .news-card:hover .news-image {
+        transform: none;
+    }
+    
+    /* Simplificar efecto de resaltado para usuarios con preferencia de movimiento reducido */
+    .news-card.news-highlighted {
+        animation: none;
+        border-color: var(--accent-yellow) !important;
+        box-shadow: 0 0 0 4px rgba(252, 211, 77, 0.5) !important;
+    }
+    
+    .news-card.news-highlighted::after {
+        animation: none;
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Modo de alto contraste */
+@media (prefers-contrast: high) {
+    .news-card {
+        border-width: 3px;
+        border-color: currentColor;
+    }
+    
+    .action-btn {
+        border-width: 2px;
+        font-weight: 600;
+    }
+    
+    .news-title {
+        font-weight: 700;
+    }
+    
+    .news-card.news-highlighted {
+        border-width: 4px !important;
+        box-shadow: 0 0 0 6px rgba(252, 211, 77, 0.8) !important;
+    }
+}
+
+/* Soporte para dark mode automático del sistema */
+@media (prefers-color-scheme: dark) {
+    :root:not([data-bs-theme]) .news-card {
+        background: #1a1a1a;
+        border-color: #333;
+        color: #e1e1e1;
+    }
+    
+    :root:not([data-bs-theme]) .news-card:hover {
+        box-shadow: 0 15px 40px rgba(255, 255, 255, 0.1);
+    }
+    
+    :root:not([data-bs-theme]) .news-card.news-highlighted {
+        box-shadow: 
+            0 0 0 4px rgba(252, 211, 77, 0.4),
+            0 15px 40px rgba(252, 211, 77, 0.3) !important;
+    }
+}
+.centrado {
+    text-align: center;
+}

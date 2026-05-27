@@ -1,0 +1,156 @@
+/* =====================================
+   REDES-SOCIALES.CSS - Limpiado
+   ===================================== */
+
+/* ELIMINADO: Reglas responsive duplicadas (ya están en responsive.css) */
+/* ELIMINADO: Referencias a variables de tema (se usan las del archivo central) */
+
+/* ============================
+   CONTENEDOR DE ICONOS
+   ============================ */
+
+/* Contenedor de íconos */
+.wrapper {
+  display: flex;
+  list-style: none;
+  height: 50px;
+  width: 100%;
+  padding: 0;
+  font-family: var(--font-primary);
+  font-weight: 400;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Evita que el color del enlace se herede mal */
+.wrapper a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.wrapper a:visited {
+  color: inherit;
+}
+
+/* ============================
+   ESTILO BASE DEL ICONO
+   ============================ */
+
+/* Estilo base del ícono */
+.wrapper .icon {
+  position: relative;
+  background: #fff;
+  border-radius: 50%;
+  margin: 0 10px;
+  width: 50px;
+  height: 50px;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  color: #333; /* Color inicial de los iconos */
+}
+
+/* Asegurar que el SVG (ícono) sea visible y tome color */
+.wrapper .icon svg {
+  color: inherit;   /* toma el color de .icon */
+  fill: currentColor; /* relleno igual al color */
+  width: 1.2em;
+  height: 1.2em;
+  transition: color 0.2s ease;
+}
+
+/* ============================
+   TOOLTIP - TEXTO EMERGENTE
+   ============================ */
+
+/* Tooltip: texto que aparece al hacer hover */
+.wrapper .tooltip {
+  position: absolute;
+  top: -45px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 14px;
+  background: #1877f2; /* color base */
+  color: #fff;
+  padding: 5px 8px;
+  border-radius: 5px;
+  white-space: nowrap;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  z-index: 10;
+}
+
+.wrapper .tooltip::before {
+  content: '';
+  position: absolute;
+  bottom: -3px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 8px;
+  height: 8px;
+  background: #1877f2;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  z-index: -1;
+}
+
+/* ============================
+   ESTADOS HOVER
+   ============================ */
+
+/* Mostrar tooltip al hacer hover */
+.wrapper .icon:hover .tooltip {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Hover: ícono blanco y fondo de la red */
+.wrapper .icon:hover svg {
+  color: #fff;
+}
+
+/* ============================
+   COLORES ESPECÍFICOS POR RED SOCIAL
+   ============================ */
+
+/* Facebook */
+.wrapper .facebook:hover {
+  background: #1877f2;
+}
+.wrapper .facebook:hover .tooltip,
+.wrapper .facebook:hover .tooltip::before {
+  background: #1877f2;
+}
+
+/* Twitter */
+.wrapper .twitter:hover {
+  background: #1da1f2;
+}
+.wrapper .twitter:hover .tooltip,
+.wrapper .twitter:hover .tooltip::before {
+  background: #1da1f2;
+}
+
+/* Instagram */
+.wrapper .instagram:hover {
+  background: #e4405f;
+}
+.wrapper .instagram:hover .tooltip,
+.wrapper .instagram:hover .tooltip::before {
+  background: #e4405f;
+}
+
+/* YouTube */
+.wrapper .youtube:hover {
+  background: #cc0000;
+}
+.wrapper .youtube:hover .tooltip,
+.wrapper .youtube:hover .tooltip::before {
+  background: #cc0000;
+}

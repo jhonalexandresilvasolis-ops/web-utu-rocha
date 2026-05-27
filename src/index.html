@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<!-- Declaración del tipo de documento HTML5 -->
+<html lang="es" data-bs-theme="claro">
+<!-- 
+  Elemento raíz HTML con:
+  - lang="es": Define el idioma del sitio como español
+  - data-bs-theme="claro": Atributo para el tema claro/oscuro usado por JavaScript
+-->
+
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-K6FZK27B');</script>
+    <!-- End Google Tag Manager -->
+    <!-- METADATOS BÁSICOS -->
+    <meta charset="UTF-8">
+    <!-- Define la codificación de caracteres como UTF-8 (incluye acentos y caracteres especiales) -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Hace que la página sea responsive (se adapte a diferentes tamaños de pantalla) -->
+
+    <!-- METADATOS PARA SEO (optimización en buscadores) -->
+    <meta name="description"
+        content="Escuela Técnica UTU Rocha - Educación técnica y tecnológica en Rocha, Uruguay. Formación profesional en administración, tecnología, gastronomía, construcción y más.">
+    <!-- Descripción que aparece en los resultados de Google -->
+
+    <meta name="keywords"
+        content="UTU Rocha, educación técnica, formación profesional, Uruguay, bachillerato tecnológico">
+    <!-- Palabras clave para ayudar a los buscadores a categorizar el sitio -->
+
+    <meta name="author" content="UTU Rocha">
+    <!-- Autor del sitio web -->
+
+    <meta name="robots" content="index, follow">
+    <!-- Instrucciones para los robots de búsqueda: indexar la página y seguir los enlaces -->
+
+    <link rel="canonical" href="https://tudominio.com/">
+    <!-- URL canónica (oficial) de la página para evitar contenido duplicado -->
+
+    <!-- METADATOS PARA REDES SOCIALES (Open Graph) -->
+    <meta property="og:title" content="UTU Rocha - Educación Técnica Superior">
+    <!-- Título que aparece cuando se comparte en redes sociales -->
+
+    <meta property="og:description" content="Centro de formación técnica y profesional en Rocha, Uruguay">
+    <!-- Descripción para redes sociales -->
+
+    <meta property="og:type" content="website">
+    <!-- Tipo de contenido: sitio web -->
+
+    <meta property="og:url" content="https://tudominio.com/">
+    <!-- URL que se comparte en redes sociales -->
+
+    <meta property="og:image" content="https://tudominio.com/src/img/header.webp">
+    <!-- Imagen que aparece cuando se comparte el enlace -->
+
+    <!-- ICONO DE LA PÁGINA -->
+    <link rel="icon" href="img/icono.ico" type="image/x-icon">
+    <!-- Icono que aparece en la pestaña del navegador -->
+
+    <!-- Cada archivo CSS controla el diseño de diferentes partes de la página -->
+    <script src="js/core-utils.js" defer></script>
+    <script src="js/animations-core.js" defer></script>
+    <script src="js/visual-effects.js" defer></script>
+    <script src="js/particle-system.js" defer></script>
+    <link rel="stylesheet" href="./css/generales.css">
+    <link rel="stylesheet" href="./css/acordeon.css">
+    <link rel="stylesheet" href="./css/barra-de-buscada.css">
+    <link rel="stylesheet" href="./css/sidebar-navigation.css">
+    <link rel="stylesheet" href="./css/botones.css">
+    <link rel="stylesheet" href="./css/boton-tema.css">
+    <link rel="stylesheet" href="./css/carrusel.css">
+    <link rel="stylesheet" href="./css/google-maps.css">
+    <link rel="stylesheet" href="./css/paneles.css">
+    <link rel="stylesheet" href="./css/pantalla-de-carga.css">
+    <link rel="stylesheet" href="./css/redes-sociales.css">
+
+    <!-- Archivos temáticos  -->
+    <link rel="stylesheet" href="./css/colores-temas.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <link rel="stylesheet" href="./css/accesibilidad.css">
+
+
+    <title>UTU Rocha</title>
+    <!-- Título que aparece en la pestaña del navegador -->
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K6FZK27B" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <!-- ENLACE DE ACCESIBILIDAD -->
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+    <!-- 
+      Enlace invisible que permite a usuarios con lectores de pantalla 
+      saltar directamente al contenido principal sin pasar por la navegación
+    -->
+
+    <!-- PLACEHOLDERS PARA COMPONENTES -->
+    <!-- Estos divs vacíos se llenan con contenido mediante JavaScript -->
+
+    <div id="preloader-placeholder"></div>
+    <!-- Aquí se carga la pantalla de carga inicial -->
+
+    <div id="header-placeholder"></div>
+    <!-- Aquí se carga el encabezado/menú de navegación -->
+
+    <!-- BOTÓN PARA CAMBIAR TEMA -->
+    <div id="theme-toggle-placeholder"></div>
+    <div id="arrow-button-placeholder"></div>
+    <!-- 
+      Contenedor para el botón que cambia entre tema claro y oscuro
+      Se llena mediante JavaScript desde otro archivo
+    -->
+
+    <!-- CONTENIDO PRINCIPAL DE LA PÁGINA -->
+    <main id="main-content" tabindex="-1">
+        <!-- 
+      main: Etiqueta semántica que indica el contenido principal
+      id="main-content": Para el enlace de salto de accesibilidad
+      tabindex="-1": Permite enfocar este elemento con JavaScript para accesibilidad
+    -->
+
+        <!-- SECCIÓN DEL CARRUSEL DE IMÁGENES -->
+        <section class="carrusel-wrapper" aria-label="Carrusel de propuestas educativas">
+            <!-- 
+          section: Sección temática de la página
+          aria-label: Descripción para lectores de pantalla
+        -->
+
+            <h1 class="carrusel-title">Nuestras Propuestas Educativas</h1>
+            <!-- Título principal de la página (H1 solo debe haber uno por página) -->
+
+            <!-- INSTRUCCIONES PARA USUARIOS CON DISCAPACIDADES VISUALES -->
+            <div class="sr-only" id="carrusel-instructions">
+                <!-- sr-only: "Screen Reader Only" - solo visible para lectores de pantalla -->
+                Use las flechas izquierda y derecha para navegar, o los botones anterior y siguiente.
+                Presione Enter para acceder a más información sobre cada propuesta.
+            </div>
+
+            <!-- CONTENEDOR PRINCIPAL DEL CARRUSEL -->
+            <div class="carrusel-container">
+
+                <!-- BOTÓN PARA IR A LA IMAGEN ANTERIOR -->
+                <button id="prevBtn" class="carrusel-btn prev"
+                    aria-label="Ver propuesta educativa anterior ({{currentIndex}} de {{totalSlides}})" type="button">
+                    <!-- 
+                      aria-label: Descripción del botón para lectores de pantalla
+                      {{currentIndex}} y {{totalSlides}}: Se reemplazan con JavaScript
+                    -->
+                    &lt;
+                    <!-- Símbolo < (menor que) codificado como entidad HTML -->
+                </button>
+
+                <!-- ÁREA DONDE SE MUESTRAN LAS TARJETAS -->
+                <div class="carrusel-track" id="carrusel-track" role="region"
+                    aria-label="Carrusel de propuestas educativas" aria-live="polite">
+                    <!-- 
+                  role="region": Define esta área como una región importante
+                  aria-live="polite": Anuncia cambios de forma no intrusiva a lectores de pantalla
+                -->
+
+                    <!-- LISTA DE TARJETAS DEL CARRUSEL -->
+                    <ul id="carrusel" class="carrusel-slides"
+                        aria-label="Lista de propuestas educativas, slide {{currentIndex + 1}} de {{totalSlides}}">
+                        <!-- ul: Lista no ordenada que contiene todas las tarjetas -->
+
+                        <!-- TARJETA 1: ADMINISTRACIÓN Y OFICINAS -->
+                        <li class="slide">
+                            <!-- li: Elemento de lista que representa una tarjeta -->
+
+                            <a href="./area-educativa-administracion.html" target="_blank" rel="noopener noreferrer">
+                                <!-- 
+                              Enlace que abrirá en nueva pestaña (target="_blank")
+                              rel="noopener noreferrer": Medidas de seguridad para enlaces externos
+                              href="#": Enlace temporal, se debe reemplazar por URL real
+                            -->
+
+                                <img src="./img/Administracion_y_oficinas.webp"
+                                    alt="Configuración de escritorio de oficina con una computadora mostrando un gráfico, papeles, bolígrafos y material de oficina, indicando administración y oficinas.">
+                                <!-- 
+                                  Imagen de la tarjeta
+                                  alt: Descripción detallada para personas con discapacidad visual
+                                -->
+
+                                <!-- CONTENIDO SUPERPUESTO SOBRE LA IMAGEN -->
+                                <div class="card-overlay">
+                                    <div class="text-container">
+                                        <h3>Administración y Oficinas</h3>
+                                        <!-- Título de la propuesta educativa -->
+
+                                        <p>Formación en gestión, administración de empresas, recursos humanos y tareas
+                                            de oficina, preparando para el trabajo administrativo y contable.</p>
+                                        <!-- Descripción de la propuesta educativa -->
+                                    </div>
+                                </div>
+                            </a>
+                        </li>
+
+                        <!-- TARJETA 2: DEPORTE Y RECREACIÓN -->
+                        <li class="slide">
+                            <a href="./area-educativa-deporte-recreacion.html" target="_blank"
+                                rel="noopener noreferrer">
+                                <img src="./img/carrusel_deporte.webp"
+                                    alt="Grupo de personas jugando baloncesto y fútbol, ilustrando deportes y recreación.">
+                                <div class="card-overlay">
+                                    <div class="text-container">
+                                        <h3>Deporte y Recreación</h3>
+                                        <p>Entrenamiento en educación física, recreación y deportes, con enfoque en
+                                            actividades saludables y gestión de eventos deportivos.</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </li>
+
+                        <!-- TARJETA 3: TECNOLOGÍA Y COMPUTACIÓN -->
+                        <li class="slide">
+                            <a href="./area-educativa-tecnologia-computacion.html" target="_blank"
+                                rel="noopener noreferrer">
+                                <img src="./img/tecnologia_y_computacion.webp"
+                                    alt="Imagen de Servidores de datos, brazos robóticos y un escritorio con computadoras mostrando datos, ilustrando tecnología y computación.">
+                                <div class="card-overlay">
+                                    <div class="text-container">
+                                        <h3>Tecnología y Computación</h3>
+                                        <p>Aprendizaje en informática, robótica y sistemas automatizados, desarrollando
+                                            habilidades para el manejo y mantenimiento de tecnología moderna.</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </li>
+
+                        <!-- TARJETA 4: ARTE Y COMUNICACIÓN -->
+                        <li class="slide">
+                            <a href="./area-educativa-arte-comunicacion.html" target="_blank" rel="noopener noreferrer">
+                                <img src="./img/arte_y_comunicacion.webp"
+                                    alt=" Micrófono y cámara rodeados de notas musicales, simbolizando el arte y la comunicación.">
+                                <div class="card-overlay">
+                                    <div class="text-container">
+                                        <h3>Arte y Comunicación</h3>
+                                        <p>Formación en música, producción audiovisual y expresión artística, fomentando
+                                            la creatividad y el trabajo en proyectos culturales.</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </li>
+
+                        <!-- TARJETA 5: EDUCACIÓN BÁSICA -->
+                        <li class="slide">
+                            <a href="./area-educativa-educacion-media-basica.html" target="_blank"
+                                rel="noopener noreferrer">
+                                <img src="./img/Educacion_basica.webp"
+                                    alt=" Una pizarra con WELCOME! escrito, rodeada de pilas de libros y lápices, simbolizando la educación básica.">
+                                <div class="card-overlay">
+                                    <div class="text-container">
+                                        <h3>Educación Básica</h3>
+                                        <p>Completa el ciclo básico de educación (7°, 8° y 9°), ofreciendo una base
+                                            académica sólida para continuar estudios técnicos o bachilleratos.</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </li>
+
+                        <!-- TARJETA 6: BELLEZA Y CUIDADO PERSONAL -->
+                        <li class="slide">
+                            <a href="./area-educativa-belleza.html" target="_blank" rel="noopener noreferrer">
+                                <img src="./img/carrusel_estetica.webp"
+                                    alt="Varios productos de belleza y cuidado personal, incluyendo botellas, un espejo y herramientas para el cabello, representando belleza y cuidado personal.">
+                                <div class="card-overlay">
+                                    <div class="text-container">
+                                        <h3>Belleza y Cuidado Personal</h3>
+                                        <p>Capacitación en estética, peluquería y cuidado personal, con técnicas
+                                            profesionales para el área de imagen y bienestar.</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </li>
+
+                        <!-- TARJETA 7: CONSTRUCCIÓN Y MANTENIMIENTO -->
+                        <li class="slide">
+                            <a href="./area-educativa-mantenimiento-y-construccion.html" target="_blank"
+                                rel="noopener noreferrer">
+                                <img src="./img/carrusel_carpinteria.webp"
+                                    alt="Un casco de seguridad, martillo y llaves sobre planos, representando construcción y mantenimiento.">
+                                <div class="card-overlay">
+                                    <div class="text-container">
+                                        <h3>Construcción y Mantenimiento</h3>
+                                        <p>Enseñanza en albañilería, carpintería, electricidad y mecánica automotriz,
+                                            preparando para el trabajo en oficios y mantenimiento.</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </li>
+
+                        <!-- TARJETA 8: GASTRONOMÍA -->
+                        <li class="slide">
+                            <a href="./area-educativa-gastronomia.html" target="_blank" rel="noopener noreferrer">
+                                <img src="./img/carrusel_gastronomia.webp"
+                                    alt="Chef cocinando en una cocina con estufa, ollas e ingredientes, representando la gastronomía.">
+                                <div class="card-overlay">
+                                    <div class="text-container">
+                                        <h3>Gastronomía</h3>
+                                        <p>Formación en cocina y gastronomía, desarrollando técnicas culinarias y
+                                            conocimientos para el servicio y la elaboración de alimentos.</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </li>
+
+                        <!-- TARJETA 9: VENTAS Y COMERCIO -->
+                        <li class="slide">
+                            <a href="./area-educativa-comercio-y-ventas.html" target="_blank" rel="noopener noreferrer">
+                                <img src="./img/Ventas_y_comercio.webp"
+                                    alt="Un mostrador de venta al por menor con varios productos, una computadora para ventas y un terminal de pago, representando ventas y comercio.">
+                                <div class="card-overlay">
+                                    <div class="text-container">
+                                        <h3>Ventas y Comercio</h3>
+                                        <p>Capacitación en atención al cliente, ventas y gestión comercial, enfocada en
+                                            el comercio minorista y mayorista.</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </li>
+
+                        <!-- TARJETA 10: TURISMO -->
+                        <li class="slide">
+                            <a href="./area-educativa-turismo.html" target="_blank" rel="noopener noreferrer">
+                                <img src="./img/Turismo.webp"
+                                    alt="Maleta abierta con un mapa, cámara e íconos de viaje como aviones y un globo aerostático, representando el turismo.">
+                                <div class="card-overlay">
+                                    <div class="text-container">
+                                        <h3>Turismo</h3>
+                                        <p>Formación en servicios turísticos y planificación de itinerarios sostenibles,
+                                            potenciando el desarrollo local y la atención al visitante.</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+
+                <!-- BOTÓN PARA IR A LA SIGUIENTE IMAGEN -->
+                <button id="nextBtn" class="carrusel-btn next" aria-label="Ver tarjeta siguiente" type="button">
+                    &gt;
+                    <!-- &gt; es el Símbolo > (mayor que) -->
+                </button>
+            </div>
+
+            <!-- INDICADORES DE POSICIÓN DEL CARRUSEL -->
+            <div class="carrusel-indicators" id="indicators"></div>
+            <!-- 
+              Contenedor para los puntos que indican qué tarjeta está activa
+              Se llenan con JavaScript
+            -->
+        </section>
+
+        <!-- SECCIÓN DE ACORDEÓN (PARA MÓVILES Y TABLETS) -->
+        <div class="contenedor-acordeon">
+            <!-- Contenedor principal del acordeón - se muestra solo en dispositivos móviles -->
+
+            <div class="acordeon" role="region" aria-label="Secciones informativas UTU Rocha">
+                <!-- 
+              role="region": Define como una región importante de la página
+              aria-label: Descripción para lectores de pantalla
+            -->
+
+                <h2 class="h1-acordeon">Escuela Técnica de Rocha</h2>
+                <!-- Título principal de la sección -->
+
+                <!-- SECCIÓN 1 DEL ACORDEÓN: SOBRE UTU ROCHA -->
+                <h3>
+                    <button onclick='muestraOcultaAcordeon("contenido-01", this)' id="accordion-btn-01"
+                        aria-controls="contenido-01" aria-expanded="false" class="titulo-acordeon">
+                        Sobre UTU Rocha
+                    </button>
+                    <!-- 
+                      onclick: Función JavaScript que se ejecuta al hacer clic
+                      aria-controls: ID del contenido que controla este botón
+                      aria-expanded: Indica si el contenido está expandido o no
+                    -->
+                </h3>
+                <i class="fa-solid fa-circle-info"></i>
+                <!-- Icono informativo (Font Awesome) -->
+
+                <div class="bloque" id="contenido-01" aria-labelledby="accordion-btn-01" role="region">
+                    <!-- 
+                  Contenido que se muestra/oculta
+                  aria-labelledby: Referencia al botón que controla este contenido
+                -->
+
+                    <p class="contenido-acordeon">
+                        La Dirección General de Educación Técnico Profesional – UTU forma parte de la Administración
+                        Nacional de Educación Pública (ANEP) y desarrolla su labor en todo el territorio uruguayo.
+                        Ofrecemos educación técnica y tecnológica en los niveles medio y terciario, así como formación
+                        profesional básica y superior, con el compromiso de garantizar gratuidad, laicidad e igualdad.
+                        Nuestra misión es brindar una enseñanza de calidad que impulse el desarrollo integral de las
+                        personas y contribuya al crecimiento productivo, tecnológico y social del país.
+                    </p>
+                </div>
+
+                <!-- SECCIÓN 2 DEL ACORDEÓN: ACTIVIDADES UTU ROCHA -->
+                <h3>
+                    <button onclick='muestraOcultaAcordeon("contenido-02", this)' id="accordion-btn-02"
+                        aria-controls="contenido-02" aria-expanded="false" class="titulo-acordeon">
+                        Actividades UTU Rocha
+                    </button>
+                </h3>
+                <i class="fa-solid fa-circle-info"></i>
+
+                <div class="bloque" id="contenido-02" aria-labelledby="accordion-btn-02" role="region">
+                    <p class="contenido-acordeon">
+                        Nuestros estudiantes y docentes desarrollan proyectos y productos como parte de su formación.
+                        Aquí compartimos las creaciones elaboradas en los talleres y cursos de la institución, mostrando
+                        el esfuerzo y talento de la comunidad educativa de Rocha
+                    </p>
+                </div>
+
+                <!-- SECCIÓN 3 DEL ACORDEÓN: CONTACTO -->
+                <h3>
+                    <button onclick='muestraOcultaAcordeon("contenido-03", this)' id="accordion-btn-03"
+                        aria-controls="contenido-03" aria-expanded="false" class="titulo-acordeon">
+                        Contactanos
+                    </button>
+                </h3>
+                <i class="fa-solid fa-circle-info"></i>
+
+                <div class="bloque" id="contenido-03" aria-labelledby="accordion-btn-03" role="region">
+                    <div class="contenido-acordeon">
+                        <div>
+                            <h3>Contacto</h3>
+                            <address>
+                                <!-- Etiqueta semántica para información de contacto -->
+
+                                <div><span aria-hidden="true">📍</span> <strong>Dirección:</strong> Batlle y Ordóñez y
+                                    Orosman de los Santos</div>
+                                <!-- aria-hidden="true": Oculta el emoji de los lectores de pantalla -->
+
+                                <div><span aria-hidden="true">📞</span> <strong>Teléfono:</strong> 598 4472 2237 - 4472
+                                    2787</div>
+                                <!-- href="tel:": Permite hacer clic para llamar en dispositivos móviles -->
+
+                                <div><span aria-hidden="true">📧</span> <strong>Email:</strong> <a
+                                        href="mailto:uturocha@gmail.com">uturocha@gmail.com</a></div>
+                                <!-- href="mailto:": Abre el cliente de correo al hacer clic -->
+
+                                <div><span aria-hidden="true">🕒</span> <strong>Horario:</strong> Lunes a Viernes
+                                    8:00-17:00</div>
+                            </address>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SECCIÓN 4 DEL ACORDEÓN: ¿CUÁNDO ELEGIR UTU? -->
+                <h3>
+                    <button onclick='muestraOcultaAcordeon("contenido-04", this)' id="accordion-btn-04"
+                        aria-controls="contenido-04" aria-expanded="false" class="titulo-acordeon">
+                        ¿Cuando elegir UTU Rocha?
+                    </button>
+                </h3>
+                <i class="fa-solid fa-circle-info"></i>
+
+                <div class="bloque" id="contenido-04" aria-labelledby="accordion-btn-04" role="region">
+                    <p class="contenido-acordeon">
+                        Elegir UTU Rocha es ideal para quienes buscan una formación práctica y orientada al mundo
+                        laboral. Aquí no solo se adquieren conocimientos teóricos, sino que se aprende a través de
+                        talleres, laboratorios y proyectos reales, desarrollando habilidades concretas en áreas como
+                        tecnología, diseño, administración o gastronomía. Además, permite incorporarse rápidamente al
+                        trabajo o continuar estudios superiores, combinando educación técnica de calidad con
+                        oportunidades reales de crecimiento profesional
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- SECCIÓN DE PANELES (PARA ESCRITORIO) -->
+        <div class="contenedor-escritorio-infoUTU" role="tablist" aria-label="Información de UTU Rocha">
+            <!-- 
+          Esta sección se muestra solo en pantallas de escritorio
+          role="tablist": Define como una lista de pestañas
+        -->
+
+            <!-- MENÚ LATERAL CON BOTONES -->
+            <div class="menu-infoUTU" role="tablist">
+                <!-- Botón para mostrar información sobre UTU Rocha -->
+                <button class="boton-infoUTU" id="boton-panel-0" role="tab" aria-controls="panel-0" aria-selected="true"
+                    tabindex="0" onclick="mostrarPanel(0)">
+                    <!-- 
+                          role="tab": Define como una pestaña
+                          aria-controls: ID del panel que controla
+                          aria-selected="true": Esta pestaña está seleccionada inicialmente
+                          tabindex="0": Permite navegación con teclado
+                        -->
+                    <span aria-hidden="true">📚</span> Sobre UTU Rocha
+                </button>
+
+                <!-- Botón para mostrar producción UTU Rocha -->
+                <button class="boton-infoUTU" id="boton-panel-1" role="tab" aria-controls="panel-1"
+                    aria-selected="false" tabindex="0" onclick="mostrarPanel(1)">
+                    <span aria-hidden="true">🧪</span> Producción UTU Rocha
+                </button>
+
+                <!-- Botón para mostrar por qué elegir UTU -->
+                <button class="boton-infoUTU" id="boton-panel-2" role="tab" aria-controls="panel-2"
+                    aria-selected="false" tabindex="0" onclick="mostrarPanel(2)">
+                    <span aria-hidden="true">🏫</span> ¿Por qué elegir UTU?
+                </button>
+
+                <!-- Botón para mostrar información de contacto -->
+                <button class="boton-infoUTU" id="boton-panel-3" role="tab" aria-controls="panel-3"
+                    aria-selected="false" tabindex="0" onclick="mostrarPanel(3)">
+                    <span aria-hidden="true">📞</span> Contáctenos
+                </button>
+            </div>
+
+            <!-- ÁREA DONDE SE MUESTRAN LOS CONTENIDOS DE LOS PANELES -->
+            <div class="zona-contenido" id="zona-contenido-paneles" role="tabpanel" aria-live="polite"
+                aria-labelledby="boton-panel-0">
+                <!-- 
+                   role="tabpanel": Define como panel de pestañas
+                   aria-live="polite": Anuncia cambios a lectores de pantalla
+                   aria-labelledby: Referencia al botón que controla este panel
+                 -->
+
+                <!-- PANEL 0: SOBRE UTU ROCHA (VISIBLE INICIALMENTE) -->
+                <div class="panel-infoUTU activo" id="panel-0" role="tabpanel" aria-labelledby="boton-panel-0"
+                    aria-hidden="false">
+                    <!-- 
+                       class="activo": Este panel se muestra inicialmente
+                       aria-hidden="false": No está oculto para lectores de pantalla
+                     -->
+                    <h2><span aria-hidden="true">📚</span> Sobre UTU Rocha</h2>
+                    <p>La Dirección General de Educación Técnico Profesional – UTU forma parte de la Administración
+                        Nacional de Educación Pública (ANEP) y desarrolla su labor en todo el territorio uruguayo.
+                        Ofrecemos educación técnica y tecnológica en los niveles medio y terciario, así como formación
+                        profesional básica y superior, con el compromiso de garantizar gratuidad, laicidad e igualdad.
+                        Nuestra misión es brindar una enseñanza de calidad que impulse el desarrollo integral de las
+                        personas y contribuya al crecimiento productivo, tecnológico y social del país.</p>
+                </div>
+
+                <!-- PANEL 1: PRODUCCIÓN UTU ROCHA (OCULTO INICIALMENTE) -->
+                <div class="panel-infoUTU" id="panel-1" role="tabpanel" aria-labelledby="boton-panel-1"
+                    aria-hidden="true">
+                    <!-- aria-hidden="true": Oculto para lectores de pantalla -->
+                    <h2><span aria-hidden="true">🧪</span> Producción UTU Rocha</h2>
+                    <p>Nuestros estudiantes y docentes desarrollan proyectos, muestras y productos como parte de su
+                        formación.<a class="negro" href="./momentos_utu.html"><strong>Aquí</strong></a> compartimos las
+                        creaciones elaboradas en los talleres y cursos de la institución, mostrando el esfuerzo y
+                        talento de la comunidad educativa de Rocha</p>
+                </div>
+
+                <!-- PANEL 2: ¿POR QUÉ ELEGIR UTU? -->
+                <div class="panel-infoUTU" id="panel-2" role="tabpanel" aria-labelledby="boton-panel-2"
+                    aria-hidden="true">
+                    <h2><span aria-hidden="true">🏫</span> ¿Por qué elegir UTU?</h2>
+                    <p>Elegir UTU Rocha es ideal para quienes buscan una formación práctica y orientada al mundo
+                        laboral. Aquí no solo se adquieren conocimientos teóricos, sino que se aprende a través de
+                        talleres, laboratorios y proyectos reales, desarrollando habilidades concretas en áreas como
+                        tecnología, diseño, administración o gastronomía. Además, permite incorporarse rápidamente al
+                        trabajo o continuar estudios superiores, combinando educación técnica de calidad con
+                        oportunidades reales de crecimiento profesional.</p>
+                </div>
+
+                <!-- PANEL 3: CONTACTO -->
+                <div class="panel-infoUTU" id="panel-3" role="tabpanel" aria-labelledby="boton-panel-3"
+                    aria-hidden="true">
+                    <h2><span aria-hidden="true">📞</span> Contacto</h2>
+                    <div class="tamaño">
+                        <address>
+                            <!-- Información de contacto estructurada semánticamente -->
+
+                            <div><span aria-hidden="true">📍</span> <strong>Dirección:</strong> Batlle y Ordóñez y
+                                Orosman de los Santos</div>
+                            <div><span aria-hidden="true">📞</span> <strong>Teléfonos:</strong> 598 4472 2237 - 4472
+                                2787</div>
+                            <div><span aria-hidden="true">📧</span> <strong>Email:</strong> <a
+                                    href="mailto:uturocha@gmail.com">uturocha@gmail.com</a></div>
+                            <div><span aria-hidden="true">🕒</span> <strong>Horario:</strong> Lunes a Viernes 8:00-17:00
+                            </div>
+                        </address>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- SECCIÓN DEL MAPA DE GOOGLE -->
+        <div class="map-container">
+            <!-- Contenedor para el mapa embebido -->
+
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d26312.008604794722!2d-54.36028404635257!3d-34.47749697195342!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9574bbebee639595%3A0xeadf4d1669776601!2sEscuela%20T%C3%A9cnica%20Rocha!5e0!3m2!1ses-419!2suy!4v1754842168428!5m2!1ses-419!2suy"
+                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                title="Ubicación de la Escuela Técnica de Rocha en Google Maps" tabindex="0">
+                <!-- 
+                   iframe: Marco que contiene el mapa de Google
+                   src: URL del mapa embebido con coordenadas específicas
+                   allowfullscreen: Permite ver el mapa en pantalla completa
+                   loading="lazy": Carga el mapa solo cuando es visible (optimización)
+                   referrerpolicy: Política de privacidad para el referrer
+                   title: Descripción del contenido del iframe
+                   tabindex="0": Permite navegación con teclado
+                 -->
+            </iframe>
+        </div>
+
+    </main>
+    <!-- Fin del contenido principal de la página -->
+
+    <!-- PIE DE PÁGINA -->
+    <div id="footer-placeholder">
+        <!-- 
+      Contenedor para el pie de página
+      Se llena mediante JavaScript desde un archivo separado
+    -->
+    </div>
+
+    <!-- ARCHIVOS JAVASCRIPT -->
+    <!-- Estos scripts se cargan al final para optimizar la velocidad de carga -->
+    <script type="module" src="./js/notificaciones.js"></script>
+    <script src="./js/compatibilidad-navegadores.js"></script>
+    <script src="js/header.js"></script>
+    <script src="js/footer.js"></script>
+    <script src="js/preloader.js"></script>
+    <script src="js/themeToggle.js"></script>
+    <script src="js/main.js"></script>
+    <!-- Script que carga componentes como header, footer y tema -->
+
+    <script src="./js/carrusel.js"></script>
+    <!-- Script que controla la funcionalidad del carrusel de imágenes -->
+
+    <script src="./js/muestraOcultaElementos.js"></script>
+    <!-- Script para mostrar/ocultar elementos de la página -->
+
+    <script src="./js/paneles.js"></script>
+    <!-- Script que controla la funcionalidad de los paneles informativos -->
+
+    <script src="./js/errores.js"></script>
+    <!-- Script para manejo de errores y debugging -->
+
+    <script src="./js/acordeon.js"></script>
+    <script src="./js/sidebar-navigation.js"></script>
+</body>
+
+</html>

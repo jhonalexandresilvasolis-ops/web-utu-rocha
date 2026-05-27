@@ -1,0 +1,1444 @@
+/* Variables CSS para tema de Robótica */
+:root {
+    /* Colores principales */
+    --primary-color: #2563eb;
+    --secondary-color: #0ea5e9;
+    --accent-color: #06b6d4;
+    --success-color: #10b981;
+    --warning-color: #f59e0b;
+    --danger-color: #ef4444;
+    
+    /* Colores de fondo */
+    --bg-light: #f8fafc;
+    --bg-secondary: #f1f5f9;
+    --bg-dark: #0f172a;
+    --bg-darker: #020617;
+    
+    /* Colores de texto */
+    --text-dark: #1e293b;
+    --text-light: #64748b;
+    --text-white: #ffffff;
+    --text-muted: #94a3b8;
+    
+    /* Gradientes */
+    --gradient-primary: linear-gradient(135deg, #2563eb 0%, #0ea5e9 100%);
+    --gradient-secondary: linear-gradient(135deg, #06b6d4 0%, #10b981 100%);
+    --gradient-tech: linear-gradient(135deg, #1e293b 0%, #475569 100%);
+    --gradient-neon: linear-gradient(135deg, #06b6d4 0%, #0ea5e9 50%, #2563eb 100%);
+    --gradient-cta: linear-gradient(135deg, #f59e0b 0%, #ef4444 50%, #ec4899 100%);
+    
+    /* Sombras optimizadas */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 8px -2px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 12px 24px -4px rgba(0, 0, 0, 0.12), 0 4px 8px -2px rgba(0, 0, 0, 0.08);
+    --shadow-xl: 0 20px 40px -8px rgba(0, 0, 0, 0.15), 0 8px 16px -4px rgba(0, 0, 0, 0.10);
+    --shadow-neon: 0 0 20px rgba(6, 182, 212, 0.4), 0 0 40px rgba(6, 182, 212, 0.2);
+    --shadow-neon-intense: 0 0 30px rgba(6, 182, 212, 0.6), 0 0 60px rgba(6, 182, 212, 0.4);
+    --shadow-cta: 0 0 25px rgba(245, 158, 11, 0.5), 0 8px 32px rgba(245, 158, 11, 0.3);
+    
+    /* Animaciones */
+    --transition-fast: 0.15s ease-in-out;
+    --transition-medium: 0.3s ease-in-out;
+    --transition-slow: 0.5s ease-in-out;
+    --transition-bounce: 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* Tema oscuro */
+[data-bs-theme="oscuro"] {
+    --bg-light: #0f172a;
+    --bg-secondary: #1e293b;
+    --bg-dark: #020617;
+    --bg-darker: #000000;
+    
+    --text-dark: #f8fafc;
+    --text-light: #cbd5e1;
+    --text-muted: #64748b;
+    
+    --gradient-tech: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+}
+
+/* Fondo animado */
+.robotics-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: var(--gradient-tech);
+    z-index: -2;
+    overflow: hidden;
+}
+
+/* MODO CLARO: Fondo claro para robotics-background */
+[data-bs-theme="claro"] .robotics-background {
+    background: linear-gradient(135deg, #DBEAFE 0%, #EFF6FF 100%);
+}
+
+.floating-elements {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.floating-elements > * {
+    position: absolute;
+    animation-duration: 20s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    will-change: transform;
+}
+
+/* MODO CLARO: Elementos flotantes más visibles */
+[data-bs-theme="claro"] .floating-elements > * {
+    opacity: 0.15;
+}
+
+[data-bs-theme="claro"] .robot-icon,
+[data-bs-theme="claro"] .gear-icon,
+[data-bs-theme="claro"] .chip-icon,
+[data-bs-theme="claro"] .binary-code {
+    filter: brightness(0.4);
+}
+
+.circuit-line {
+    width: 200px;
+    height: 2px;
+    background: var(--gradient-neon);
+    top: 20%;
+    left: -200px;
+    animation: float-horizontal 15s infinite;
+    box-shadow: 0 0 10px rgba(6, 182, 212, 0.5);
+}
+
+.circuit-line::before,
+.circuit-line::after {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background: var(--accent-color);
+    border-radius: 50%;
+    box-shadow: 0 0 5px rgba(6, 182, 212, 0.8);
+}
+
+.circuit-line::before {
+    left: 20px;
+    top: -3px;
+}
+
+.circuit-line::after {
+    right: 20px;
+    top: -3px;
+}
+
+.robot-icon,
+.gear-icon,
+.chip-icon {
+    font-size: 2rem;
+    opacity: 0.1;
+    animation: float-vertical 12s infinite;
+}
+
+.robot-icon {
+    top: 10%;
+    left: 80%;
+    animation-delay: -2s;
+}
+
+.gear-icon {
+    top: 60%;
+    left: 10%;
+    animation-delay: -5s;
+    animation: rotate 8s linear infinite;
+}
+
+.chip-icon {
+    top: 30%;
+    left: 90%;
+    animation-delay: -8s;
+}
+
+.led-dot {
+    width: 6px;
+    height: 6px;
+    background: var(--warning-color);
+    border-radius: 50%;
+    top: 40%;
+    left: 5%;
+    animation: pulse 2s infinite;
+    box-shadow: 0 0 10px var(--warning-color);
+}
+
+.binary-code {
+    font-family: 'Courier New', monospace;
+    font-size: 1.2rem;
+    color: var(--accent-color);
+    opacity: 0.1;
+    top: 70%;
+    left: 70%;
+    animation: float-vertical 10s infinite;
+    animation-delay: -3s;
+}
+
+/* Animaciones optimizadas */
+@keyframes float-horizontal {
+    0%, 100% { transform: translateX(-200px); }
+    50% { transform: translateX(calc(100vw + 200px)); }
+}
+
+@keyframes float-vertical {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-30px); }
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 0.3; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.2); }
+}
+
+@keyframes glow {
+    0%, 100% { box-shadow: 0 0 5px rgba(6, 182, 212, 0.5); }
+    50% { box-shadow: 0 0 20px rgba(6, 182, 212, 0.8), 0 0 30px rgba(6, 182, 212, 0.6); }
+}
+
+@keyframes robot-breathing {
+    0%, 100% { 
+        transform: translate(-50%, -50%) scale(1);
+        box-shadow: var(--shadow-neon);
+    }
+    50% { 
+        transform: translate(-50%, -50%) scale(1.03);
+        box-shadow: var(--shadow-neon-intense);
+    }
+}
+
+@keyframes cta-glow {
+    0%, 100% {
+        box-shadow: var(--shadow-lg), var(--shadow-cta);
+        transform: translateY(-2px) scale(1);
+    }
+    50% {
+        box-shadow: var(--shadow-xl), 0 0 40px rgba(245, 158, 11, 0.7);
+        transform: translateY(-4px) scale(1.02);
+    }
+}
+
+/* Sección hero */
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding: 2rem 0;
+    background: rgba(15, 23, 42, 0.8);
+}
+
+/* MODO CLARO: Hero con fondo claro */
+[data-bs-theme="claro"] .hero-section {
+    background: linear-gradient(135deg, #E5F3FF 0%, #F0F8FF 100%);
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 600px;
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 800;
+    color: var(--text-white);
+    margin-bottom: 1.5rem;
+    line-height: 1.1;
+}
+
+/* MODO CLARO: Títulos hero con mejor contraste */
+[data-bs-theme="claro"] .hero-title,
+[data-bs-theme="claro"] .hero-content h1 {
+    color: var(--text-primary);
+}
+
+.title-line {
+    display: block;
+    background: var(--gradient-neon);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* MODO CLARO: Title-line con colores oscuros */
+[data-bs-theme="claro"] .title-line {
+    background: linear-gradient(135deg, #0F4C81 0%, #1D4ED8 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitle-line {
+    display: block;
+    font-size: 0.7em;
+    color: var(--accent-color);
+    font-weight: 400;
+    margin-top: 0.5rem;
+}
+
+/* MODO CLARO: Subtitle con mejor contraste */
+[data-bs-theme="claro"] .subtitle-line {
+    color: #0F4C81;
+}
+
+.hero-description {
+    font-size: 1.2rem;
+    color: var(--text-light);
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+/* MODO CLARO: Hero description con contraste adecuado */
+[data-bs-theme="claro"] .hero-description {
+    color: #1E293B;
+    font-weight: 500;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+/* Botones mejorados */
+.robotics-btn {
+    padding: 0.875rem 1.5rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all var(--transition-medium);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    position: relative;
+    overflow: hidden;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    will-change: transform, box-shadow;
+}
+
+.robotics-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left var(--transition-medium);
+}
+
+.robotics-btn:hover::before {
+    left: 100%;
+}
+
+/* CTA Principal mejorado */
+.btn-primary.robotics-btn.cta-primary {
+    background: var(--gradient-cta);
+    color: var(--text-white);
+    border: 2px solid transparent;
+    box-shadow: var(--shadow-lg), var(--shadow-cta);
+    animation: cta-glow 3s ease-in-out infinite;
+    font-size: 1.1rem;
+    padding: 1rem 2rem;
+}
+
+.btn-primary.robotics-btn.cta-primary:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: var(--shadow-xl), 0 0 50px rgba(245, 158, 11, 0.8);
+    animation-play-state: paused;
+}
+
+.btn-primary.robotics-btn.cta-primary:active {
+    transform: translateY(-2px) scale(1.02);
+    transition: transform 0.1s ease-out;
+}
+
+/* CTA Secundario */
+.btn-primary.robotics-btn.cta-secondary {
+    background: var(--gradient-primary);
+    color: var(--text-white);
+    border: 2px solid transparent;
+    box-shadow: var(--shadow-md);
+}
+
+.btn-primary.robotics-btn.cta-secondary:hover {
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: var(--shadow-lg), var(--shadow-neon);
+}
+
+.btn-secondary.robotics-btn {
+    background: transparent;
+    color: var(--accent-color);
+    border: 2px solid var(--accent-color);
+}
+
+.btn-secondary.robotics-btn:hover {
+    background: var(--accent-color);
+    color: var(--text-white);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+/* Robot display mejorado */
+.hero-visual {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.robot-display {
+    position: relative;
+    width: 200px;
+    height: 300px;
+}
+
+.robot-body {
+    width: 120px;
+    height: 160px;
+    background: var(--gradient-tech);
+    border-radius: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 3px solid var(--accent-color);
+    box-shadow: var(--shadow-neon);
+    animation: robot-breathing 4s ease-in-out infinite;
+}
+
+/* MODO CLARO: Robot body con colores visibles */
+[data-bs-theme="claro"] .robot-body {
+    background: linear-gradient(135deg, #334155 0%, #475569 100%);
+    border-color: #0F4C81;
+}
+
+.robot-body::before {
+    content: '';
+    position: absolute;
+    width: 60px;
+    height: 80px;
+    background: var(--gradient-primary);
+    border-radius: 15px;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 2px solid var(--secondary-color);
+}
+
+/* MODO CLARO: Robot body interior */
+[data-bs-theme="claro"] .robot-body::before {
+    background: linear-gradient(135deg, #0F4C81 0%, #1D4ED8 100%);
+}
+
+.robot-sensors {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+}
+
+.robot-sensors::before,
+.robot-sensors::after {
+    content: '';
+    width: 12px;
+    height: 12px;
+    background: var(--success-color);
+    border-radius: 50%;
+    box-shadow: 0 0 10px var(--success-color);
+    animation: pulse 2s infinite alternate;
+}
+
+.status-lights {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+}
+
+.led {
+    width: 8px;
+    height: 8px;
+    background: var(--text-muted);
+    border-radius: 50%;
+    transition: all var(--transition-fast);
+}
+
+.led.active {
+    background: var(--warning-color);
+    box-shadow: 0 0 10px var(--warning-color);
+    animation: pulse 1.5s infinite;
+}
+
+/* Sección curriculum */
+.curriculum-section {
+    padding: 6rem 0;
+    background: var(--bg-light);
+    position: relative;
+}
+
+/* MODO CLARO: Curriculum section con fondo secundario */
+[data-bs-theme="claro"] .curriculum-section {
+    background: var(--bg-secondary);
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.section-header h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+}
+
+/* MODO CLARO: Section header con contraste */
+[data-bs-theme="claro"] .curriculum-section .section-header h2 {
+    color: var(--text-primary);
+}
+
+.section-header p {
+    font-size: 1.1rem;
+    color: var(--text-light);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* MODO CLARO: Section header párrafo con contraste adecuado */
+[data-bs-theme="claro"] .section-header p {
+    color: #1E293B;
+    font-weight: 500;
+}
+
+[data-bs-theme="claro"] .curriculum-section .section-header p {
+    color: #1E293B;
+}
+
+.curriculum-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.year-card {
+    background: var(--text-white);
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-medium);
+    position: relative;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(30px);
+    will-change: transform, box-shadow;
+}
+
+/* MODO OSCURO: Year cards con fondo secundario */
+[data-bs-theme="oscuro"] .year-card {
+    background: var(--bg-secondary);
+    border: 2px solid var(--surface-border);
+}
+
+[data-bs-theme="oscuro"] .year-card h3,
+[data-bs-theme="oscuro"] .year-card h4 {
+    color: var(--text-primary);
+}
+
+[data-bs-theme="oscuro"] .year-description {
+    color: var(--text-secondary);
+}
+
+.year-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: var(--gradient-primary);
+    transform: scaleY(0);
+    transition: transform var(--transition-medium);
+}
+
+.year-card:hover::before,
+.year-card.animate::before {
+    transform: scaleY(1);
+}
+
+.year-card.animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.year-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-xl);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.year-badge {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.year-number {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--primary-color);
+    background: var(--gradient-primary);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.year-label {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.progress-indicator {
+    width: 60px;
+    height: 4px;
+    background: var(--bg-secondary);
+    border-radius: 2px;
+    position: relative;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 0;
+    height: 100%;
+    background: var(--gradient-primary);
+    border-radius: 2px;
+    transition: width 2s ease-in-out;
+}
+
+.year-card.animate .progress-bar {
+    width: 100%;
+}
+
+.card-content h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+}
+
+.year-description {
+    color: var(--text-light);
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.subjects-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* Subject items mejorados */
+.subject-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem;
+    background: var(--bg-secondary);
+    border-radius: 0.5rem;
+    transition: all var(--transition-bounce);
+    will-change: transform, box-shadow;
+}
+
+/* MODO OSCURO: Subject items con mejor contraste */
+[data-bs-theme="oscuro"] .subject-item {
+    background: var(--bg-darker);
+    border: 1px solid var(--surface-border);
+}
+
+[data-bs-theme="oscuro"] .subject-item:hover {
+    background: var(--bg-dark);
+}
+
+[data-bs-theme="oscuro"] .subject-item.highlight {
+    background: linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%);
+}
+
+[data-bs-theme="oscuro"] .subject-info h4 {
+    color: var(--text-primary);
+}
+
+[data-bs-theme="oscuro"] .subject-info p {
+    color: var(--text-secondary);
+}
+
+.subject-item:hover {
+    background: var(--bg-light);
+    transform: translateX(8px);
+    box-shadow: var(--shadow-md);
+}
+
+.subject-item.highlight {
+    background: var(--gradient-primary);
+    color: var(--text-white);
+}
+
+.subject-item.highlight .subject-info h4,
+.subject-item.highlight .subject-info p {
+    color: var(--text-white);
+}
+
+.subject-icon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+    margin-top: 0.25rem;
+}
+
+.subject-info h4 {
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 0.25rem;
+}
+
+.subject-info p {
+    color: var(--text-light);
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+/* Sección features */
+.features-section {
+    padding: 6rem 0;
+    background: var(--bg-secondary);
+}
+
+/* MODO OSCURO: Features section con fondo primario */
+[data-bs-theme="oscuro"] .features-section {
+    background: var(--bg-primary);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.feature-card {
+    background: var(--text-white);
+    padding: 2.5rem 2rem;
+    border-radius: 1rem;
+    text-align: center;
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-medium);
+    opacity: 0;
+    transform: translateY(30px);
+    will-change: transform, box-shadow;
+}
+
+/* MODO OSCURO: Feature cards con contraste mejorado */
+[data-bs-theme="oscuro"] .feature-card {
+    background: var(--bg-secondary);
+    border: 2px solid var(--surface-border);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+[data-bs-theme="oscuro"] .feature-card h3 {
+    color: var(--text-primary);
+}
+
+[data-bs-theme="oscuro"] .feature-card p {
+    color: var(--text-secondary);
+}
+
+[data-bs-theme="oscuro"] .feature-card:hover {
+    background: var(--surface-1);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
+}
+
+.feature-card.animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.feature-card:hover {
+    transform: translateY(-12px);
+    box-shadow: var(--shadow-xl);
+}
+
+.feature-icon {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+    display: inline-block;
+    animation: float-vertical 3s ease-in-out infinite;
+}
+
+.feature-card:nth-child(2) .feature-icon {
+    animation-delay: -1s;
+}
+
+.feature-card:nth-child(3) .feature-icon {
+    animation-delay: -2s;
+}
+
+.feature-card h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+}
+
+.feature-card p {
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+/* Sección de inscripción */
+.inscription-section {
+    padding: 6rem 0;
+    background: var(--gradient-tech);
+    color: var(--text-white);
+    position: relative;
+}
+
+/* MODO CLARO: Inscription section con gradiente azul */
+[data-bs-theme="claro"] .inscription-section {
+    background: linear-gradient(135deg, #0F4C81 0%, #1E40AF 100%);
+}
+
+.inscription-section .section-header h2 {
+    color: var(--text-white);
+}
+
+/* MODO CLARO: Inscription headers con blanco */
+[data-bs-theme="claro"] .inscription-section .section-header h2 {
+    color: #FFFFFF;
+}
+
+.inscription-section .section-header p {
+    color: var(--text-light);
+}
+
+/* MODO CLARO: Inscription párrafo con mejor contraste */
+[data-bs-theme="claro"] .inscription-section .section-header p {
+    color: #E2E8F0;
+}
+
+.inscription-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.inscription-info {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 3rem 2.5rem;
+    border-radius: 1rem;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: var(--shadow-xl);
+}
+
+/* MODO CLARO: Inscription info con fondo blanco opaco */
+[data-bs-theme="claro"] .inscription-info {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(15, 76, 129, 0.3);
+}
+
+/* MODO OSCURO: Inscription info mantener estilo actual */
+[data-bs-theme="oscuro"] .inscription-info {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.inscription-info h3 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text-white);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+/* MODO CLARO: Inscription info h3 con azul oscuro */
+[data-bs-theme="claro"] .inscription-info h3 {
+    color: #0F4C81;
+}
+
+/* MODO OSCURO: Inscription info h3 con blanco */
+[data-bs-theme="oscuro"] .inscription-info h3 {
+    color: #FFFFFF;
+}
+
+.inscription-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 2.5rem;
+}
+
+.inscription-list li {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 0;
+    font-size: 1.1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* MODO CLARO: Bordes de lista con azul suave */
+[data-bs-theme="claro"] .inscription-list li {
+    border-bottom: 1px solid rgba(15, 76, 129, 0.15);
+}
+
+/* MODO OSCURO: Bordes de lista con blanco */
+[data-bs-theme="oscuro"] .inscription-list li {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.inscription-list li:last-child {
+    border-bottom: none;
+}
+
+/* MODO CLARO: Texto de lista con gris oscuro (excepto iconos) */
+[data-bs-theme="claro"] .inscription-list li span:not(.list-icon) {
+    color: #1E293B;
+    font-weight: 500;
+}
+
+/* MODO OSCURO: Texto de lista con blanco */
+[data-bs-theme="oscuro"] .inscription-list li span {
+    color: #F8FAFC;
+}
+
+.list-icon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+/* MODO CLARO: Iconos sin filtros */
+[data-bs-theme="claro"] .list-icon {
+    filter: none;
+    opacity: 1;
+}
+
+.cta-container {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Contenedor general */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* Tema oscuro específico */
+[data-bs-theme="oscuro"] .year-card,
+[data-bs-theme="oscuro"] .feature-card {
+    background: var(--bg-secondary);
+    color: var(--text-dark);
+}
+
+[data-bs-theme="oscuro"] .subject-item {
+    background: var(--bg-dark);
+}
+
+[data-bs-theme="oscuro"] .subject-item:hover {
+    background: var(--bg-darker);
+}
+
+/* Animación de ripple optimizada */
+@keyframes ripple {
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+
+/* Animaciones de partículas optimizadas */
+@keyframes particle-float {
+    0% {
+        transform: translate(0, 0) scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(var(--particle-x, 0), var(--particle-y, -100px)) scale(0.5);
+        opacity: 0;
+    }
+}
+
+/* Optimizaciones de performance */
+.floating-elements > *,
+.robot-body,
+.led,
+.subject-item,
+.feature-card,
+.year-card {
+    backface-visibility: hidden;
+    perspective: 1000px;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Responsive mejorado */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 4rem 0;
+    }
+    
+    .hero-section .container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .hero-visual {
+        order: -1;
+        padding: 1rem;
+    }
+    
+    .robot-display {
+        width: 150px;
+        height: 200px;
+    }
+    
+    .robot-body {
+        width: 100px;
+        height: 140px;
+    }
+    
+    .curriculum-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .year-card {
+        padding: 1.5rem;
+    }
+    
+    .hero-buttons {
+        justify-content: center;
+    }
+    
+    .robotics-btn {
+        flex: 1;
+        max-width: 250px;
+    }
+    
+    .btn-primary.robotics-btn.cta-primary {
+        font-size: 1rem;
+        padding: 0.875rem 1.5rem;
+    }
+    
+    .curriculum-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .section-header h2 {
+        font-size: 2rem;
+    }
+    
+    .inscription-info {
+        padding: 2rem 1.5rem;
+    }
+    
+    .cta-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-description {
+        font-size: 1rem;
+    }
+    
+    .robotics-btn {
+        padding: 0.75rem 1.25rem;
+        font-size: 0.9rem;
+    }
+    
+    .curriculum-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .year-card {
+        padding: 1rem;
+    }
+}
+/* ============================================
+   ESTILOS DE IMPRESIÓN - Curso de Robótica
+   ============================================ */
+
+@media print {
+    /* Reset general para impresión */
+    * {
+        box-shadow: none !important;
+        text-shadow: none !important;
+        animation: none !important;
+        transition: none !important;
+    }
+
+    /* Ocultar elementos innecesarios */
+    #header-placeholder,
+    #footer-placeholder,
+    #theme-toggle-placeholder,
+    #arrow-button-placeholder,
+    #preloader-placeholder,
+    .floating-elements,
+    .robotics-background,
+    .hero-buttons,
+    .cta-container,
+    .btn-primary,
+    .btn-secondary,
+    .robotics-btn,
+    .status-lights,
+    .progress-indicator,
+    .robot-sensors,
+    .led,
+    .led-dot,
+    .circuit-line,
+    .binary-code,
+    .hero-visual,
+    .robot-display,
+    .feature-icon {
+        display: none !important;
+    }
+
+    /* Configuración de página */
+    @page {
+        margin: 2cm;
+        size: A4 portrait;
+    }
+
+    /* Fondo blanco y texto negro */
+    body {
+        background: white !important;
+        color: black !important;
+        font-size: 12pt;
+        line-height: 1.5;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* Contenedor principal */
+    main,
+    #main-content {
+        background: white !important;
+        color: black !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .container {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    /* Secciones */
+    section {
+        background: white !important;
+        page-break-inside: avoid;
+        margin-bottom: 1.5cm;
+        padding: 0 !important;
+    }
+
+    .hero-section {
+        min-height: auto !important;
+        padding: 0 !important;
+        margin-bottom: 1cm;
+    }
+
+    .curriculum-section,
+    .features-section,
+    .inscription-section {
+        background: white !important;
+        padding: 0 !important;
+    }
+
+    /* Títulos principales */
+    h1, .hero-title {
+        font-size: 24pt !important;
+        font-weight: bold !important;
+        color: black !important;
+        margin-bottom: 0.5cm !important;
+        background: none !important;
+        -webkit-text-fill-color: black !important;
+        page-break-after: avoid;
+    }
+
+    .title-line,
+    .subtitle-line {
+        color: black !important;
+        background: none !important;
+        -webkit-text-fill-color: black !important;
+    }
+
+    h2 {
+        font-size: 18pt !important;
+        font-weight: bold !important;
+        color: black !important;
+        margin-top: 1cm !important;
+        margin-bottom: 0.5cm !important;
+        page-break-after: avoid;
+        border-bottom: 2px solid black;
+        padding-bottom: 0.2cm;
+    }
+
+    h3 {
+        font-size: 14pt !important;
+        font-weight: bold !important;
+        color: black !important;
+        margin-top: 0.5cm !important;
+        margin-bottom: 0.3cm !important;
+        page-break-after: avoid;
+    }
+
+    h4 {
+        font-size: 12pt !important;
+        font-weight: bold !important;
+        color: black !important;
+        margin-top: 0.3cm !important;
+        margin-bottom: 0.2cm !important;
+    }
+
+    /* Párrafos */
+    p,
+    .hero-description,
+    .year-description {
+        font-size: 11pt !important;
+        color: black !important;
+        line-height: 1.5 !important;
+        margin-bottom: 0.4cm !important;
+        text-align: justify;
+    }
+
+    /* Section headers */
+    .section-header {
+        margin-bottom: 0.8cm !important;
+    }
+
+    .section-header h2 {
+        color: black !important;
+    }
+
+    .section-header p {
+        color: #333 !important;
+        font-size: 11pt !important;
+    }
+
+    /* Cards de año */
+    .curriculum-grid {
+        display: block !important;
+        width: 100% !important;
+    }
+
+    .year-card {
+        background: white !important;
+        border: 2px solid black !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        margin-bottom: 0.8cm !important;
+        padding: 0.5cm !important;
+        page-break-inside: avoid;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+
+    .year-card::before {
+        display: none !important;
+    }
+
+    .card-header {
+        border-bottom: 1px solid #ccc;
+        padding-bottom: 0.3cm;
+        margin-bottom: 0.4cm;
+    }
+
+    .year-badge {
+        display: flex;
+        align-items: center;
+        gap: 0.5cm;
+    }
+
+    .year-number {
+        font-size: 16pt !important;
+        font-weight: bold !important;
+        color: black !important;
+        background: none !important;
+        -webkit-text-fill-color: black !important;
+    }
+
+    .year-label {
+        font-size: 12pt !important;
+        color: black !important;
+    }
+
+    /* Lista de materias */
+    .subjects-list {
+        margin-top: 0.4cm;
+    }
+
+    .subject-item {
+        background: white !important;
+        border: 1px solid #ccc !important;
+        border-radius: 0 !important;
+        padding: 0.3cm !important;
+        margin-bottom: 0.3cm !important;
+        page-break-inside: avoid;
+        transform: none !important;
+    }
+
+    .subject-item.highlight {
+        background: #f0f0f0 !important;
+        border: 2px solid black !important;
+    }
+
+    .subject-icon {
+        font-size: 14pt !important;
+        margin-right: 0.3cm;
+    }
+
+    .subject-info h4 {
+        color: black !important;
+        font-size: 11pt !important;
+    }
+
+    .subject-info p {
+        color: #333 !important;
+        font-size: 10pt !important;
+    }
+
+    /* Features */
+    .features-grid {
+        display: block !important;
+        width: 100% !important;
+    }
+
+    .feature-card {
+        background: white !important;
+        border: 1px solid #ccc !important;
+        border-radius: 0 !important;
+        padding: 0.4cm !important;
+        margin-bottom: 0.5cm !important;
+        page-break-inside: avoid;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+
+    .feature-card h3 {
+        color: black !important;
+    }
+
+    .feature-card p {
+        color: #333 !important;
+    }
+
+    /* Sección de inscripción */
+    .inscription-info {
+        background: white !important;
+        border: 2px solid black !important;
+        border-radius: 0 !important;
+        padding: 0.5cm !important;
+        backdrop-filter: none !important;
+    }
+
+    .inscription-info h3 {
+        color: black !important;
+    }
+
+    .inscription-list {
+        margin: 0.5cm 0;
+    }
+
+    .inscription-list li {
+        color: black !important;
+        border-bottom: 1px solid #ccc !important;
+        padding: 0.2cm 0 !important;
+    }
+
+    .inscription-list li span {
+        color: black !important;
+    }
+
+    .list-icon {
+        margin-right: 0.3cm;
+    }
+
+    /* Links */
+    a {
+        color: black !important;
+        text-decoration: underline !important;
+    }
+
+    a[href]:after {
+        content: " (" attr(href) ")";
+        font-size: 9pt;
+        color: #666;
+    }
+
+    /* Evitar cortes de página inapropiados */
+    h1, h2, h3, h4, h5, h6 {
+        page-break-after: avoid;
+    }
+
+    ul, ol {
+        page-break-before: avoid;
+    }
+
+    /* Optimización de colores para impresión */
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        color-adjust: exact !important;
+    }
+
+    /* Hero content */
+    .hero-content {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+}

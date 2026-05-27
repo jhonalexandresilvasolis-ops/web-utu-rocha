@@ -1,0 +1,933 @@
+/* Variables de Colores - Temática Automotriz */
+:root {
+    /* Colores Principales */
+    --primary-color: #1a237e;
+    --secondary-color: #ff4444;
+    --accent-color: #ffa000;
+    
+    /* Backgrounds */
+    --bg-light: #f8faff;
+    --bg-dark: #0d1421;
+    --bg-card: #ffffff;
+    --bg-card-hover: #f0f4ff;
+    
+    /* Text Colors */
+    --text-dark: #1a1a2e;
+    --text-light: #4a5568;
+    --text-white: #ffffff;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, #1a237e 0%, #3949ab 100%);
+    --gradient-secondary: linear-gradient(135deg, #ff4444 0%, #ff6b6b 100%);
+    --gradient-accent: linear-gradient(135deg, #ffa000 0%, #ffb74d 100%);
+    --gradient-background: linear-gradient(135deg, #f8faff 0%, #e3f2fd 100%);
+    
+    /* Shadows */
+    --shadow-sm: 0 2px 4px rgba(0,0,0,0.1);
+    --shadow-md: 0 4px 12px rgba(0,0,0,0.15);
+    --shadow-lg: 0 8px 25px rgba(0,0,0,0.2);
+    --shadow-glow: 0 0 20px rgba(26, 35, 126, 0.3);
+    
+    /* Border Radius */
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+}
+
+/* Tema Oscuro */
+[data-bs-theme="oscuro"] {
+    --bg-light: #0d1421;
+    --bg-dark: #1a1a2e;
+    --bg-card: #16213e;
+    --bg-card-hover: #1e2a4a;
+    --text-dark: #f5f5f5;
+    --text-light: #d1dae6;
+    --gradient-background: linear-gradient(135deg, #0d1421 0%, #1a1a2e 100%);
+    --shadow-sm: 0 2px 4px rgba(0,0,0,0.3);
+    --shadow-md: 0 4px 12px rgba(0,0,0,0.4);
+    --shadow-lg: 0 8px 25px rgba(0,0,0,0.5);
+}
+
+/* Reset y Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--gradient-background);
+    color: var(--text-dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Fondo Animado */
+.animated-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.floating-element {
+    position: absolute;
+    color: var(--primary-color);
+    font-size: 2rem;
+    opacity: 0.1;
+    animation: float 6s ease-in-out infinite;
+}
+
+.floating-element:nth-child(1) { 
+    top: 20%; 
+    left: 10%; 
+    animation-delay: 0s; 
+    font-size: 3rem;
+}
+
+.floating-element:nth-child(2) { 
+    top: 60%; 
+    right: 15%; 
+    animation-delay: 1s; 
+    font-size: 2.5rem;
+}
+
+.floating-element:nth-child(3) { 
+    top: 30%; 
+    right: 25%; 
+    animation-delay: 2s; 
+    font-size: 2rem;
+}
+
+.floating-element:nth-child(4) { 
+    bottom: 30%; 
+    left: 20%; 
+    animation-delay: 3s; 
+    font-size: 2.8rem;
+}
+
+.floating-element:nth-child(5) { 
+    bottom: 20%; 
+    right: 30%; 
+    animation-delay: 4s; 
+    font-size: 2.2rem;
+}
+
+.floating-element:nth-child(6) { 
+    top: 50%; 
+    left: 5%; 
+    animation-delay: 5s; 
+    font-size: 2.4rem;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    25% { transform: translateY(-20px) rotate(5deg); }
+    50% { transform: translateY(-10px) rotate(-3deg); }
+    75% { transform: translateY(-15px) rotate(2deg); }
+}
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--gradient-background);
+    overflow: hidden;
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.gradient-text {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    color: var(--text-light);
+    margin-bottom: 2rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--bg-card);
+    color: var(--primary-color);
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    margin-bottom: 2rem;
+    font-weight: 600;
+    border: 2px solid var(--primary-color);
+}
+
+[data-bs-theme="oscuro"] .hero-badge {
+    background: var(--bg-card);
+    color: var(--text-dark);
+    border-color: #3949ab;
+}
+
+/* Botones */
+.cta-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+
+.btn-primary-custom {
+    background: var(--gradient-primary);
+    border: none;
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+    box-shadow: var(--shadow-md);
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.btn-primary-custom:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+    background: linear-gradient(135deg, #0d1421 0%, #1a237e 100%);
+}
+
+.btn-secondary-custom {
+    background: var(--gradient-secondary);
+    border: none;
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+    box-shadow: var(--shadow-md);
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.btn-secondary-custom:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+    background: linear-gradient(135deg, #cc1a1a 0%, #ff4444 100%);
+}
+
+.btn-outline-custom {
+    background: var(--bg-card);
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 1rem 2rem;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.btn-outline-custom:hover {
+    background: var(--primary-color);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+[data-bs-theme="oscuro"] .btn-outline-custom {
+    background: var(--bg-card);
+    border-color: #5393F2;
+    color: #5393F2;
+}
+
+[data-bs-theme="oscuro"] .btn-outline-custom:hover {
+    background: #5393F2;
+    color: white;
+    border-color: #5393F2;
+}
+
+/* Secciones */
+.section-title {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.section-title i {
+    color: var(--primary-color);
+    font-size: 0.8em;
+}
+
+[data-bs-theme="oscuro"] .section-title i {
+    color: #5393F2;
+}
+
+.section-subtitle {
+    font-size: 1.125rem;
+    color: var(--text-light);
+    max-width: 600px;
+    margin: 0 auto 3rem;
+}
+
+/* Academic Program */
+.academic-program {
+    background: var(--bg-light);
+    position: relative;
+}
+
+.year-card {
+    background: var(--bg-card);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    height: 100%;
+    box-shadow: var(--shadow-md);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.year-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: var(--gradient-primary);
+}
+
+.year-card[data-year="2"]::before {
+    background: var(--gradient-secondary);
+}
+
+.year-card[data-year="3"]::before {
+    background: var(--gradient-accent);
+}
+
+.year-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+}
+
+.year-header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.year-number {
+    font-size: 3rem;
+    font-weight: 900;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    line-height: 1;
+}
+
+.year-card[data-year="2"] .year-number {
+    background: var(--gradient-secondary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.year-card[data-year="3"] .year-number {
+    background: var(--gradient-accent);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.year-header h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin: 0.5rem 0;
+}
+
+.year-subtitle {
+    color: var(--text-light);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.year-icon {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.year-icon i {
+    font-size: 3rem;
+    color: var(--primary-color);
+}
+
+.year-card[data-year="2"] .year-icon i {
+    color: var(--secondary-color);
+}
+
+.year-card[data-year="3"] .year-icon i {
+    color: var(--accent-color);
+}
+
+[data-bs-theme="oscuro"] .year-icon i {
+    color: #5393F2;
+}
+
+[data-bs-theme="oscuro"] .year-card[data-year="2"] .year-icon i {
+    color: #ff6b6b;
+}
+
+[data-bs-theme="oscuro"] .year-card[data-year="3"] .year-icon i {
+    color: #ffb74d;
+}
+
+.year-content p {
+    color: var(--text-light);
+    margin-bottom: 1.5rem;
+    line-height: 1.7;
+}
+
+.year-highlights {
+    list-style: none;
+    padding: 0;
+}
+
+.year-highlights li {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+    color: var(--text-dark);
+}
+
+.year-highlights i {
+    color: var(--primary-color);
+    font-size: 0.9rem;
+}
+
+[data-bs-theme="oscuro"] .year-highlights i {
+    color: #5393F2;
+}
+
+/* Tools Section */
+.tools-section {
+    background: var(--bg-card);
+}
+
+.tool-card {
+    background: var(--bg-light);
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.3s ease;
+    height: 100%;
+    cursor: pointer;
+}
+
+.tool-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+    background: var(--bg-card-hover);
+}
+
+.tool-icon {
+    width: 80px;
+    height: 80px;
+    background: var(--gradient-primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    box-shadow: var(--shadow-glow);
+}
+
+.tool-icon i {
+    font-size: 2rem;
+    color: white;
+}
+
+.tool-card h4 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+}
+
+.tool-card p {
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+/* CTA Section - CONTRASTE MEJORADO */
+.cta-section {
+    background: var(--gradient-primary);
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+[data-bs-theme="oscuro"] .cta-section {
+    background: linear-gradient(135deg, #0d1421 0%, #1a237e 100%);
+}
+
+.cta-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="white" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="white" opacity="0.1"/><circle cx="50" cy="50" r="1" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+}
+
+.cta-content {
+    position: relative;
+    z-index: 1;
+}
+
+.cta-content h2 {
+    font-size: clamp(2rem, 4vw, 2.5rem);
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #ffffff;
+}
+
+.cta-content p {
+    font-size: 1.125rem;
+    color: #f5f5f5;
+    margin-bottom: 2rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    font-weight: 500;
+}
+
+[data-bs-theme="oscuro"] .cta-content h2 {
+    color: #ffffff;
+}
+
+[data-bs-theme="oscuro"] .cta-content p {
+    color: #e2e8f0;
+}
+
+/* Botones CTA mejorados */
+.cta-section .btn-primary-custom {
+    background: rgba(255, 255, 255, 0.15);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    color: #ffffff;
+    backdrop-filter: blur(10px);
+}
+
+.cta-section .btn-primary-custom:hover {
+    background: rgba(255, 255, 255, 0.25);
+    border-color: rgba(255, 255, 255, 0.5);
+    transform: translateY(-2px);
+}
+
+.cta-section .btn-outline-custom {
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.cta-section .btn-outline-custom:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: #ffffff;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* Animaciones */
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.animate-on-scroll.animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.animate-on-scroll:nth-child(2) { transition-delay: 0.1s; }
+.animate-on-scroll:nth-child(3) { transition-delay: 0.2s; }
+.animate-on-scroll:nth-child(4) { transition-delay: 0.3s; }
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-title {
+        text-align: center;
+    }
+    
+    .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .btn-primary-custom,
+    .btn-secondary-custom,
+    .btn-outline-custom {
+        width: 100%;
+        max-width: 280px;
+        justify-content: center;
+    }
+    
+    .year-card {
+        margin-bottom: 2rem;
+    }
+    
+    .floating-element {
+        display: none;
+    }
+}
+
+@media (max-width: 576px) {
+    .section-title {
+        font-size: 2rem;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .hero-badge {
+        flex-direction: column;
+        gap: 0.25rem;
+        text-align: center;
+    }
+}
+
+/* Scroll Behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Focus States */
+button:focus {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
+/* Loading States */
+.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+    :root {
+        --shadow-sm: 0 2px 4px rgba(0,0,0,0.5);
+        --shadow-md: 0 4px 12px rgba(0,0,0,0.6);
+        --shadow-lg: 0 8px 25px rgba(0,0,0,0.7);
+    }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    .floating-element {
+        animation: none;
+    }
+    
+    .animate-on-scroll {
+        transition: none;
+    }
+    
+    .year-card:hover,
+    .tool-card:hover,
+    .btn-primary-custom:hover,
+    .btn-secondary-custom:hover {
+        transform: none;
+    }
+}
+/* ============================================
+   ESTILOS DE IMPRESIÓN OPTIMIZADOS
+   ============================================ */
+@media print {
+    /* Ocultar elementos innecesarios */
+    #preloader-placeholder,
+    #header-placeholder,
+    #theme-toggle-placeholder,
+    #arrow-button-placeholder,
+    #footer-placeholder,
+    .animated-background,
+    .floating-element,
+    .cta-buttons,
+    .btn-primary-custom,
+    .btn-secondary-custom,
+    .btn-outline-custom,
+    nav,
+    header,
+    footer,
+    .social-links,
+    .sidebar-navigation {
+        display: none !important;
+    }
+
+    /* Reset de página y márgenes */
+    * {
+        box-shadow: none !important;
+        text-shadow: none !important;
+    }
+
+    body {
+        background: white !important;
+        color: black !important;
+        font-size: 12pt;
+        line-height: 1.5;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* Contenedor principal */
+    main {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 1cm !important;
+    }
+
+    /* Hero Section */
+    .hero-section {
+        min-height: auto !important;
+        background: white !important;
+        padding: 0 !important;
+        page-break-after: always;
+    }
+
+    .hero-title {
+        color: black !important;
+        font-size: 24pt !important;
+        margin-bottom: 10pt;
+    }
+
+    .gradient-text {
+        background: none !important;
+        -webkit-text-fill-color: black !important;
+        color: black !important;
+    }
+
+    .hero-subtitle {
+        color: #333 !important;
+        font-size: 12pt !important;
+        margin-bottom: 15pt;
+    }
+
+    .hero-badge {
+        background: white !important;
+        border: 1pt solid black !important;
+        color: black !important;
+        padding: 5pt 10pt;
+        margin-bottom: 15pt;
+        display: inline-block;
+    }
+
+    /* Secciones */
+    .academic-program,
+    .tools-section,
+    .cta-section {
+        background: white !important;
+        padding: 15pt 0 !important;
+        page-break-inside: avoid;
+    }
+
+    .section-title {
+        color: black !important;
+        font-size: 18pt !important;
+        margin-bottom: 10pt;
+        border-bottom: 2pt solid black;
+        padding-bottom: 5pt;
+    }
+
+    .section-title i {
+        color: black !important;
+    }
+
+    .section-subtitle {
+        color: #333 !important;
+        font-size: 11pt !important;
+        margin-bottom: 15pt;
+    }
+
+    /* Tarjetas de año */
+    .year-card {
+        background: white !important;
+        border: 1pt solid #ccc !important;
+        border-radius: 0 !important;
+        padding: 10pt !important;
+        margin-bottom: 15pt;
+        page-break-inside: avoid;
+    }
+
+    .year-card::before {
+        display: none !important;
+    }
+
+    .year-number {
+        background: none !important;
+        -webkit-text-fill-color: black !important;
+        color: black !important;
+        font-size: 24pt !important;
+    }
+
+    .year-header h3 {
+        color: black !important;
+        font-size: 14pt !important;
+    }
+
+    .year-subtitle {
+        color: #666 !important;
+        font-size: 10pt !important;
+    }
+
+    .year-icon i {
+        color: black !important;
+        font-size: 18pt !important;
+    }
+
+    .year-content p {
+        color: black !important;
+        font-size: 11pt !important;
+        margin-bottom: 10pt;
+    }
+
+    .year-highlights {
+        margin: 0;
+        padding-left: 15pt;
+    }
+
+    .year-highlights li {
+        color: black !important;
+        font-size: 10pt !important;
+        margin-bottom: 5pt;
+        list-style-type: disc;
+    }
+
+    .year-highlights i {
+        display: none;
+    }
+
+    /* Tarjetas de herramientas */
+    .tool-card {
+        background: white !important;
+        border: 1pt solid #ccc !important;
+        padding: 10pt !important;
+        margin-bottom: 10pt;
+        page-break-inside: avoid;
+    }
+
+    .tool-icon {
+        width: auto !important;
+        height: auto !important;
+        background: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        margin-bottom: 5pt;
+    }
+
+    .tool-icon i {
+        color: black !important;
+        font-size: 16pt !important;
+    }
+
+    .tool-card h4 {
+        color: black !important;
+        font-size: 12pt !important;
+        margin-bottom: 5pt;
+    }
+
+    .tool-card p {
+        color: #333 !important;
+        font-size: 10pt !important;
+    }
+
+    /* CTA Section */
+    .cta-content h2 {
+        color: black !important;
+        font-size: 18pt !important;
+    }
+
+    .cta-content p {
+        color: black !important;
+        font-size: 11pt !important;
+    }
+
+    /* Grid responsive para impresión */
+    .row {
+        display: block !important;
+    }
+
+    .col-lg-4,
+    .col-lg-3,
+    .col-md-6,
+    .col-lg-8 {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    /* Evitar cortes de página */
+    h1, h2, h3, h4, h5, h6 {
+        page-break-after: avoid;
+        page-break-inside: avoid;
+    }
+
+    p, li {
+        page-break-inside: avoid;
+    }
+
+    /* Enlaces */
+    a {
+        color: black !important;
+        text-decoration: underline;
+    }
+
+    a[href]:after {
+        content: " (" attr(href) ")";
+        font-size: 9pt;
+        color: #666;
+    }
+
+    /* Ocultar URLs de iconos */
+    .fas:after,
+    .far:after,
+    .fab:after {
+        content: "" !important;
+    }
+}

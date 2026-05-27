@@ -1,0 +1,82 @@
+<!-- =====================================
+     BOTÓN FLECHA AL INICIO - ESTRUCTURA HTML CORREGIDA
+     Posicionamiento fijo garantizado
+     ===================================== -->
+
+<!-- Este div contiene el botón que aparecerá al hacer scroll -->
+<div id="boton-flecha-inicio" class="boton-flecha-container" role="navigation" aria-label="Navegación rápida">
+    <!-- Enlace que lleva al inicio de la página -->
+    <a href="#nav-buttons" 
+       class="boton-flecha" 
+       aria-label="Volver al inicio de la página" 
+       title="Ir al inicio"
+       tabindex="-1">
+        <!-- Icono de flecha hacia arriba -->
+        <svg class="flecha-icono" 
+             viewBox="0 0 24 24" 
+             fill="none" 
+             xmlns="http://www.w3.org/2000/svg"
+             aria-hidden="true"
+             focusable="false">
+            <path d="M12 5L12 19M12 5L7 10M12 5L17 10" 
+                  stroke="currentColor" 
+                  stroke-width="2.5" 
+                  stroke-linecap="round" 
+                  stroke-linejoin="round"/>
+        </svg>
+    </a>
+</div>
+
+<style>
+/* Estilos inline críticos como respaldo */
+#boton-flecha-inicio {
+    position: fixed !important;
+    bottom: 30px !important;
+    right: 30px !important;
+    z-index: 2147483647 !important;
+    pointer-events: auto !important;
+    isolation: isolate !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+</style>
+
+<script>
+// Script inline de emergencia para garantizar funcionamiento
+(function() {
+    'use strict';
+    
+    function forceFixedPosition() {
+        const btn = document.getElementById('boton-flecha-inicio');
+        if (!btn) return;
+        
+        // Mover al final del body si no está ahí
+        if (btn.parentElement !== document.body) {
+            document.body.appendChild(btn);
+        }
+        
+        // Forzar posición
+        btn.style.cssText = `
+            position: fixed !important;
+            bottom: 30px !important;
+            right: 30px !important;
+            z-index: 2147483647 !important;
+            pointer-events: auto !important;
+            isolation: isolate !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        `;
+    }
+    
+    // Ejecutar inmediatamente
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', forceFixedPosition);
+    } else {
+        forceFixedPosition();
+    }
+    
+    // Re-ejecutar después de carga
+    setTimeout(forceFixedPosition, 100);
+    setTimeout(forceFixedPosition, 500);
+})();
+</script>

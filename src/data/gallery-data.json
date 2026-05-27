@@ -1,0 +1,2517 @@
+{
+  "metadata": {
+    "title": "Momentos UTU - Galería de Fotos",
+    "description": "Colección de imágenes de eventos y actividades de la UTU",
+    "version": "1.0.0",
+    "lastUpdated": "2025-09-11",
+    "totalImages": 18,
+    "categories": 6
+  },
+  "settings": {
+    "imagesPerLoad": 6,
+    "enableLazyLoading": true,
+    "enableAnimations": true,
+    "showImageCounter": true,
+    "defaultImagePath": "img/",
+    "placeholderImage": "img/placeholder.webp",
+    "errorImage": "img/placeholder-error.webp",
+    "videoBaseUrl": "https://github.com/jhonass118-wq/Utu-Rocha/releases/download/v1.0/"
+  },
+  "categories": {
+    "muestras-fin-año": {
+      "id": "muestras-fin-año",
+      "title": "Muestras de fin de año",
+      "description": "Exposiciones y presentaciones de proyectos estudiantiles al finalizar el año académico",
+      "icon": "🎓",
+      "color": "#2563eb",
+      "images": [
+        {
+          "id": 1,
+          "filename": "muestra1.webp",
+          "src": "img/muestra1.webp",
+          "thumbnail": "img/thumbs/muestra1_thumb.webp",
+          "title": "Muestra de Turismo 2011",
+          "description": "Proyecto escolar de turismo La foto muestra una maqueta de un faro y otros elementos de un proyecto escolar sobre turismo.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [
+            "electrónica",
+            "proyectos",
+            "estudiantes",
+            "tecnología"
+          ],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "245KB"
+        },
+        {
+          "id": 2,
+          "filename": "muestra2.webp",
+          "src": "img/muestra2.webp",
+          "thumbnail": "img/thumbs/muestra2_thumb.webp",
+          "title": "Turismo",
+          "description": "Paisaje con maqueta de montañas La foto muestra una maqueta de un paisaje con dos montañas, un estanque y vegetación, sobre una mesa cubierta de tela amarilla.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [
+            "gastronomía",
+            "cocina",
+            "platos",
+            "creatividad"
+          ],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 3,
+          "filename": "muestra3.webp",
+          "src": "img/muestra3.webp",
+          "thumbnail": "img/thumbs/muestra3_thumb.webp",
+          "title": "Turismo",
+          "description": "La foto muestra una maqueta de una montaña hecha con papel arrugado, decorada con vegetación y dos imágenes circulares de un paisaje con agua.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [
+            "informática",
+            "software",
+            "programación",
+            "desarrollo"
+          ],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "189KB"
+        },
+        {
+          "id": 4,
+          "filename": "muestra4.webp",
+          "src": "img/muestra4.webp",
+          "thumbnail": "img/thumbs/muestra4_thumb.webp",
+          "title": "Mantenimiento",
+          "description": "La foto muestra una antigua máquina industrial de color verde con varios objetos encima, como cuadros y piezas de madera.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [
+            "mecánica",
+            "automotriz",
+            "herramientas",
+            "reparación"
+          ],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 5,
+          "filename": "muestra5.webp",
+          "src": "img/muestra5.webp",
+          "thumbnail": "img/thumbs/muestra5_thumb.webp",
+          "title": "Carpintería",
+          "description": "La foto muestra una mesa de trabajo con tres utensilios de madera tallados a mano (tenedor, cuchara y espátula) y un objeto decorativo con forma de mano.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 6,
+          "filename": "muestra6.webp",
+          "src": "img/muestra6.webp",
+          "thumbnail": "img/thumbs/muestra6_thumb.webp",
+          "title": "Capintería",
+          "description": "La foto muestra objetos de madera tallada, incluyendo un escudo de fútbol, un cerdo y otros utensilios..",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 7,
+          "filename": "muestra7.webp",
+          "src": "img/muestra7.webp",
+          "thumbnail": "img/thumbs/muestra7_thumb.webp",
+          "title": "Mecanica",
+          "description": "La foto muestra una mesa con varias herramientas de metal, parte de un proyecto escolar de primer año de mecánica.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 8,
+          "filename": "muestra8.webp",
+          "src": "img/muestra8.webp",
+          "thumbnail": "img/thumbs/muestra8_thumb.webp",
+          "title": "Musica",
+          "description": "La foto muestra instrumentos de percusión hechos a mano, parte de un proyecto escolar de un taller de mecánica.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 9,
+          "filename": "muestra9.webp",
+          "src": "img/muestra9.webp",
+          "thumbnail": "img/thumbs/muestra9_thumb.webp",
+          "title": "Mecanica",
+          "description": "La foto muestra una exhibición de tuberías y conectores, con un panel publicitario en el fondo.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 10,
+          "filename": "muestra10.webp",
+          "src": "img/muestra10.webp",
+          "thumbnail": "img/thumbs/muestra10_thumb.webp",
+          "title": "Mecanica",
+          "description": "La foto muestra una mesa de trabajo con una bomba de agua, varias herramientas y diferentes tipos de tuberías y conectores.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 11,
+          "filename": "muestra11.webp",
+          "src": "img/muestra11.webp",
+          "thumbnail": "img/thumbs/muestra11_thumb.webp",
+          "title": "Mantenimiento",
+          "description": "La foto muestra un tablero de exhibición con caños y accesorios de plástico de la marca Pollimex, incluyendo un mapa de Argentina hecho con los conectores.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 12,
+          "filename": "muestra12.webp",
+          "src": "img/muestra12.webp",
+          "thumbnail": "img/thumbs/muestra12_thumb.webp",
+          "title": "Electrónica",
+          "description": "La foto muestra un montaje de un circuito eléctrico con diferentes componentes conectados con cables.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 13,
+          "filename": "muestra13.webp",
+          "src": "img/muestra13.webp",
+          "thumbnail": "img/thumbs/muestra13_thumb.webp",
+          "title": "Mecanica",
+          "description": "La foto muestra tres máquinas de demostración con poleas y cables, utilizadas para enseñar principios de electricidad.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 14,
+          "filename": "muestra14.webp",
+          "src": "img/muestra14.webp",
+          "thumbnail": "img/thumbs/muestra14_thumb.webp",
+          "title": "automotores",
+          "description": "La foto muestra varias maquetas de carros y otros proyectos, probablemente de un taller de tecnología, exhibidos en una mesa.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 15,
+          "filename": "muestra15.webp",
+          "src": "img/muestra15.webp",
+          "thumbnail": "img/thumbs/muestra15_thumb.webp",
+          "title": "Costrucción",
+          "description": "La foto muestra varias maquetas de casas hechas con materiales reciclados, junto a una hoja con anotaciones de un proyecto escolar.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 16,
+          "filename": "muestra16.webp",
+          "src": "img/muestra16.webp",
+          "thumbnail": "img/thumbs/muestra16_thumb.webp",
+          "title": "Mecanica",
+          "description": "La foto muestra una caja de madera con una ventana, donde se ve una imagen de un hombre con un perro.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 17,
+          "filename": "muestra17.webp",
+          "src": "img/muestra17.webp",
+          "thumbnail": "img/thumbs/muestra17_thumb.webp",
+          "title": "Mecanica",
+          "description": "La foto muestra una caja de madera con el nombre Franco y un mensaje adentro.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 18,
+          "filename": "muestra18.webp",
+          "src": "img/muestra18.webp",
+          "thumbnail": "img/thumbs/muestra18_thumb.webp",
+          "title": "Turiso",
+          "description": "La foto muestra una maqueta de un parque en una ciudad, con árboles, bancos y edificios.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 19,
+          "filename": "muestra19.webp",
+          "src": "img/muestra19.webp",
+          "thumbnail": "img/thumbs/muestra19_thumb.webp",
+          "title": "Turismo",
+          "description": "La foto muestra una maqueta de un hábitat natural con un animal. La otra muestra un proyecto escolar sobre turismo.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 20,
+          "filename": "muestra20.webp",
+          "src": "img/muestra20.webp",
+          "thumbnail": "img/thumbs/muestra20_thumb.webp",
+          "title": "Cocina",
+          "description": " La foto muestra un plato de galletas cubiertas de chocolate y decoradas con confites y nueces.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 21,
+          "filename": "muestra21.webp",
+          "src": "img/muestra21.webp",
+          "thumbnail": "img/thumbs/muestra21_thumb.webp",
+          "title": "Cocina",
+          "description": "La foto muestra una exhibición de postres, incluyendo merengues, galletas y scones. ",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 22,
+          "filename": "muestra22.webp",
+          "src": "img/muestra22.webp",
+          "thumbnail": "img/thumbs/muestra22_thumb.webp",
+          "title": "Cocina",
+          "description": "La foto muestra una pizza con tomate, huevo y aceitunas.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 23,
+          "filename": "muestra23.webp",
+          "src": "img/muestra23.webp",
+          "thumbnail": "img/thumbs/muestra23_thumb.webp",
+          "title": "Cacina",
+          "description": "La foto muestra una exhibición de postres.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 24,
+          "filename": "muestra24.webp",
+          "src": "img/muestra24.webp",
+          "thumbnail": "img/thumbs/muestra24_thumb.webp",
+          "title": "Cacina",
+          "description": "La foto muestra una torta de merengue con frutillas y kiwi",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 25,
+          "filename": "muestra25.webp",
+          "src": "img/muestra25.webp",
+          "thumbnail": "img/thumbs/muestra25_thumb.webp",
+          "title": "Cacina",
+          "description": "La foto muestra una tarta de frutas con merengue.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 26,
+          "filename": "muestra26.webp",
+          "src": "img/muestra26.webp",
+          "thumbnail": "img/thumbs/muestra26_thumb.webp",
+          "title": "Estetica",
+          "description": " La foto muestra el peinado con un adorno floral de una persona.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 27,
+          "filename": "muestra27.webp",
+          "src": "img/muestra27.webp",
+          "thumbnail": "img/thumbs/muestra27_thumb.webp",
+          "title": "Cacina",
+          "description": "La foto muestra una exposición de tortas y otros postres en el mismo lugar.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 28,
+          "filename": "muestra28.webp",
+          "src": "img/muestra28.webp",
+          "thumbnail": "img/thumbs/muestra28_thumb.webp",
+          "title": "Cocina",
+          "description": " La foto muestra una mesa con platos de comida gourmet, copas y flores.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 29,
+          "filename": "muestra29.webp",
+          "src": "img/muestra29.webp",
+          "thumbnail": "img/thumbs/muestra29_thumb.webp",
+          "title": "Cacina",
+          "description": "La foto muestra una mesa elegantemente puesta con comida gourmet, copas y flores",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 30,
+          "filename": "muestra30.webp",
+          "src": "img/muestra30.webp",
+          "thumbnail": "img/thumbs/muestra30_thumb.webp",
+          "title": "Estetica",
+          "description": "La foto muestra una maqueta con un peinado.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 31,
+          "filename": "muestra31.webp",
+          "src": "img/muestra31.webp",
+          "thumbnail": "img/thumbs/muestra31_thumb.webp",
+          "title": "Estetica",
+          "description": "foto de peluquería, con una maqueta de un peinado.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 32,
+          "filename": "muestra32.webp",
+          "src": "img/muestra32.webp",
+          "thumbnail": "img/thumbs/muestra32_thumb.webp",
+          "title": "Estetica",
+          "description": "La foto muestra el peinado con un moño de una persona.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 33,
+          "filename": "muestra33.webp",
+          "src": "img/muestra33.webp",
+          "thumbnail": "img/thumbs/muestra33_thumb.webp",
+          "title": "Estetica",
+          "description": "La foto muestra el peinado con un moño de una persona.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 34,
+          "filename": "muestra34.webp",
+          "src": "img/muestra34.webp",
+          "thumbnail": "img/thumbs/muestra34_thumb.webp",
+          "title": "Estetica",
+          "description": "La foto muestra el peinado con una trenza y un rulo.",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 35,
+          "filename": "muestra35.webp",
+          "src": "img/muestra35.webp",
+          "thumbnail": "img/thumbs/muestra35_thumb.webp",
+          "title": "Estetica",
+          "description": "La  foto muestra una maqueta de un peinado",
+          "date": "2025-09-11",
+          "photographer": "Kazuya",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        }
+      ]
+    },
+    "actividades-escuela": {
+      "id": "actividades-escuela",
+      "title": "Actividades de la escuela",
+      "description": "Eventos, celebraciones y actividades extracurriculares de la institución",
+      "icon": "🏫",
+      "color": "#f59e0b",
+      "images": [
+        {
+          "id": 36,
+          "filename": "actividad1.webp",
+          "src": "img/actividad1.webp",
+          "thumbnail": "img/thumbs/actividad1_thumb.webp",
+          "title": "Recreación",
+          "description": "Grupo de jóvenes alrededor de sillas en un patio.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [
+            "celebración",
+            "estudiantes",
+            "recreación",
+            "cultura"
+          ],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "334KB"
+        },
+        {
+          "id": 37,
+          "filename": "actividad2.webp",
+          "src": "img/actividad2.webp",
+          "thumbnail": "img/thumbs/actividad2_thumb.webp",
+          "title": "Presentación",
+          "description": "Exposición con proyector en un salón con público.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [
+            "deporte",
+            "competencia",
+            "equipos",
+            "salud"
+          ],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "297KB"
+        },
+        {
+          "id": 38,
+          "filename": "actividad3.webp",
+          "src": "img/actividad3.webp",
+          "thumbnail": "img/thumbs/actividad3_thumb.webp",
+          "title": "UTU",
+          "description": "Patio techado de escuela con bicicletas estacionadas",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [
+            "conferencia",
+            "motivación",
+            "desarrollo",
+            "profesional"
+          ],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "221KB"
+        },
+        {
+          "id": 39,
+          "filename": "actividad4.webp",
+          "src": "img/actividad4.webp",
+          "thumbnail": "img/thumbs/actividad4_thumb.webp",
+          "title": "Jovenes",
+          "description": "Dos jóvenes posan, uno con corbata y el otro con gorro.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [
+            "ciencia",
+            "experimentos",
+            "investigación",
+            "innovación"
+          ],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 40,
+          "filename": "actividad5.webp",
+          "src": "img/actividad5.webp",
+          "thumbnail": "img/thumbs/actividad5_thumb.webp",
+          "title": "Reunión",
+          "description": "Grupo de estudiantes reunidos en un patio escolar.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 41,
+          "filename": "actividad6.webp",
+          "src": "img/actividad6.webp",
+          "thumbnail": "img/thumbs/actividad6_thumb.webp",
+          "title": "Cocina",
+          "description": "Taller de cocina con varias personas en un ambiente con mesas de acero inoxidable.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 42,
+          "filename": "actividad7.webp",
+          "src": "img/actividad7.webp",
+          "thumbnail": "img/thumbs/actividad7_thumb.webp",
+          "title": "Cocina",
+          "description": "Cocina con jóvenes preparando alimentos en una mesa de trabajo.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 43,
+          "filename": "actividad8.webp",
+          "src": "img/actividad8.webp",
+          "thumbnail": "img/thumbs/actividad8_thumb.webp",
+          "title": "Diplomas",
+          "description": "Dos mujeres conversan al aire libre, una sosteniendo papeles.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 44,
+          "filename": "actividad9.webp",
+          "src": "img/actividad9.webp",
+          "thumbnail": "img/thumbs/actividad9_thumb.webp",
+          "title": "Cocina",
+          "description": "Jóvenes cocinando con ollas grandes en una cocina.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 45,
+          "filename": "actividad10.webp",
+          "src": "img/actividad10.webp",
+          "thumbnail": "img/thumbs/actividad10_thumb.webp",
+          "title": "Cocina",
+          "description": "Comida recién hecha en una olla grande.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 46,
+          "filename": "actividad11.webp",
+          "src": "img/actividad11.webp",
+          "thumbnail": "img/thumbs/actividad11_thumb.webp",
+          "title": "Cocina",
+          "description": "Maíz dulce en un bol grande de metal.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 47,
+          "filename": "actividad12.webp",
+          "src": "img/actividad12.webp",
+          "thumbnail": "img/thumbs/actividad12_thumb.webp",
+          "title": "Cocina",
+          "description": "Alguien revolviendo una olla grande con una cuchara de madera.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 48,
+          "filename": "actividad13.webp",
+          "src": "img/actividad13.webp",
+          "thumbnail": "img/thumbs/actividad13_thumb.webp",
+          "title": "Cocina",
+          "description": "Taller de cocina con un grupo de jóvenes preparando comida.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 49,
+          "filename": "actividad14.webp",
+          "src": "img/actividad14.webp",
+          "thumbnail": "img/thumbs/actividad14_thumb.webp",
+          "title": "Cocina",
+          "description": "Mesa de madera con pilas de panqueques y bandejas.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 50,
+          "filename": "actividad15.webp",
+          "src": "img/actividad15.webp",
+          "thumbnail": "img/thumbs/actividad15_thumb.webp",
+          "title": "Cocina",
+          "description": "Cocina de escuela con estudiantes en un taller.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 51,
+          "filename": "actividad16.webp",
+          "src": "img/actividad16.webp",
+          "thumbnail": "img/thumbs/actividad16_thumb.webp",
+          "title": "Cocina",
+          "description": "Lechugas cocinándose en una olla grande",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 52,
+          "filename": "actividad17.webp",
+          "src": "img/actividad17.webp",
+          "thumbnail": "img/thumbs/actividad17_thumb.webp",
+          "title": "Cocina",
+          "description": "Grupo de jóvenes preparando y comiendo panqueques en una mesa.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 53,
+          "filename": "actividad18.webp",
+          "src": "img/actividad18.webp",
+          "thumbnail": "img/thumbs/actividad18_thumb.webp",
+          "title": "Cocina",
+          "description": "Bandejas con comida preparada, cubiertas con plástico, sobre una mesa.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 54,
+          "filename": "actividad19.webp",
+          "src": "img/actividad19.webp",
+          "thumbnail": "img/thumbs/actividad19_thumb.webp",
+          "title": "Cocina",
+          "description": "Hombre sonriente cocinando con una olla grande mientras es observado por otros.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 55,
+          "filename": "actividad20.webp",
+          "src": "img/actividad20.webp",
+          "thumbnail": "img/thumbs/actividad20_thumb.webp",
+          "title": "Presentación",
+          "description": "Hombre joven dando una presentación sobre Mi Primera Ola.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 56,
+          "filename": "actividad21.webp",
+          "src": "img/actividad21.webp",
+          "thumbnail": "img/thumbs/actividad21_thumb.webp",
+          "title": "Presentación",
+          "description": "Exposición de estudiantes sobre Jóvenes para un futuro sostenible.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 57,
+          "filename": "actividad22.webp",
+          "src": "img/actividad22.webp",
+          "thumbnail": "img/thumbs/actividad22_thumb.webp",
+          "title": "Patio",
+          "description": "Grupo de adolescentes sentados en un banco bajo un árbol en un patio.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 58,
+          "filename": "actividad23.webp",
+          "src": "img/actividad23.webp",
+          "thumbnail": "img/thumbs/actividad23_thumb.webp",
+          "title": "Viaje Montevideo",
+          "description": "Un grupo de gente posando en una foto grupal frente a las letras de la ciudad de Montevideo.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 59,
+          "filename": "actividad24.webp",
+          "src": "img/actividad24.webp",
+          "thumbnail": "img/thumbs/actividad24_thumb.webp",
+          "title": "Incursion",
+          "description": "Un grupo de personas posando en un sitio histórico con cuevas, rodeado de vegetación.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 60,
+          "filename": "actividad25.webp",
+          "src": "img/actividad25.webp",
+          "thumbnail": "img/thumbs/actividad25_thumb.webp",
+          "title": "UTU Francisco de los Santos",
+          "description": "Un grupo de jóvenes y adultos posando en las escaleras de una escuela, la UTU de Francisco de los Santos",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 61,
+          "filename": "actividad26.webp",
+          "src": "img/actividad26.webp",
+          "thumbnail": "img/thumbs/actividad26_thumb.webp",
+          "title": "Viaje Montevideo",
+          "description": "Un grupo de gente posando en una foto grupal frente a un edificio alto y antiguo, el Palacio Salvo en Montevideo.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 62,
+          "filename": "actividad27.webp",
+          "src": "img/actividad27.webp",
+          "thumbnail": "img/thumbs/actividad27_thumb.webp",
+          "title": "Incursion",
+          "description": "Un grupo de gente posando en una foto grupal frente a un vagón de tren con grafitis.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 63,
+          "filename": "actividad28.webp",
+          "src": "img/actividad28.webp",
+          "thumbnail": "img/thumbs/actividad28_thumb.webp",
+          "title": "Campamento",
+          "description": "Un grupo de personas sentadas en fila sobre un tronco de árbol en el bosque.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 64,
+          "filename": "actividad29.webp",
+          "src": "img/actividad29.webp",
+          "thumbnail": "img/thumbs/actividad29_thumb.webp",
+          "title": "Salida a la playa",
+          "description": "Tres personas de pie en la orilla de una playa con mucho oleaje.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 65,
+          "filename": "actividad30.webp",
+          "src": "img/actividad30.webp",
+          "thumbnail": "img/thumbs/actividad30_thumb.webp",
+          "title": "Campamento",
+          "description": "Un grupo de personas posando en una foto grupal a la orilla de un río con rocas y vegetación.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 66,
+          "filename": "actividad31.webp",
+          "src": "img/actividad31.webp",
+          "thumbnail": "img/thumbs/actividad31_thumb.webp",
+          "title": "Viaje Montevideo",
+          "description": "Un grupo de gente posando en una foto grupal frente a la entrada del Ministerio de Turismo.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 661,
+          "filename": "actividad32.webp",
+          "src": "img/actividad32.webp",
+          "thumbnail": "img/thumbs/actividad32_thumb.webp",
+          "title": "Salida a la playa",
+          "description": "Un grupo de gente posando en una foto grupal, tomada como selfie, en un deck de madera en la playa.",
+          "date": "2025-09-11",
+          "photographer": "Dante",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "356KB"
+        },
+        {
+          "id": 9666666,
+          "filename": "actividad33.webm",
+          "src": "https://github.com/jhonass118-wq/Utu-Rocha/releases/download/v1.0/curso12.webm",
+          "thumbnail": "img/thumbs/actividad33_thumb.webp",
+          "title": "100 años de la UTU",
+          "description": "Video recopilatorio de los 100 años de la UTU.",
+          "type": "video",
+          "date": "2024-10-18",
+          "photographer": "FPB Audiovisual",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "423KB"
+        }
+      ]
+    },
+    "huerta-utu": {
+      "id": "huerta-utu",
+      "title": "Huerta UTU",
+      "description": "Proyecto de agricultura sustentable y educación ambiental de la institución",
+      "icon": "🌱",
+      "color": "#10b981",
+      "images": [
+        {
+          "id": 67,
+          "filename": "huerta1.webp",
+          "src": "img/huerta1.webp",
+          "thumbnail": "img/thumbs/huerta1_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "Creando juntos un mundo más colorido.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [
+            "agricultura",
+            "orgánico",
+            "sustentabilidad",
+            "vegetales"
+          ],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "289KB"
+        },
+        {
+          "id": 68,
+          "filename": "huerta2.webp",
+          "src": "img/huerta2.webp",
+          "thumbnail": "img/thumbs/huerta2_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "Convirtiendo paredes en lienzos.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [
+            "cosecha",
+            "productos",
+            "frescos",
+            "alimentación"
+          ],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "367KB"
+        },
+        {
+          "id": 69,
+          "filename": "huerta3.webp",
+          "src": "img/huerta3.webp",
+          "thumbnail": "img/thumbs/huerta3_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "Pintando con alegría.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [
+            "compost",
+            "reciclaje",
+            "fertilización",
+            "ecología"
+          ],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 70,
+          "filename": "huerta4.webp",
+          "src": "img/huerta4.webp",
+          "thumbnail": "img/thumbs/huerta4_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "El arte florece con colaboración.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 71,
+          "filename": "huerta5.webp",
+          "src": "img/huerta5.webp",
+          "thumbnail": "img/thumbs/huerta5_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "Cada detalle cuenta.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 72,
+          "filename": "huerta6.webp",
+          "src": "img/huerta6.webp",
+          "thumbnail": "img/thumbs/huerta6_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "Donde el arte y la naturaleza se encuentran.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 73,
+          "filename": "huerta7.webp",
+          "src": "img/huerta7.webp",
+          "thumbnail": "img/thumbs/huerta7_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "La magia de la infancia en una pared.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 74,
+          "filename": "huerta8.webp",
+          "src": "img/huerta8.webp",
+          "thumbnail": "img/thumbs/huerta8_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "La magia de la infancia en una pared.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 75,
+          "filename": "huerta9.webp",
+          "src": "img/huerta9.webp",
+          "thumbnail": "img/thumbs/huerta9_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "La magia de la infancia en una pared.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 76,
+          "filename": "huerta10.webp",
+          "src": "img/huerta10.webp",
+          "thumbnail": "img/thumbs/huerta10_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "La imaginación no tiene límites.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 77,
+          "filename": "huerta11.webp",
+          "src": "img/huerta11.webp",
+          "thumbnail": "img/thumbs/huerta11_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "Un arcoíris de esperanza y color.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 78,
+          "filename": "huerta12.webp",
+          "src": "img/huerta12.webp",
+          "thumbnail": "img/thumbs/huerta12_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "Un paisaje de fantasía cobra vida.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 79,
+          "filename": "huerta13.webp",
+          "src": "img/huerta13.webp",
+          "thumbnail": "img/thumbs/huerta13_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "Colores que se funden con el atardecer.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 80,
+          "filename": "huerta14.webp",
+          "src": "img/huerta14.webp",
+          "thumbnail": "img/thumbs/huerta14_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "Un jardín y una pared llenos de vida.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 81,
+          "filename": "huerta15.webp",
+          "src": "img/huerta15.webp",
+          "thumbnail": "img/thumbs/huerta15_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "El equipo detrás de la obra.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 82,
+          "filename": "huerta16.webp",
+          "src": "img/huerta16.webp",
+          "thumbnail": "img/thumbs/huerta16_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "Donde la naturaleza y el arte crecen juntos.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 83,
+          "filename": "huerta17.webp",
+          "src": "img/huerta17.webp",
+          "thumbnail": "img/thumbs/huerta17_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "El fruto del trabajo en equipo.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 84,
+          "filename": "huerta18.webp",
+          "src": "img/huerta18.webp",
+          "thumbnail": "img/thumbs/huerta18_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "La satisfacción del trabajo bien hecho.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 85,
+          "filename": "huerta19.webp",
+          "src": "img/huerta19.webp",
+          "thumbnail": "img/thumbs/huerta19_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "El arte florece con colaboración.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 86,
+          "filename": "huerta20.webp",
+          "src": "img/huerta20.webp",
+          "thumbnail": "img/thumbs/huerta20_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "Sembrando futuro con nuestras manos.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 87,
+          "filename": "huerta21.webp",
+          "src": "img/huerta21.webp",
+          "thumbnail": "img/thumbs/huerta21_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "Cultivando la tierra con dedicación.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 88,
+          "filename": "huerta22.webp",
+          "src": "img/huerta22.webp",
+          "thumbnail": "img/thumbs/huerta22_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "El comienzo de una gran cosecha.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 89,
+          "filename": "huerta24.webp",
+          "src": "img/huerta24.webp",
+          "thumbnail": "img/thumbs/huerta24_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "Cuando la naturaleza y la fantasía se encuentran.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 90,
+          "filename": "huerta25.webp",
+          "src": "img/huerta25.webp",
+          "thumbnail": "img/thumbs/huerta25_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "Cuando la naturaleza y la fantasía se encuentran.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 91,
+          "filename": "huerta26.webp",
+          "src": "img/huerta26.webp",
+          "thumbnail": "img/thumbs/huerta26_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "Aprendiendo de la experiencia.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        },
+        {
+          "id": 92,
+          "filename": "huerta27.webp",
+          "src": "img/huerta27.webp",
+          "thumbnail": "img/thumbs/huerta27_thumb.webp",
+          "title": "Huerta UTU",
+          "description": "Un lugar donde crecen los sueños.",
+          "date": "2025-09-11",
+          "photographer": "Juan Pablo Arrarte",
+          "tags": [],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "234KB"
+        }
+      ]
+    },
+    "actividades-cursos": {
+      "id": "actividades-cursos",
+      "title": "Actividades de los cursos",
+      "description": "Actividades prácticas y proyectos específicos de cada especialidad técnica",
+      "icon": "🔧",
+      "color": "#8b5cf6",
+      "images": [
+        {
+          "id": 93,
+          "filename": "curso1.webp",
+          "src": "img/curso1.webp",
+          "thumbnail": "img/thumbs/curso1_thumb.webp",
+          "title": "Evento de remate",
+          "description": "Viejos tesoros y curiosidades se exhiben en un mercado bullicioso en un día soleado, atrayendo a una multitud.",
+          "date": "2024-06-08",
+          "photographer": "Técnico Ramírez",
+          "tags": [
+            "soldadura",
+            "taller",
+            "técnicas",
+            "industria"
+          ],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "278KB"
+        },
+        {
+          "id": 94,
+          "filename": "curso2.webp",
+          "src": "img/curso2.webp",
+          "thumbnail": "img/thumbs/curso2_thumb.webp",
+          "title": "Remate",
+          "description": "Un día vibrante de intercambios y descubrimientos en un mercado al aire libre, con puestos repletos de artículos únicos bajo un cielo azul.",
+          "date": "2024-08-14",
+          "photographer": "Dra. Vega",
+          "tags": [
+            "química",
+            "laboratorio",
+            "experimentos",
+            "análisis"
+          ],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 95,
+          "filename": "curso3.webm",
+          "src": "media/video/curso3.webm",
+          "thumbnail": "img/thumbs/curso3_thumb.webp",
+          "title": "Corto del remate",
+          "description": "Video corto de remate en la UTU.",
+          "type": "video",
+          "date": "2024-09-22",
+          "photographer": "Prof. Artega",
+          "tags": [
+            "diseño",
+            "gráfico",
+            "digital",
+            "creatividad"
+          ],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "195KB"
+        },
+        {
+          "id": 96,
+          "filename": "curso4.webm",
+          "src": "https://github.com/jhonass118-wq/Utu-Rocha/releases/download/v1.0/curso4.webm",
+          "thumbnail": "img/thumbs/curso4_thumb.webp",
+          "title": "Entrevista a antiguos funcionarios de la UTU",
+          "description": "Entrevista realizada a antiguos estudiantes y funcionarios de la UTU por FPB audiovisual.",
+          "type": "video",
+          "date": "2024-10-18",
+          "photographer": "FPB Audiovisual",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "423KB"
+        },
+        {
+          "id": 966,
+          "filename": "curso5.webm",
+          "src": "media/video/curso5.webm",
+          "thumbnail": "img/thumbs/curso5_thumb.webp",
+          "title": "Trailer oficial de 'El Bebe Blanco'",
+          "description": "Corto hecho por alumnos de FPB Audiovisual.",
+          "type": "video",
+          "date": "2024-10-18",
+          "photographer": "editado por Gaston Cal FPB Audiovisual",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "423KB"
+        },
+        {
+          "id": 9666,
+          "filename": "curso6.webm",
+          "src": "media/video/curso6.webm",
+          "thumbnail": "img/thumbs/curso6_thumb.webp",
+          "title": "'Un mar de Fueguitos'",
+          "description": "Corto hecho por alumnos de FPB Audiovisual.",
+          "type": "video",
+          "date": "2024-10-18",
+          "photographer": "editado por Eduardo Galeano FPB Audiovisual",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "423KB"
+        },
+        {
+          "id": 9666,
+          "filename": "curso7.webm",
+          "src": "media/video/curso7.webm",
+          "thumbnail": "img/thumbs/curso7_thumb.webp",
+          "title": "'Todo es muy simple'",
+          "description": "Corto hecho por alumnos de FPB Audiovisual.",
+          "type": "video",
+          "date": "2024-10-18",
+          "photographer": "editado por Idea Vilariño FPB Audiovisual",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "423KB"
+        },
+        {
+          "id": 9666,
+          "filename": "curso8.webm",
+          "src": "media/video/curso8.webm",
+          "thumbnail": "img/thumbs/curso8_thumb.webp",
+          "title": "'Mario Benedetti -La tregua'",
+          "description": "Corto hecho por alumnos de FPB Audiovisual.",
+          "type": "video",
+          "date": "2024-10-18",
+          "photographer": "editado por Kiara Salinas FPB Audiovisual",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "423KB"
+        },
+        {
+          "id": 96666,
+          "filename": "curso9.webm",
+          "src": "media/video/curso9.webm",
+          "thumbnail": "img/thumbs/curso9_thumb.webp",
+          "title": "Actividad de BTP Automotores",
+          "description": "Video corto de alumnos de BTP Automotores probando un auto tras arreglarlo.",
+          "type": "video",
+          "date": "2024-10-18",
+          "photographer": "BTP Automotores",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "423KB"
+        },
+        {
+          "id": 966666,
+          "filename": "curso10.webm",
+          "src": "media/video/curso10.webm",
+          "thumbnail": "img/thumbs/curso10_thumb.webp",
+          "title": "Entrevista a alumnos de BTP Automotores",
+          "description": "Video corto de una pequeña entrevista a un alumno de BTP Automotores.",
+          "type": "video",
+          "date": "2024-10-18",
+          "photographer": "BTP Automotores",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "423KB"
+        },
+        {
+          "id": 9666666,
+          "filename": "curso11.webm",
+          "src": "media/video/curso11.webm",
+          "thumbnail": "img/thumbs/curso9_thumb.webp",
+          "title": "Entrevista a alumnos de BTP Automotores",
+          "description": "Video corto de alumnos de BTP Automotores probando un auto tras arreglarlo.",
+          "type": "video",
+          "date": "2024-10-18",
+          "photographer": "FPB Automotores",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "423KB"
+        },
+        {
+          "id": 947,
+          "filename": "curso13.webp",
+          "src": "img/curso13.webp",
+          "thumbnail": "img/thumbs/curso13_thumb.webp",
+          "title": "Actividad de BTP Automotores",
+          "description": "Alumnos de BTP Automotores buscando falla en auto.",
+          "date": "2024-08-14",
+          "photographer": "BTP Automotores",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 9477,
+          "filename": "curso14.webp",
+          "src": "img/curso14.webp",
+          "thumbnail": "img/thumbs/curso14_thumb.webp",
+          "title": "Actividad de BTP Automotores",
+          "description": "Alumnos de BTP Automotores comprobando funcionamiento del auto.",
+          "date": "2024-08-14",
+          "photographer": "BTP Automotores",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 94777,
+          "filename": "curso15.webp",
+          "src": "img/curso15.webp",
+          "thumbnail": "img/thumbs/curso15_thumb.webp",
+          "title": "BTP Obra civil",
+          "description": "Alumnos de BTP construcción contribuyendo a la infraestructura de la institución.",
+          "date": "2024-08-14",
+          "photographer": "BTP construcción-obra civil",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 947771,
+          "filename": "curso16.webp",
+          "src": "img/curso16.webp",
+          "thumbnail": "img/thumbs/curso16_thumb.webp",
+          "title": "BTP Obra civil",
+          "description": "Alumnos de BTP construcción contribuyendo a la infraestructura de la institución.",
+          "date": "2024-08-14",
+          "photographer": "BTP construcción-obra civil",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 947772,
+          "filename": "curso17.webp",
+          "src": "img/curso17.webp",
+          "thumbnail": "img/thumbs/curso17_thumb.webp",
+          "title": "BTP Obra civil",
+          "description": "Alumnos de BTP construcción contribuyendo a la infraestructura de la institución.",
+          "date": "2024-08-14",
+          "photographer": "BTP construcción-obra civil",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 947773,
+          "filename": "curso18.webp",
+          "src": "img/curso18.webp",
+          "thumbnail": "img/thumbs/curso18_thumb.webp",
+          "title": "BTP Obra civil",
+          "description": "Alumnos de BTP construcción contribuyendo a la infraestructura de la institución.",
+          "date": "2024-08-14",
+          "photographer": "BTP construcción-obra civil",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 947774,
+          "filename": "curso19.webp",
+          "src": "img/curso19.webp",
+          "thumbnail": "img/thumbs/curso19_thumb.webp",
+          "title": "BTP Obra civil",
+          "description": "Alumnos de BTP construcción contribuyendo a la infraestructura de la institución.",
+          "date": "2024-08-14",
+          "photographer": "BTP construcción-obra civil",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 947775,
+          "filename": "curso20.webp",
+          "src": "img/curso20.webp",
+          "thumbnail": "img/thumbs/curso20_thumb.webp",
+          "title": "BTP Obra civil",
+          "description": "Fotografias del proceso",
+          "date": "2024-08-14",
+          "photographer": "BTP Automotores",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 947776,
+          "filename": "curso21.webp",
+          "src": "img/curso21.webp",
+          "thumbnail": "img/thumbs/curso21_thumb.webp",
+          "title": "BTP Obra civil",
+          "description": "Fotografias del proceso",
+          "date": "2024-08-14",
+          "photographer": "BTP Automotores",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 9477762,
+          "filename": "curso22.webm",
+          "src": "media/video/curso22.webm",
+          "thumbnail": "img/thumbs/curso22_thumb.webp",
+          "title": "El auto fantasma FPB audiovisual",
+          "description": "Corto hecho por alumnos de FPB Audiovisual.",
+          "type": "video",
+          "date": "2024-08-14",
+          "photographer": "FPB Audiovisual",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 9477761,
+          "filename": "curso23.webm",
+          "src": "media/video/curso23.webm",
+          "thumbnail": "img/thumbs/curso23_thumb.webp",
+          "title": "El escrito",
+          "description": "Corto hecho por alumnos de FPB Audiovisual.",
+          "date": "2024-08-14",
+           "type": "video",
+          "photographer": "FPB Audiovisual",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 94777612,
+          "filename": "curso24.webm",
+          "src": "media/video/curso24.webm",
+          "thumbnail": "img/thumbs/curso24_thumb.webp",
+          "title": "Tutorial de Stop Motion",
+          "description": "Tutorial de Stop Motion por FPB Audiovisual.",
+          "date": "2024-08-14",
+           "type": "video",
+          "photographer": "FPB Audiovisual",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 94777613,
+          "filename": "curso25.webm",
+          "src": "media/video/curso25.webm",
+          "thumbnail": "img/thumbs/curso25_thumb.webp",
+          "title": "Entrevista",
+          "description": "Entrevista a 'Proga' por FPB Audiovisual.",
+          "date": "2024-08-14",
+           "type": "video",
+          "photographer": "FPB Audiovisual",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 94777615,
+          "filename": "curso26.webm",
+          "src": "media/video/curso26.webm",
+          "thumbnail": "img/thumbs/curso26_thumb.webp",
+          "title": "Entrevista",
+          "description": "Entrevista a Andres Dsng.",
+          "date": "2024-08-14",
+           "type": "video",
+          "photographer": "FPB Audiovisual",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 94777611,
+          "filename": "curso27.webm",
+          "src": "media/video/curso27.webm",
+          "thumbnail": "img/thumbs/curso27_thumb.webp",
+          "title": "Mural de los baños",
+          "description": "Proceso de la construcción del mural de los baños",
+          "date": "2024-08-14",
+           "type": "video",
+          "photographer": "FPB Audiovisual",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 94777614,
+          "filename": "curso28.webm",
+          "src": "media/video/curso28.webm",
+          "thumbnail": "img/thumbs/curso28_thumb.webp",
+          "title": "Pixel Art",
+          "description": "Creación de Pixel Art.",
+          "date": "2024-08-14",
+          "type": "video",
+          "photographer": "FPB Audiovisual",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 947776133,
+          "filename": "curso29.webm",
+          "src": "media/video/curso29.webm",
+          "thumbnail": "img/thumbs/curso29_thumb.webp",
+          "title": "Entrevista",
+          "description": "Video sobre violencia en el noviazgo.",
+          "date": "2024-08-14",
+          "type": "video",
+          "photographer": "FPB Audiovisual",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 9477761338,
+          "filename": "curso30.webp",
+          "src": "img/curso30.webp",
+          "thumbnail": "img/thumbs/curso30_thumb.webp",
+          "title": "Fiesta de chocolate",
+          "description": "Fotos tomadas a alumnos de gastronomia en una fiesta de chocolate.",
+          "date": "2025-09-25",
+          "photographer": "BTP Gastronomía",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 947776133844,
+          "filename": "curso31.webp",
+          "src": "img/curso31.webp",
+          "thumbnail": "img/thumbs/curso31_thumb.webp",
+          "title": "Fiesta de chocolate",
+          "description": "Fotos tomadas a alumnos de gastronomia en una fiesta de chocolate.",
+          "date": "2025-09-25",
+          "photographer": "BTP Gastronomía",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 9477761338443,
+          "filename": "curso32.webp",
+          "src": "img/curso32.webp",
+          "thumbnail": "img/thumbs/curso32_thumb.webp",
+          "title": "Fiesta de chocolate",
+          "description": "Fotos tomadas a alumnos de gastronomia en una fiesta de chocolate.",
+          "date": "2025-09-25",
+          "photographer": "BTP Gastronomía",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 9477761338443,
+          "filename": "curso33.webp",
+          "src": "img/curso33.webp",
+          "thumbnail": "img/thumbs/curso33_thumb.webp",
+          "title": "Fiesta de chocolate",
+          "description": "Fotos tomadas a alumnos de gastronomia en una fiesta de chocolate.",
+          "date": "2025-09-25",
+          "photographer": "BTP Gastronomía",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+        {
+          "id": 9477761338443,
+          "filename": "curso34.webp",
+          "src": "img/curso34.webp",
+          "thumbnail": "img/thumbs/curso34_thumb.webp",
+          "title": "Fiesta de chocolate",
+          "description": "Fotos tomadas a alumnos de gastronomia en una fiesta de chocolate.",
+          "date": "2025-09-25",
+          "photographer": "BTP Gastronomía",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+         {
+          "id": 94777613384431,
+          "filename": "curso35.webp",
+          "src": "img/curso35.webp",
+          "thumbnail": "img/thumbs/curso35_thumb.webp",
+          "title": "Actividad de BTP carpinteria",
+          "description": "Fotos de actividades hechas en BTP carpinteria.",
+          "date": "2025-09-25",
+          "photographer": "BTP Carpinteria",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        }, 
+         {
+          "id": 94777613384432,
+          "filename": "curso36.webp",
+          "src": "img/curso36.webp",
+          "thumbnail": "img/thumbs/curso36_thumb.webp",
+          "title": "Actividad de BTP carpinteria",
+          "description": "Fotos de actividades hechas en BTP carpinteria.",
+          "date": "2025-09-25",
+          "photographer": "BTP Carpinteria",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        }, 
+         {
+          "id": 9477761338443276,
+          "filename": "curso37.webp",
+          "src": "img/curso37.webp",
+          "thumbnail": "img/thumbs/curso37_thumb.webp",
+          "title": "Actividad de BTP carpinteria",
+          "description": "Fotos de actividades hechas en BTP carpinteria.",
+          "date": "2025-09-25",
+          "photographer": "BTP Carpinteria",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },  
+         {
+          "id": 947776133844327,
+          "filename": "curso38.webp",
+          "src": "img/curso38.webp",
+          "thumbnail": "img/thumbs/curso38_thumb.webp",
+          "title": "Actividad de BTP carpinteria",
+          "description": "Fotos de actividades hechas en BTP carpinteria.",
+          "date": "2025-09-25",
+          "photographer": "BTP Carpinteria",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },  
+         {
+          "id": 947776133844325,
+          "filename": "curso39.webp",
+          "src": "img/curso39.webp",
+          "thumbnail": "img/thumbs/curso39_thumb.webp",
+          "title": "Actividad de BTP carpinteria",
+          "description": "Fotos de actividades hechas en BTP carpinteria.",
+          "date": "2025-09-25",
+          "photographer": "BTP Carpinteria",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },  
+          {
+          "id": 947776133844322,
+          "filename": "curso40.webm",
+          "src": "media/video/curso40.webm",
+          "thumbnail": "img/thumbs/curso40_thumb.webp",
+          "title": "Actividad de BTP carpinteria",
+          "description": "Fotos de actividades hechas en BTP carpinteria.",
+          "date": "2025-09-25",
+          "type": "video",
+          "photographer": "BTP Carpinteria",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        }, 
+           {
+          "id": 947776133844322345,
+          "filename": "curso41.webp",
+          "src": "img/curso41.webp",
+          "thumbnail": "img/thumbs/curso41_thumb.webp",
+          "title": "Fiesta de chocolate",
+          "description": "Fotos tomadas a alumnos de gastronomia en una fiesta de chocolate.",
+          "date": "2025-09-25",
+          "photographer": "BTP Gastronomía",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+               {
+          "id": 9477761338443223459,
+          "filename": "curso42.webp",
+          "src": "img/curso42.webp",
+          "thumbnail": "img/thumbs/curso42_thumb.webp",
+          "title": "Fiesta de chocolate",
+          "description": "Fotos tomadas a alumnos de gastronomia en una fiesta de chocolate.",
+          "date": "2025-09-25",
+          "photographer": "BTP Gastronomía",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+               {
+          "id": 94777613384432234577,
+          "filename": "curso43.webp",
+          "src": "img/curso43.webp",
+          "thumbnail": "img/thumbs/curso43_thumb.webp",
+          "title": "Fiesta de chocolate",
+          "description": "Fotos tomadas a alumnos de gastronomia en una fiesta de chocolate.",
+          "date": "2025-09-25",
+          "photographer": "BTP Gastronomía",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+               {
+          "id": 9477761338443223456,
+          "filename": "curso44.webp",
+          "src": "img/curso44.webp",
+          "thumbnail": "img/thumbs/curso44_thumb.webp",
+          "title": "Fiesta de chocolate",
+          "description": "Fotos tomadas a alumnos de gastronomia en una fiesta de chocolate.",
+          "date": "2025-09-25",
+          "photographer": "BTP Gastronomía",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+               {
+          "id": 947776133844322345333,
+          "filename": "curso45.webp",
+          "src": "img/curso45.webp",
+          "thumbnail": "img/thumbs/curso45_thumb.webp",
+          "title": "Fiesta de chocolate",
+          "description": "Fotos tomadas a alumnos de gastronomia en una fiesta de chocolate.",
+          "date": "2025-09-25",
+          "photographer": "BTP Gastronomía",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+               {
+          "id": 947776133844322345222,
+          "filename": "curso46.webp",
+          "src": "img/curso46.webp",
+          "thumbnail": "img/thumbs/curso46_thumb.webp",
+          "title": "Fiesta de chocolate",
+          "description": "Fotos tomadas a alumnos de gastronomia en una fiesta de chocolate.",
+          "date": "2025-09-25",
+          "photographer": "BTP Gastronomía",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+               {
+          "id": 94777613384432289345,
+          "filename": "curso47.webp",
+          "src": "img/curso47.webp",
+          "thumbnail": "img/thumbs/curso47_thumb.webp",
+          "title": "Fiesta de chocolate",
+          "description": "Fotos tomadas a alumnos de gastronomia en una fiesta de chocolate.",
+          "date": "2025-09-25",
+          "photographer": "BTP Gastronomía",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+               {
+          "id": 9477761338443223451101,
+          "filename": "curso48.webp",
+          "src": "img/curso48.webp",
+          "thumbnail": "img/thumbs/curso48_thumb.webp",
+          "title": "Fiesta de chocolate",
+          "description": "Fotos tomadas a alumnos de gastronomia en una fiesta de chocolate.",
+          "date": "2025-09-25",
+          "photographer": "BTP Gastronomía",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        },
+               {
+          "id": 947776133844322345220202,
+          "filename": "curso49.webp",
+          "src": "img/curso49.webp",
+          "thumbnail": "img/thumbs/curso49_thumb.webp",
+          "title": "Fiesta de chocolate",
+          "description": "Fotos tomadas a alumnos de gastronomia en una fiesta de chocolate.",
+          "date": "2025-09-25",
+          "photographer": "BTP Gastronomía",
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "312KB"
+        }       
+      ]
+    },
+    "presentaciones": {
+      "id": "presentaciones",
+      "title": "Presentaciones",
+      "description": "Conferencias, defensas de proyectos y presentaciones académicas",
+      "icon": "🎤",
+      "color": "#ef4444",
+      "images": [
+        {
+          "id": 97,
+          "filename": "presentacion1.webp",
+          "src": "img/presentacion1.webp",
+          "thumbnail": "img/thumbs/presentacion1_thumb.webp",
+          "title": "Defensa de Proyecto",
+          "description": "Estudiante presentando su proyecto final ante el tribunal evaluador, culminando su formación técnica profesional.",
+          "date": "2024-11-28",
+          "photographer": "Secretaría Académica",
+          "tags": [
+            "defensa",
+            "proyecto",
+            "tribunal",
+            "evaluación"
+          ],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "256KB"
+        },
+        {
+          "id": 98,
+          "filename": "presentacion2.webp",
+          "src": "img/presentacion2.webp",
+          "thumbnail": "img/thumbs/presentacion2_thumb.webp",
+          "title": "Conferencia Técnica",
+          "description": "Presentación de avances tecnológicos en la industria por parte de profesionales del sector a estudiantes y docentes.",
+          "date": "2024-10-25",
+          "photographer": "Coord. Académica",
+          "tags": [
+            "conferencia",
+            "tecnología",
+            "industria",
+            "profesionales"
+          ],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "189KB"
+        },
+        {
+          "id": 99,
+          "filename": "presentacion3.webp",
+          "src": "img/presentacion3.webp",
+          "thumbnail": "img/thumbs/presentacion3_thumb.webp",
+          "title": "Expo Empresarial",
+          "description": "Presentación de proyectos estudiantiles a empresas del sector, creando vínculos entre la educación y el mundo laboral.",
+          "date": "2024-12-05",
+          "photographer": "Relaciones Empresariales",
+          "tags": [
+            "expo",
+            "empresas",
+            "proyectos",
+            "vínculos"
+          ],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "298KB"
+        }
+      ]
+    },
+    "proyectos-egreso": {
+      "id": "proyectos-egreso",
+      "title": "Proyectos de egreso",
+      "description": "Proyectos finales desarrollados por estudiantes como requisito de graduación",
+      "icon": "🚀",
+      "color": "#06b6d4",
+      "images": [
+        {
+          "id": 100,
+          "filename": "proyecto1.webp",
+          "src": "img/proyecto1.webp",
+          "thumbnail": "img/thumbs/proyecto1_thumb.webp",
+          "title": "Sistema de Monitoreo IoT",
+          "description": "Sistema IoT para monitoreo ambiental desarrollado por egresados, integrando sensores y conectividad para agricultura inteligente.",
+          "date": "2024-12-10",
+          "photographer": "Depto. Electrónica",
+          "tags": [
+            "IoT",
+            "monitoreo",
+            "sensores",
+            "agricultura"
+          ],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "267KB"
+        },
+        {
+          "id": 101,
+          "filename": "proyecto2.webp",
+          "src": "img/proyecto2.webp",
+          "thumbnail": "img/thumbs/proyecto2_thumb.webp",
+          "title": "App Móvil Educativa",
+          "description": "Aplicación móvil multiplataforma para facilitar el aprendizaje de oficios técnicos mediante realidad aumentada.",
+          "date": "2024-12-08",
+          "photographer": "Depto. Informática",
+          "tags": [
+            "app",
+            "móvil",
+            "educación",
+            "realidad aumentada"
+          ],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "178KB"
+        },
+        {
+          "id": 102,
+          "filename": "proyecto3.webp",
+          "src": "img/proyecto3.webp",
+          "thumbnail": "img/thumbs/proyecto3_thumb.webp",
+          "title": "Robot Automatizado",
+          "description": "Robot para automatización de procesos industriales, diseñado y construido para optimizar líneas de producción.",
+          "date": "2024-12-12",
+          "photographer": "Depto. Mecatrónica",
+          "tags": [
+            "robot",
+            "automatización",
+            "industria",
+            "producción"
+          ],
+          "dimensions": {
+            "width": 1200,
+            "height": 800
+          },
+          "fileSize": "345KB"
+        }
+      ]
+    }
+  }
+}

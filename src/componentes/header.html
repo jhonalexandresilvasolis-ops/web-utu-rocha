@@ -1,0 +1,369 @@
+<header>
+  <!-- NAVBAR HORIZONTAL CON BÚSQUEDA -->
+  <nav class="navbar-horizontal" role="navigation" aria-label="Menú principal">
+    <!-- Contenedor del logo y botón hamburguesa -->
+    <div class="nav-header">
+      <div class="nav-brand" aria-label="Logo ANEP UTU">
+        <a href="./index.html">
+          <picture>
+            <source media="(max-width: 768px)" srcset="./img/header-mobile.webp">
+            <source media="(min-width: 769px)" srcset="./img/header.webp">
+            <img src="./img/header.webp" alt="Logo ANEP UTU" class="logo">
+          </picture>
+        </a>
+      </div>
+      <!-- Botón hamburguesa -->
+      <button class="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false"
+        aria-controls="nav-buttons">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+
+    <!-- Menú de navegación -->
+    <ul class="nav-buttons" id="nav-buttons" role="menubar">
+      <li role="none" class="menu-item dropdown">
+        <button role="menuitem" aria-haspopup="true" aria-expanded="false" aria-controls="submenu-educacion">
+          Cursos <span aria-hidden="true">&#9660;</span>
+        </button>
+        <ul id="submenu-educacion" class="dropdown-menu" role="menu">
+
+          <!-- Educación media básica -->
+          <li role="none" class="menu-item dropdown nested">
+            <button role="menuitem" aria-haspopup="true" aria-expanded="false" aria-controls="submenu-basica">
+              Educación media básica <span aria-hidden="true">&#9658;</span>
+            </button>
+            <ul id="submenu-basica" class="dropdown-menu nested-menu" role="menu">
+              <li role="none"><a href="./curso-ebi-educacion-basica-integrada.html" role="menuitem">Educación básica
+                  integrada</a></li>
+              <li role="none"><a href="./programa-rumbo.html" role="menuitem">Programa Rumbo</a></li>
+              <li role="none" class="menu-item dropdown nested-level-2">
+                <button role="menuitem" aria-haspopup="true" aria-expanded="false" aria-controls="submenu-fpb">
+                  Formación profesional básica (FPB) <span aria-hidden="true">&#9658;</span>
+                </button>
+                <ul id="submenu-fpb" class="dropdown-menu nested-menu-level-2" role="menu">
+                  <li role="none"><a href="./curso-fpb-formacion-profesional-basica-en-audiovisual.html"
+                      role="menuitem">FPB - Audiovisual</a></li>
+                  <li role="none"><a href="./curso-fpb-de-robotica.html" role="menuitem">FPB - Robótica</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+
+          <!-- Educación media superior -->
+          <li role="none" class="menu-item dropdown nested">
+            <button role="menuitem" aria-haspopup="true" aria-expanded="false" aria-controls="submenu-superior">
+              Educación media superior <span aria-hidden="true">&#9658;</span>
+            </button>
+            <ul id="submenu-superior" class="dropdown-menu nested-menu" role="menu">
+              <li role="none" class="menu-item dropdown nested-level-2">
+                <button role="menuitem" aria-haspopup="true" aria-expanded="false" aria-controls="submenu-bt">
+                  Bachillerato tecnológico (BT) <span aria-hidden="true">&#9658;</span>
+                </button>
+                <ul id="submenu-bt" class="dropdown-menu nested-menu-level-2" role="menu">
+                  <li role="none"><a href="./curso-bt-gestion-y-administracion.html" role="menuitem">BT - Administración
+                      y gestión</a></li>
+                  <li role="none"><a href="./curso-bt-produccion-musical.html" role="menuitem">BT - Composición y
+                      producción mÃºsical</a></li>
+                  <li role="none"><a href="./curso-bt-deporte-educacion-fisica-y-recreacion.html" role="menuitem">BT -
+                      Deporte y recreación</a></li>
+                </ul>
+              </li>
+              <li role="none" class="menu-item dropdown nested-level-2">
+                <button role="menuitem" aria-haspopup="true" aria-expanded="false" aria-controls="submenu-btp">
+                  Bachillerato tecnológico profesional (BTP) <span aria-hidden="true">&#9658;</span>
+                </button>
+                <ul id="submenu-btp" class="dropdown-menu nested-menu-level-2" role="menu">
+                  <li role="none"><a href="./curso-btp-gastronomia.html" role="menuitem">BTP - Gastronomía</a></li>
+                  <li role="none"><a href="./curso-btp-carpinteria.html" role="menuitem">BTP - Carpintería - Viviendas,
+                      estructura y aberturas en madera</a></li>
+                  <li role="none"><a href="./curso-btp-construccion.html" role="menuitem">BTP - Construcción -
+                      Edificaciones - obra civil</a></li>
+                  <li role="none"><a href="./curso-btp-estetica.html" role="menuitem">BTP - Estética personal - estética
+                      de salón</a></li>
+                  <li role="none"><a href="./curso-btp-sistemas-de-climatizacion.html" role="menuitem">BTP - Sistemas de
+                      climatización - sistemas de refrigeración</a></li>
+                  <li role="none"><a href="./" role="menuitem">BTP - Automotores</a></li>
+                  <li role="none"><a href="./cursos-tecnico-btp-profesional-en-comercio-y-ventas.html"
+                      role="menuitem">BTP - Comercio y logística - Comercio y ventas</a></li>
+                  <li role="none"><a href="./cursos-técnico-btp-profesional-en-instalaciones-eléctricas.html"
+                      role="menuitem">BTP - Instalaciones eléctricas</a></li>
+                  <li role="none"><a href="./curso-btp-en-carrocería-y-estética-del-automóvil.html" role="menuitem">BTP
+                      - Carrocería y estética del automóvil</a></li>
+                  <li role="none"><a href="./curso-btp-reparación-de-vehículos-y-mantenimiento-de-motores-híbridos.html"
+                      role="menuitem">BTP - Reparación de vehículos y mantenimiento de motores híbridos</a></li>
+                  <li role="none"><a
+                      href="./curso-reparación-de-vehículos-eléctricos-y-mantenimiento-de-sistemas-híbridos.html"
+                      role="menuitem">BTP - Reparación de vehículos eléctricos y mantenimiento de sistemas híbridos</a>
+                  </li>
+                  <li role="none"><a href="./curso-btp-tecnologias-de-la-informacion.html" role="menuitem">BTP -
+                      Tecnologías de la información</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+
+          <!-- Terciario - CON SCROLL OPTIMIZADO -->
+          <li role="none" class="menu-item dropdown nested">
+            <button role="menuitem" aria-haspopup="true" aria-expanded="false" aria-controls="submenu-terciario">
+              Terciario <span aria-hidden="true">&#9658;</span>
+            </button>
+            <ul id="submenu-terciario" class="dropdown-menu nested-menu" role="menu"
+              aria-label="Cursos terciarios - Menú desplazable">
+              <li role="none"><a href="./curso-ctt-administracion.html" role="menuitem">Curso técnico terciario
+                  administración (CTT)</a></li>
+              <li role="none"><a href="./curso-ctt-recursos-humanos.html" role="menuitem">Curso técnico terciario
+                  recursos humanos (CTT)</a></li>
+              <li role="none"><a href="./curso-ctt-itinerarios-turisticos-sostenibles-culturales.html"
+                  role="menuitem">Curso técnico terciario itinerarios turísticos (CTT)</a></li>
+              <li role="none"><a href="./curso-ctt-rematador.html" role="menuitem">Curso técnico terciario rematador
+                  (CTT)</a></li>
+              <li role="none"><a href="./curso-ctt-deportes-nauticos.html" role="menuitem">Curso técnico terciario
+                  deportes náuticos (CTT)</a></li>
+              <li role="none"><a href="./curso-ctt-tecnico-en-recreacion.html" role="menuitem">Curso técnico terciario
+                  en recreación (CTT)</a></li>
+            </ul>
+          </li>
+
+          <!-- Áreas educativas - CON SCROLL IMPLEMENTADO -->
+          <li role="none" class="menu-item dropdown nested">
+            <button role="menuitem" aria-haspopup="true" aria-expanded="false" aria-controls="submenu-areas-educativas">
+              Áreas educativas <span aria-hidden="true">&#9658;</span>
+            </button>
+            <!-- MENÚ CON FUNCIONALIDAD DE SCROLL -->
+            <ul id="submenu-areas-educativas" class="dropdown-menu nested-menu" role="menu"
+              aria-label="Áreas educativas - Menú desplazable">
+              <li role="none"><a href="./area-educativa-administracion.html" role="menuitem">Administración y
+                  oficinas</a></li>
+              <li role="none"><a href="./area-educativa-deporte-recreacion.html" role="menuitem">Deportes y
+                  recreación</a></li>
+              <li role="none"><a href="./area-educativa-arte-comunicacion.html" role="menuitem">Artes y comunicación</a>
+              </li>
+              <li role="none"><a href="./area-educativa-tecnologia-computacion.html" role="menuitem">Tecnología y
+                  computación</a></li>
+              <li role="none"><a href="./area-educativa-educacion-media-basica.html" role="menuitem">Educación media
+                  básica</a></li>
+              <li role="none"><a href="./area-educativa-belleza.html" role="menuitem">Belleza y cuidado personal</a>
+              </li>
+              <li role="none"><a href="./area-educativa-mantenimiento-y-construccion.html" role="menuitem">Construcción
+                  y mantenimiento</a></li>
+              <li role="none"><a href="./area-educativa-gastronomia.html" role="menuitem">Cocina</a></li>
+              <li role="none"><a href="./area-educativa-comercio-y-ventas.html" role="menuitem">Ventas y comercio</a></li>
+              <li role="none"><a href="./area-educativa-turismo.html" role="menuitem">Turismo</a></li>
+            </ul>
+          </li>
+
+          <!-- ELEMENTO DESTACADO: Todos los cursos -->
+          <li role="none"><a href="./cursos.html" role="menuitem">Todos los cursos</a></li>
+        </ul>
+      </li>
+
+      <!-- SECCIÓN MODIFICADA: Oportunidades con submenu en Pasantías -->
+      <li role="none" class="menu-item dropdown">
+        <button role="menuitem" aria-haspopup="true" aria-expanded="false" aria-controls="submenu-oportunidades">
+          Oportunidades <span aria-hidden="true">&#9660;</span>
+        </button>
+        <ul id="submenu-oportunidades" class="dropdown-menu" role="menu">
+          <!-- Pasantías convertido en submenu anidado -->
+          <li role="none" class="menu-item dropdown nested">
+            <button role="menuitem" aria-haspopup="true" aria-expanded="false" aria-controls="submenu-pasantias">
+              Pasantías <span aria-hidden="true">&#9658;</span>
+            </button>
+            <ul id="submenu-pasantias" class="dropdown-menu nested-menu" role="menu">
+              <li role="none"><a href="./pasantia-curricular.html" role="menuitem">Pasantías curriculares</a></li>
+              <li role="none"><a href="./pasantias-becas-laborales.html" role="menuitem">Pasantías y becas laborales</a></li>
+            </ul>
+          </li>
+          <!-- Becas mantiene su enlace directo -->
+          <li role="none"><a href="./becas.html" role="menuitem">Becas</a></li>
+        </ul>
+      </li>
+
+      <li role="none"><a href="./novedades.html" role="menuitem">Novedades</a></li>
+      <li role="none"><a href="./momentos_utu.html" role="menuitem">Momentos UTU</a></li>
+
+      <li role="none" class="menu-item dropdown">
+        <button role="menuitem" aria-haspopup="true" aria-expanded="false" aria-controls="submenu-propuestas">
+          ¿Que nivel educativo tengo aprobado? <span aria-hidden="true">&#9660;</span>
+        </button>
+        <ul id="submenu-propuestas" class="dropdown-menu" role="menu">
+          <li onclick="expandirAcordeonPorId('footer-accordion-btn-01')" role="none"><a href="#footer-accordion-btn-01"
+              role="menuitem">Educacion media básica</a></li>
+          <li onclick="expandirAcordeonPorId('footer-accordion-btn-02')" role="none"><a href="#footer-accordion-btn-02"
+              role="menuitem">Educacion media superior</a></li>
+          <li onclick="expandirAcordeonPorId('footer-accordion-btn-03')" role="none"><a href="#footer-accordion-btn-03"
+              role="menuitem">Terciario</a></li>
+        </ul>
+      </li>
+    </ul>
+
+    <!-- Barra de búsqueda -->
+    <div class="search-container" role="search" aria-label="Búsqueda interna">
+      <button id="boton-buscar" class="search-toggle-btn" aria-label="Abrir buscador" aria-expanded="false">
+        <span aria-hidden="true">🔍</span>
+      </button>
+
+      <div role="combobox" aria-expanded="false" aria-owns="lista-elementos" aria-haspopup="listbox">
+        <label for="buscador-interno" class="sr-only">Buscar contenido en el sitio</label>
+        <input type="text" id="buscador-interno" class="search-input" placeholder="Buscar temas..."
+          aria-autocomplete="list" aria-controls="lista-elementos" aria-activedescendant="" autocomplete="off">
+      </div>
+
+      <button id="boton-enviar" class="search-submit-btn" aria-label="Ir a la mejor coincidencia">↵</button>
+
+      <ul id="lista-elementos" class="search-results-list" role="listbox">
+        <li id="opcion-1" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./cursos.html" class="boton-navegador"><span aria-hidden="true">📘 </span> Todos nuestros cursos</a>
+        </li>
+        <li id="opcion-2" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./area-educativa-comercio-y-ventas.html" class="boton-navegador"><span aria-hidden="true">🧑 </span>
+            Área de
+            comercio y ventas</a>
+        </li>
+        <li id="opcion-3" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./area-educativa-turismo.html" class="boton-navegador"><span aria-hidden="true">✈️</span> Área de
+            turismo</a>
+        </li>
+        <li id="opcion-4" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./area-educativa-tecnologia-computacion.html" class="boton-navegador"><span
+              aria-hidden="true">🖥</span> Área de tecnología y computación</a>
+        </li>
+        <li id="opcion-5" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./area-educativa-administracion.html" class="boton-navegador"><span aria-hidden="true">💼</span> Área
+            de administración y gestión</a>
+        </li>
+        <li id="opcion-6" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./area-educativa-deporte-recreacion.html" class="boton-navegador"><span aria-hidden="true">⚽</span>
+            Área de deporte y recreación</a>
+        </li>
+        <li id="opcion-7" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./area-educativa-arte-comunicacion.html" class="boton-navegador"><span aria-hidden="true">🎨</span>
+            Área de arte y comunicación</a>
+        </li>
+        <li id="opcion-8" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./area-educativa-mantenimiento-y-construccion.html" class="boton-navegador"><span
+              aria-hidden="true">👷</span> Área de mantenimiento y construcción</a>
+        </li>
+        <li id="opcion-9" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./area-educativa-gastronomia.html" class="boton-navegador"><span aria-hidden="true">🧑‍🍳</span> Área
+            de gastronomía</a>
+        </li>
+        <li id="opcion-10" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./area-educativa-educacion-media-basica.html" class="boton-navegador"><span
+              aria-hidden="true">👦</span>Área de educación media básica</a>
+        </li>
+        <li id="opcion-11" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./area-educativa-belleza.html" class="boton-navegador"><span aria-hidden="true">💎</span> Área
+            estética de salón</a>
+        </li>
+        <li id="opcion-12" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./curso-ctt-administracion.html" class="boton-navegador"><span aria-hidden="true">🎓</span> CTT
+            Administración</a>
+        </li>
+        <li id="opcion-13" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./curso-ctt-recursos-humanos.html" class="boton-navegador"><span aria-hidden="true">🎓</span> CTT
+            Recursos Humanos</a>
+        </li>
+        <li id="opcion-15" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./curso-btp-gastronomia.html" class="boton-navegador"><span aria-hidden="true">🍽️</span> BTP
+            Gastronomía</a>
+        </li>
+        <li id="opcion-16" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./curso-btp-tecnologias-de-la-informacion.html" class="boton-navegador"><span
+              aria-hidden="true">💻</span> BTP Tecnologías de la Información</a>
+        </li>
+        <li id="opcion-17" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./momentos_utu.html" class="boton-navegador"><span aria-hidden="true">📷</span> Momentos UTU</a>
+        </li>
+        <li id="opcion-18" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./curso-bt-deporte-educacion-fisica-y-recreacion.html" class="boton-navegador"><span
+              aria-hidden="true">🤾🏻‍♀️</span>BT- deporte, educación física y recreación</a>
+        </li>
+        <li id="opcion-19" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./curso-bt-gestion-y-administracion.html" class="boton-navegador"><span
+              aria-hidden="true">👨‍💼</span>BT- Gestión y administración</a>
+        </li>
+        <li id="opcion-20" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./curso-bt-produccion-musical.html" class="boton-navegador"><span aria-hidden="true">🎵</span>BT-
+            Composición y producción musical</a>
+        </li>
+        <li id="opcion-21" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./curso-btp-carpinteria.html" class="boton-navegador"><span aria-hidden="true">⚒️</span>BTP-
+            Carpintería-Viviendas</a>
+        </li>
+        <li id="opcion-22" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./curso-btp-construccion.html" class="boton-navegador"><span aria-hidden="true">👷</span>BTP-
+            construcción-obra civil</a>
+        </li>
+        <li id="opcion-23" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./curso-btp-estetica.html" class="boton-navegador"><span aria-hidden="true">💅</span>BTP- estetica de
+            personal- estetica de salon</a>
+        </li>
+        <li id="opcion-24" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./curso-btp-sistemas-de-climatizacion.html" class="boton-navegador"><span
+              aria-hidden="true">🌡️</span>BTP- sistemas de refrigeración- sistemas de climatización </a>
+        </li>
+        <li id="opcion-25" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./curso-ctt-deportes-nauticos.html" class="boton-navegador"><span aria-hidden="true">🏄‍♀️</span>CTT-
+            deportes náuticos</a>
+        </li>
+        <li id="opcion-26" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./curso-ctt-itinerarios-turisticos-sostenibles-culturales.html" class="boton-navegador"><span
+              aria-hidden="true">🗺️</span>CTT- Itinerarios turisticos</a>
+        </li>
+        <li id="opcion-27" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./curso-ctt-rematador.html" class="boton-navegador"><span aria-hidden="true">📣</span>CTT-
+            Rematador</a>
+        </li>
+        <li id="opcion-28" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./curso-ctt-tecnico-en-recreacion.html" class="boton-navegador"><span
+              aria-hidden="true">🎱</span>CTT- Recreacion</a>
+        </li>
+        </li>
+        <li id="opcion-29" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./curso-ebi-educacion-basica-integrada.html" class="boton-navegador"><span
+              aria-hidden="true">🔗</span>EBI- Educacion básica integrada</a>
+        </li>
+        <li id="opcion-30" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./curso-fpb-de-robotica.html" class="boton-navegador"><span
+              aria-hidden="true">🤖</span>FPB- formación profesional básica en robotica</a>
+        </li> 
+       <li id="opcion-31" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./cursos-tecnico-btp-profesional-en-comercio-y-ventas.html" class="boton-navegador"><span
+              aria-hidden="true">🛒</span>BTP- Comercio y ventas</a>
+        </li>
+       <li id="opcion-32" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./cursos-técnico-btp-profesional-en-instalaciones-eléctricas.html" class="boton-navegador"><span
+              aria-hidden="true">⚡</span>BTP- Instalaciones electricas</a>
+        </li> 
+       <li id="opcion-33" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./programa-rumbo.html" class="boton-navegador"><span
+              aria-hidden="true">🏃</span>Programa- Programa rumbo </a>
+        </li>
+        <!-- NUEVAS OPCIONES DE BÚSQUEDA PARA PASANTÍAS -->
+       <li id="opcion-34" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./pasantias-curriculares.html" class="boton-navegador"><span
+              aria-hidden="true">📚</span>Pasantías curriculares</a>
+        </li>
+       <li id="opcion-35" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./pasantias-becas-laborales.html" class="boton-navegador"><span
+              aria-hidden="true">💼</span>Pasantías y becas laborales</a>
+        </li>  
+       <li id="opcion-36" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./curso-fpb-formacion-profesional-basica-en-audiovisual.html" class="boton-navegador"><span
+              aria-hidden="true">🎬</span>FPB- Audiovisual</a>
+        </li> 
+        <li id="opcion-37" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./novedades.html" class="boton-navegador"><span
+              aria-hidden="true">🎬</span>Novedades</a>
+        </li>  
+       <li id="opcion-38" class="elemento-de-busqueda" role="option" tabindex="-1">
+          <a href="./becas.html" class="boton-navegador"><span
+              aria-hidden="true">📞</span>Becas</a>
+        </li>                
+      </ul>
+    </div>
+
+  </nav>
+</header>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function (w, d, s, l, i) {
+      w[l] = w[l] || []; w[l].push({
+        'gtm.start':
+          new Date().getTime(), event: 'gtm.js'
+      }); var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+          'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-K6FZK27B');</script>
+  <!-- End Google Tag Manager -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Oferta educativa en Arte y Comunicación de UTU Rocha: producción musical y audiovisual, con enfoque creativo y tecnológico.">
+  <meta name="keywords"
+    content="UTU Rocha, arte, comunicación, audiovisual, música, producción, diseño, bachillerato, formación profesional">
+  <!-- PRIMER SCRIPT: Compatibilidad -->
+  <script src="js/core-utils.js" defer></script>
+  <script src="js/animations-core.js" defer></script>
+  <script src="js/visual-effects.js" defer></script>
+  <script src="js/particle-system.js" defer></script>
+  <script src="./js/compatibilidad-navegadores.js"></script>
+
+  <link rel="icon" href="./img/icono.ico" type="image/x-icon">
+  <title>Arte & Comunicación - UTU Rocha</title>
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700;800&family=Dancing+Script:wght@600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/generales.css">
+  <link rel="stylesheet" href="./css/barra-de-buscada.css">
+  <link rel="stylesheet" href="./css/botones.css">
+  <link rel="stylesheet" href="./css/boton-tema.css">
+  <link rel="stylesheet" href="./css/pantalla-de-carga.css">
+  <link rel="stylesheet" href="./css/redes-sociales.css">
+  <link rel="stylesheet" href="./css/acordeon.css">
+  <link rel="stylesheet" href="./css/arte-comunicacion.css">
+
+
+  <link rel="stylesheet" href="./css/colores-temas.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+  <link rel="stylesheet" href="./css/accesibilidad.css">
+</head>
+
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K6FZK27B" height="0" width="0"
+      style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <div id="preloader-placeholder"></div>
+
+  <div id="header-placeholder"></div>
+
+  <div id="theme-toggle-placeholder"></div>
+  <div id="arrow-button-placeholder"></div>
+
+  <!-- Cursor con partículas -->
+  <div id="cursor-follower"></div>
+  <!-- Elementos decorativos de fondo -->
+  <div class="bg-decorations" aria-hidden="true">
+    <div class="canvas-texture"></div>
+    <div class="paint-splash splash-1"></div>
+    <div class="paint-splash splash-2"></div>
+    <div class="paint-splash splash-3"></div>
+    <div class="brush-stroke stroke-1"></div>
+    <div class="brush-stroke stroke-2"></div>
+    <div class="geometric-shapes">
+      <div class="shape circle-shape"></div>
+      <div class="shape square-shape"></div>
+      <div class="shape triangle-shape"></div>
+      <div class="shape line-shape"></div>
+    </div>
+  </div>
+
+  <!-- Iconos flotantes de comunicación -->
+  <div class="floating-icons" aria-hidden="true">
+    <div class="icon-wrapper icon-chat">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z" />
+      </svg>
+    </div>
+    <div class="icon-wrapper icon-camera">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3l2-3h8l2 3h3a2 2 0 0 1 2 2z" />
+        <circle cx="12" cy="13" r="4" />
+      </svg>
+    </div>
+    <div class="icon-wrapper icon-mic">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="9" y="2" width="6" height="11" rx="3" />
+        <path d="M5 10v2a7 7 0 0 0 14 0v-2" />
+        <line x1="12" y1="19" x2="12" y2="22" />
+        <line x1="8" y1="22" x2="16" y2="22" />
+      </svg>
+    </div>
+    <div class="icon-wrapper icon-palette">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="13.5" cy="6.5" r=".5" />
+        <circle cx="17.5" cy="10.5" r=".5" />
+        <circle cx="8.5" cy="7.5" r=".5" />
+        <circle cx="6.5" cy="12.5" r=".5" />
+        <path
+          d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z" />
+      </svg>
+    </div>
+  </div>
+
+
+  </button>
+
+  <main class="container" id="main-content" tabindex="-1">
+    <!-- Hero Section - Galería Virtual -->
+    <section class="hero-section">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 class="hero-title">
+            Arte & <span class="highlight">Comunicación</span>
+          </h1>
+          <p class="hero-subtitle">
+            Creatividad con propósito: diseño, música y audiovisual para comunicar con impacto.
+          </p>
+        </div>
+
+        <div class="virtual-gallery">
+          <div class="gallery-frame frame-1">
+            <div class="artwork abstract-art"></div>
+          </div>
+          <div class="gallery-frame frame-2">
+            <div class="artwork storyboard-art"></div>
+          </div>
+          <div class="gallery-frame frame-3">
+            <div class="artwork sound-waves"></div>
+          </div>
+          <div class="gallery-spotlight"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Programas -->
+    <section class="programs-section">
+      <h2 class="section-title">Programas Académicos</h2>
+
+      <div class="programs-grid">
+        <!-- Programa 1 -->
+        <article class="program-card" data-delay="0.2">
+          <div class="card-header">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 12h2M7 12h2M11 12h2M15 12h2M19 12h2" />
+                <path d="M12 3v10a3 3 0 1 0 2 2V7l6-2v6a3 3 0 1 0 2 2V3z" />
+              </svg>
+            </div>
+            <div class="card-decoration"></div>
+          </div>
+
+          <div class="card-content">
+            <h3 class="card-title">Bachillerato Tecnológico en Composición y Producción Musical - UTU</h3>
+            <p class="card-description">
+              Desarrolla tu carrera en la industria de la música con el Bachillerato Tecnológico en
+              Composición y Producción Musical. Aprenderás a crear, producir y masterizar piezas musicales, y
+              adquirirás conocimientos esenciales sobre la tecnología, el marketing y la gestión de proyectos en el
+              ámbito musical.
+            </p>
+            <div class="card-tags">
+              <span class="tag level-tag">🎓 Bachillerato</span>
+              <span class="tag focus-tag">🎵 Producción</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Programa 2 -->
+        <article class="program-card" data-delay="0.4">
+          <div class="card-header">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="8" width="18" height="11" rx="2" />
+                <path d="M3 8 6 3h5l-3 5" />
+                <path d="m11 8 3-5h5l-3 5" />
+                <polygon points="10,13 16,16 10,19" />
+              </svg>
+            </div>
+            <div class="card-decoration"></div>
+          </div>
+
+          <div class="card-content">
+            <h3 class="card-title">Formación Profesional Básica en Audiovisual - UTU</h3>
+            <p class="card-description">
+              Aprende los fundamentos de la producción audiovisual. Este curso te capacita en las nociones
+              técnicas de preproducción, registro y postproducción, enseñándote a utilizar la tecnología audiovisual de
+              manera creativa
+              para proyectos de ficción, documental y televisión.
+            </p>
+            <div class="card-tags">
+              <span class="tag level-tag">🎬 Educación media básica</span>
+              <span class="tag focus-tag">🎥 Pre/Posproducción</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <div id="footer-placeholder"></div>
+
+
+  <script src="js/header.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/preloader.js"></script>
+  <script src="js/themeToggle.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/particulasCursor.js"></script>
+  <script src="./js/animaciones.js"></script>
+  <script src="./js/muestraOcultaElementos.js"></script>
+  <script src="./js/errores.js"></script>
+  <script src="./js/acordeon.js"></script>
+  <script src="./js/arte-comunicacion.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultados Oficiales: Concurso de Logo Institucional UTU Rocha</title>
+    <link rel="icon" href="img/icono.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./css/generales.css">
+    <link rel="stylesheet" href="./css/barra-de-buscada.css">
+    <link rel="stylesheet" href="./css/sidebar-navigation.css">
+    <link rel="stylesheet" href="./css/botones.css">
+    <link rel="stylesheet" href="./css/boton-tema.css">
+    <link rel="stylesheet" href="./css/pantalla-de-carga.css">
+    <link rel="stylesheet" href="./css/redes-sociales.css">
+    <link rel="stylesheet" href="./css/acordeon.css">
+    <link rel="stylesheet" href="./css/colores-temas.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <link rel="stylesheet" href="./css/accesibilidad.css">
+    <script src="./js/compatibilidad-navegadores.js"></script>
+    <style>
+        /* Estilos propios para la página de resultados del concurso */
+        :root {
+            --color-principal: #1e40af;
+            --color-secundario: #3b82f6;
+            --color-destacado: #f59e0b;
+            --color-fondo: #f8fafc;
+            --color-texto: #1e293b;
+            --color-texto-secundario: #475569;
+            --sombra-suave: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --sombra-fuerte: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --borde-radius: 1rem;
+            --transicion: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background-color: var(--color-fondo);
+            color: var(--color-texto);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Título Principal */
+        .titulo-principal {
+            font-size: 2.25rem;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 2rem;
+            color: var(--color-principal);
+            text-shadow: 0 2px 4px rgba(30, 64, 175, 0.1);
+        }
+
+        @media (min-width: 768px) {
+            .titulo-principal {
+                font-size: 2.5rem;
+            }
+        }
+
+        /* Introducción */
+        .introduccion {
+            background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 100%);
+            padding: 1.5rem;
+            border-radius: var(--borde-radius);
+            margin-bottom: 2.5rem;
+            box-shadow: var(--sombra-suave);
+            border: 1px solid #e2e8f0;
+        }
+
+        .introduccion p {
+            font-size: 1.125rem;
+            color: var(--color-texto);
+            margin: 0;
+            text-align: justify;
+        }
+
+        /* Sección Ganador */
+        .seccion-ganador .titulo-seccion {
+            font-size: 1.875rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 2rem;
+            color: var(--color-principal);
+        }
+
+        .tarjeta-ganador {
+            background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+            border: 4px solid var(--color-destacado);
+            border-radius: var(--borde-radius);
+            padding: 2rem;
+            box-shadow: var(--sombra-fuerte);
+            position: relative;
+            overflow: hidden;
+            transition: var(--transicion);
+        }
+
+        .tarjeta-ganador:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(245, 158, 11, 0.3);
+        }
+
+        .tarjeta-ganador::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--color-destacado), #fbbf24, var(--color-destacado));
+        }
+
+        .ganador-contenido {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .ganador-contenido {
+                flex-direction: row;
+                align-items: center;
+            }
+        }
+
+        .icono-ganador {
+            flex: 0 0 auto;
+            text-align: center;
+            min-width: 120px;
+        }
+
+        .icono-ganador .medalla {
+            font-size: 3.5rem;
+            font-weight: bold;
+            color: var(--color-destacado);
+            text-shadow: 0 2px 8px rgba(245, 158, 11, 0.4);
+        }
+
+        .imagen-ganador {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .imagen-ganador img {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            border-radius: 0.75rem;
+            border: 2px solid #e2e8f0;
+            transition: var(--transicion);
+        }
+
+        .imagen-ganador img:hover {
+            border-color: var(--color-destacado);
+            transform: scale(1.02);
+        }
+
+        .nombre-ganador {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--color-principal);
+            text-align: center;
+        }
+
+        .concepto-ganador {
+            background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+            padding: 1.5rem;
+            border-radius: 0.75rem;
+            margin-top: 1rem;
+            border-left: 4px solid var(--color-secundario);
+        }
+
+        .concepto-ganador p {
+            color: var(--color-texto-secundario);
+            margin: 0;
+            text-align: justify;
+            font-size: 1.05rem;
+        }
+
+        /* Sección Finalistas */
+        .seccion-finalistas .titulo-seccion {
+            font-size: 1.875rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 2rem;
+            color: var(--color-principal);
+        }
+
+        .grid-finalistas {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .grid-finalistas {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .grid-finalistas {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .tarjeta-finalista {
+            background: white;
+            border: 2px solid #e2e8f0;
+            border-radius: var(--borde-radius);
+            padding: 1.5rem;
+            box-shadow: var(--sombra-suave);
+            transition: var(--transicion);
+        }
+
+        .tarjeta-finalista:hover {
+            border-color: var(--color-secundario);
+            box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.2);
+            transform: translateY(-3px);
+        }
+
+        .imagen-finalista {
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+
+        .imagen-finalista img {
+            width: 100%;
+            max-width: 280px;
+            height: auto;
+            border-radius: 0.5rem;
+            border: 1px solid #e2e8f0;
+            margin: 0 auto;
+        }
+
+        .nombre-finalista {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--color-principal);
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+
+        .descripcion-finalista {
+            color: var(--color-texto-secundario);
+            font-size: 0.95rem;
+            text-align: justify;
+            line-height: 1.6;
+        }
+
+        /* Responsive mejorado */
+        @media (max-width: 640px) {
+            .titulo-principal {
+                font-size: 1.875rem;
+                padding: 0 1rem;
+            }
+            
+            .tarjeta-ganador {
+                padding: 1.5rem;
+            }
+            
+            .icono-ganador {
+                min-width: 80px;
+            }
+            
+            .icono-ganador .medalla {
+                font-size: 2.5rem;
+            }
+            
+            .imagen-ganador img {
+                max-width: 280px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="preloader-placeholder"></div>
+    <div id="header-placeholder"></div>
+    <div id="theme-toggle-placeholder"></div>
+    <div id="arrow-button-placeholder"></div>
+
+    <main id="main-content" tabindex="-1">
+        <section class="container mx-auto px-4 py-8">
+            <!-- Título Principal -->
+            <h1 class="titulo-principal">🏆 Resultados Oficiales: Concurso de Logo Institucional UTU Rocha</h1>
+            
+            <!-- Introducción -->
+            <div class="introduccion">
+                <p>
+                    El presente concurso fue convocado con el objetivo de obtener una nueva imagen institucional que distinga claramente a la UTU Rocha de la UTU principal. 
+                    Buscamos un diseño que refleje nuestra identidad local, nuestro compromiso educativo y nuestra conexión con la comunidad rochense, creando una marca visual única y memorable.
+                </p>
+            </div>
+
+            <!-- Sección del Ganador -->
+            <section class="seccion-ganador mb-12">
+                <h2 class="titulo-seccion">🌟 Ganador del Concurso</h2>
+                
+                <div class="tarjeta-ganador">
+                    <div class="ganador-contenido">
+                        <!-- Icono de Copa y Número 1 -->
+                        <div class="icono-ganador">
+                            <div class="medalla">🏆 1</div>
+                        </div>
+                        
+                        <!-- Logo Ganador -->
+                        <div class="imagen-ganador">
+                            <img src="https://placehold.co/400x300/1e40af/ffffff?text=Maria_Silvera+Logo" alt="Logo Ganador - Maria Silvera">
+                            <h3 class="nombre-ganador">Maria Silvera</h3>
+                        </div>
+                    </div>
+                    
+                    <!-- Descripción del Concepto -->
+                    <div class="concepto-ganador">
+                        <p>
+                            El logo de Maria Silvera logra una diferenciación institucional perfecta al integrar elementos simbólicos de Rocha: la palmera representa nuestra identidad costera, mientras que las raíces en forma de circuitos electrónicos reflejan la formación técnica moderna. 
+                            El sol naciente simboliza el futuro prometedor de nuestros estudiantes, y el escudo transmite tradición y confianza. Este diseño conecta profundamente con nuestra comunidad local sin perder la esencia de UTU.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Finalistas -->
+            <section class="seccion-finalistas">
+                <h2 class="titulo-seccion">🏅 Finalistas</h2>
+                
+                <div class="grid-finalistas">
+                    <!-- Finalista 1 -->
+                    <div class="tarjeta-finalista">
+                        <div class="imagen-finalista">
+                            <img src="https://placehold.co/300x250/3b82f6/ffffff?text=Matias_Mendez+Logo" alt="Logo Finalista - Matias Mendez">
+                        </div>
+                        <h3 class="nombre-finalista">Matias Mendez</h3>
+                        <p class="descripcion-finalista">
+                            Este diseño innovador combina la silueta del departamento de Rocha con elementos técnicos que representan nuestra formación especializada. 
+                            La tipografía moderna y los colores distintivos crean una identidad visual única que nos diferencia claramente de otras sedes de UTU.
+                        </p>
+                    </div>
+                    
+                    <!-- Finalista 2 -->
+                    <div class="tarjeta-finalista">
+                        <div class="imagen-finalista">
+                            <img src="https://placehold.co/300x250/f59e0b/ffffff?text=Giuliana_Latorre+Logo" alt="Logo Finalista - Giuliana Latorre">
+                        </div>
+                        <h3 class="nombre-finalista">Giuliana Latorre</h3>
+                        <p class="descripcion-finalista">
+                            Un concepto elegante que fusiona la tradición educativa con la modernidad técnica. Incorpora símbolos locales como el faro y las playas, 
+                            creando una conexión emocional con nuestra comunidad mientras mantiene la profesionalidad que caracteriza a UTU.
+                        </p>
+                    </div>
+                    
+                    <!-- Finalista 3 -->
+                    <div class="tarjeta-finalista">
+                        <div class="imagen-finalista">
+                            <img src="https://placehold.co/300x250/1e40af/ffffff?text=Thiago_Prudente+Logo" alt="Logo Finalista - Thiago Prudente">
+                        </div>
+                        <h3 class="nombre-finalista">Thiago Prudente</h3>
+                        <p class="descripcion-finalista">
+                            Este logo utiliza formas geométricas modernas que representan la innovación técnica, combinadas con elementos naturales que simbolizan 
+                            nuestra conexión con el entorno rochense. El diseño es distintivo, memorable y perfectamente diferenciado de la identidad corporativa nacional.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <script src="js/core-utils.js" defer></script>
+    <script src="js/animations-core.js" defer></script>
+    <script src="js/visual-effects.js" defer></script>
+    <script src="js/particle-system.js" defer></script>
+    <script src="js/header.js"></script>
+    <script src="js/footer.js"></script>
+    <script src="js/preloader.js"></script>
+    <script src="js/themeToggle.js"></script>
+    <script src="js/main.js"></script>
+    <script src="./js/muestraOcultaElementos.js"></script>
+    <script src="./js/acordeon.js"></script>
+    <script src="./js/sidebar-navigation.js"></script>
+</body>
+</html>
+

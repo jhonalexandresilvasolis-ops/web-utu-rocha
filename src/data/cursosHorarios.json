@@ -1,0 +1,241 @@
+{
+  "ebi": {
+    "nombre": "E.B.I - Educación Básica Integrada",
+    "horariosPorAno": {
+      "1": "matutino",
+      "2": "matutino",
+      "3": "matutino"
+    },
+    "duracion": "3-anos",
+    "nivel": "Educación Media Básica",
+    "nota": "Algunos grupos de 9° año son vespertinos"
+  },
+  "rumbo": {
+    "nombre": "Rumbo",
+    "horariosPorAno": {
+      "1": "nocturno"
+    },
+    "duracion": "1-ano",
+    "nivel": "Educación Media Básica"
+  },
+  "fpb-audiovisual": {
+    "nombre": "F.P.B - Audiovisual",
+    "horariosPorAno": {
+      "1": "vespertino",
+      "2": "vespertino"
+    },
+    "duracion": "2-anos",
+    "nivel": "Educación Media Básica"
+  },
+  "fpb-robotica": {
+    "nombre": "F.P.B - Robótica",
+    "horariosPorAno": {
+      "1": "vespertino",
+      "2": "vespertino"
+    },
+    "duracion": "2-anos",
+    "nivel": "Educación Media Básica"
+  },
+  "btp-gastronomia": {
+    "nombre": "B.T.P - Gastronomía",
+    "horariosPorAno": {
+      "1": "vespertino",
+      "2": "nocturno",
+      "3": "nocturno"
+    },
+    "duracion": "3-anos",
+    "nivel": "Educación Media Superior",
+    "nota": "1° año: Gastronomía, 2° y 3° año: Cocina"
+  },
+  "btp-construccion": {
+    "nombre": "B.T.P - Construcción",
+    "horariosPorAno": {
+      "1": "nocturno",
+      "2": "nocturno",
+      "3": "matutino"
+    },
+    "duracion": "3-anos",
+    "nivel": "Educación Media Superior",
+    "nota": "Edificaciones y Obra Civil"
+  },
+  "btp-carpinteria": {
+    "nombre": "B.T.P - Carpintería",
+    "horariosPorAno": {
+      "1": "vespertino",
+      "2": "nocturno",
+      "3": "vespertino"
+    },
+    "duracion": "3-anos",
+    "nivel": "Educación Media Superior",
+    "nota": "Viviendas, estructuras y aberturas en madera"
+  },
+  "btp-estetica": {
+    "nombre": "B.T.P - Estética Personal",
+    "horariosPorAno": {
+      "1": "matutino",
+      "2": "nocturno",
+      "3": "vespertino"
+    },
+    "duracion": "3-anos",
+    "nivel": "Educación Media Superior",
+    "nota": "1° año: Educación Personal, 2° año: Estética de Salón"
+  },
+  "btp-climatizacion": {
+    "nombre": "B.T.P - Sistemas de Climatización",
+    "horariosPorAno": {
+      "1": "nocturno",
+      "2": "nocturno",
+      "3": "nocturno"
+    },
+    "duracion": "3-anos",
+    "nivel": "Educación Media Superior",
+    "nota": "Sistemas de Refrigeración"
+  },
+  "btp-automotores": {
+    "nombre": "B.T.P - Automotores",
+    "horariosPorAno": {
+      "1": "nocturno",
+      "2": "nocturno",
+      "3": "nocturno"
+    },
+    "duracion": "3-anos",
+    "nivel": "Educación Media Superior"
+  },
+  "btp-comercio": {
+    "nombre": "B.T.P - Comercio y Logística",
+    "horariosPorAno": {
+      "1": "nocturno",
+      "2": "nocturno",
+      "3": "nocturno"
+    },
+    "duracion": "3-anos",
+    "nivel": "Educación Media Superior",
+    "nota": "Comercio y Ventas"
+  },
+  "bt-administracion": {
+    "nombre": "B.T - Administración",
+    "horariosPorAno": {
+      "1": "matutino",
+      "2": "matutino",
+      "3": "matutino"
+    },
+    "duracion": "3-anos",
+    "nivel": "Educación Media Superior",
+    "nota": "Gestión y Administración"
+  },
+  "bt-musica": {
+    "nombre": "B.T - Música",
+    "horariosPorAno": {
+      "1": "vespertino",
+      "2": "vespertino",
+      "3": "vespertino"
+    },
+    "duracion": "3-anos",
+    "nivel": "Educación Media Superior",
+    "nota": "Composición y Producción Musical"
+  },
+  "bt-deporte": {
+    "nombre": "B.T - Deporte y Recreación",
+    "horariosPorAno": {
+      "1": "matutino",
+      "2": "vespertino",
+      "3": "vespertino"
+    },
+    "duracion": "3-anos",
+    "nivel": "Educación Media Superior",
+    "nota": "Deporte, Educación Física y Recreación"
+  },
+  "bt-informatica": {
+    "nombre": "B.T - Tecnologías de la Información",
+    "horariosPorAno": {
+      "1": "matutino",
+      "2": "matutino",
+      "3": "nocturno"
+    },
+    "duracion": "3-anos",
+    "nivel": "Educación Media Superior"
+  },
+  "bt-mecanica": {
+    "nombre": "B.T - Sistemas Mecánicos Automatizados",
+    "horariosPorAno": {
+      "1": "nocturno",
+      "2": "nocturno",
+      "3": "nocturno"
+    },
+    "duracion": "3-anos",
+    "nivel": "Educación Media Superior"
+  },
+  "btp-electricidad": {
+    "nombre": "B.T.P - Instalaciones Eléctricas",
+    "horariosPorAno": {
+      "1": "nocturno",
+      "2": "nocturno",
+      "3": "nocturno"
+    },
+    "duracion": "3-anos",
+    "nivel": "Educación Media Superior"
+  },
+  "ctt-gestion-humana": {
+    "nombre": "CTT - Gestión Humana",
+    "horariosPorAno": {
+      "1": "nocturno",
+      "2": "nocturno",
+      "3": "nocturno",
+      "4": "nocturno"
+    },
+    "duracion": "4-anos",
+    "nivel": "Educación Terciaria"
+  },
+  "tecnologo-turismo": {
+    "nombre": "Tecnólogo en Itinerarios Turísticos",
+    "horariosPorAno": {
+      "1": "nocturno",
+      "2": "nocturno"
+    },
+    "duracion": "2-anos",
+    "nivel": "Educación Terciaria",
+    "nota": "Diseño de Itinerario Turístico Sostenible"
+  },
+  "ctt-administracion": {
+    "nombre": "CTT - Administración",
+    "horariosPorAno": {
+      "1": "nocturno",
+      "2": "nocturno",
+      "3": "nocturno",
+      "4": "nocturno"
+    },
+    "duracion": "4-anos",
+    "nivel": "Educación Terciaria"
+  },
+  "ctt-recreacion": {
+    "nombre": "CTT - Recreación",
+    "horariosPorAno": {
+      "1": "nocturno",
+      "2": "nocturno",
+      "3": "nocturno",
+      "4": "nocturno"
+    },
+    "duracion": "4-anos",
+    "nivel": "Educación Terciaria"
+  },
+  "ctt-deportes-nauticos": {
+    "nombre": "CTT - Deportes Náuticos",
+    "horariosPorAno": {
+      "1": "vespertino",
+      "2": "vespertino",
+      "3": "vespertino",
+      "4": "vespertino"
+    },
+    "duracion": "4-anos",
+    "nivel": "Educación Terciaria"
+  },
+  "ctt-rematador": {
+    "nombre": "CTT - Rematador",
+    "horariosPorAno": {
+      "1": "nocturno",
+      "2": "nocturno"
+    },
+    "duracion": "2-anos",
+    "nivel": "Educación Terciaria"
+  }
+}

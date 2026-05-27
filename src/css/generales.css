@@ -1,0 +1,402 @@
+/* ================================================================================ */
+/* Fuente accesible: Atkinson Hyperlegible Next con swap para mejorar rendimiento   */
+/* ================================================================================ */
+
+/* @font-face declarations */
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next';
+  src: url('../fonts/AtkinsonHyperlegibleNext/AtkinsonHyperlegibleNext-ExtraBoldItalic.woff2') format('woff2');
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next';
+  src: url('../fonts/AtkinsonHyperlegibleNext/AtkinsonHyperlegibleNext-ExtraLight.woff2') format('woff2');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next';
+  src: url('../fonts/AtkinsonHyperlegibleNext/AtkinsonHyperlegibleNext-ExtraLightItalic.woff2') format('woff2');
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next';
+  src: url('../fonts/AtkinsonHyperlegibleNext/AtkinsonHyperlegibleNext-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next';
+  src: url('../fonts/AtkinsonHyperlegibleNext/AtkinsonHyperlegibleNext-LightItalic.woff2') format('woff2');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next';
+  src: url('../fonts/AtkinsonHyperlegibleNext/AtkinsonHyperlegibleNext-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next';
+  src: url('../fonts/AtkinsonHyperlegibleNext/AtkinsonHyperlegibleNext-MediumItalic.woff2') format('woff2');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next';
+  src: url('../fonts/AtkinsonHyperlegibleNext/AtkinsonHyperlegibleNext-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next';
+  src: url('../fonts/AtkinsonHyperlegibleNext/AtkinsonHyperlegibleNext-BoldItalic.woff2') format('woff2');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next';
+  src: url('../fonts/AtkinsonHyperlegibleNext/AtkinsonHyperlegibleNext-ExtraBold.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next';
+  src: url('../fonts/AtkinsonHyperlegibleNext/AtkinsonHyperlegibleNext-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next';
+  src: url('../fonts/AtkinsonHyperlegibleNext/AtkinsonHyperlegibleNext-RegularItalic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next';
+  src: url('../fonts/AtkinsonHyperlegibleNext/AtkinsonHyperlegibleNext-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next';
+  src: url('../fonts/AtkinsonHyperlegibleNext/AtkinsonHyperlegibleNext-SemiBoldItalic.woff2') format('woff2');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ================================================================================ */
+/* Reglas universales de tipografía                                                 */
+/* ================================================================================ */
+
+/* Regla base para todo el documento */
+:root {
+  --font-primary: 'Atkinson Hyperlegible Next', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-serif: 'Atkinson Hyperlegible Next', Georgia, 'Times New Roman', serif;
+  --font-mono: 'Atkinson Hyperlegible Next', 'Courier New', Courier, monospace;
+}
+
+/* Aplicación universal de la fuente */
+body,
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+a,
+span,
+li,
+blockquote,
+input,
+textarea,
+select,
+button {
+  font-family: var(--font-primary);
+}
+
+/* Elementos que originalmente usaban una fuente serif */
+.contenido-playfair,
+[data-font="serif"] {
+  font-family: var(--font-serif);
+}
+
+/* Elementos que originalmente usaban una fuente monoespaciada */
+code,
+pre,
+.code-block,
+[data-font="mono"] {
+  font-family: var(--font-mono);
+}
+
+/* Configuración específica de pesos de fuente */
+h1, .h1 { font-weight: 800; }
+h2, .h2 { font-weight: 700; }
+h3, .h3 { font-weight: 600; }
+h4, .h4 { font-weight: 500; }
+h5, .h5 { font-weight: 500; }
+h6, .h6 { font-weight: 500; }
+
+strong, b { font-weight: 700; }
+
+/* Estilos específicos para elementos que usaban fuentes decorativas */
+.titulo-decorativo,
+.accent-text,
+[data-font="decorative"] {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+/* Ajustes de legibilidad */
+body {
+  font-weight: 400;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Ajustes específicos para textos más pequeños */
+small,
+.text-small {
+  font-weight: 300;
+}
+
+/* =========================
+   Resets y tipografía base
+   ========================= */
+html {
+  box-sizing: border-box;
+}
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+html, body {
+  font-family: 'Atkinson Hyperlegible Next', system-ui, Arial, sans-serif;
+  margin: 0 !important; 
+  padding: 0 !important;
+  width: 100vw;
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* =========================
+   Tipografía global
+   ========================= */
+p {
+  text-align: start;
+  padding: 0.2em;
+  margin: 0.2em;
+  font-size: 1.4rem;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  word-spacing: 0.16em;
+  word-break: normal;
+}
+p + p { margin-top: 3.4em; }
+ul { text-align: start; }
+li {
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: 0.12em;
+  word-spacing: 0.16em;
+  line-height: 1.7;
+  list-style: none;
+}
+h1 { font-weight: 800; font-size: 4em; margin-top: 2rem; margin-bottom: 1rem; }
+h2 { font-weight: 700; padding: 3rem; font-size: 3.5em; }
+h3 { font-weight: 600; padding: 0.5rem; font-size: 2.17em; }
+h4 { font-weight: 500; padding: 2rem; font-size: 1.9em; }
+
+/* Control de corte de palabras para evitar desbordes */
+:where(p, li, h1, h2, h3, h4) {
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+/* =========================
+   Footer específico
+   ========================= */
+footer {
+  height: auto;
+  margin-top: 0.5rem;
+  padding: 2rem 1rem;
+}
+.footer-información {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+footer p {
+  font-size: 1rem;
+  font-style: italic;
+  font-weight: 400;
+  margin: 0;
+}
+
+/* Redes sociales en footer */
+.redes-sociales ul {
+  padding: 0;
+  margin: 0;
+}
+.contenedor-footer .redes-sociales ul li {
+  list-style: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background-color: transparent;
+}
+.contenedor-footer .redes-sociales a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  aspect-ratio: 1; /* Fuerza proporción 1:1 */
+  border-radius: 50%;
+  text-decoration: none;
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   Bloques expandibles
+   ========================= */
+.info {
+  height: 0;
+  overflow: hidden;
+  padding: 1rem;
+  width: 0;
+  text-align: left;
+  font-size: 1rem;
+  border-radius: 1rem;
+  margin-bottom: 0.5rem;
+  transition:
+    height 0.7s ease-in-out,
+    width 0.7s ease-in-out,
+    background-color 0.7s ease-in-out,
+    border-radius 0.7s ease-in-out;
+}
+.info.elemento-visible {
+  height: 39rem;
+  width: 18rem;
+}
+
+/* =========================
+   Utilidades específicas
+   ========================= */
+.tamaño {
+  font-size: 1.5em;
+}
+
+.negro {
+    color: black;
+    text-decoration: none;
+  }
+  
+.blanco {
+    color: rgb(253, 253, 253);
+    text-decoration: none;
+}
+/* =====================================
+   GENERALES.CSS - Ajustes críticos
+   Asegurar que el botón flecha no sea afectado
+   ===================================== */
+
+/* IMPORTANTE: Ajustar overflow del body */
+body {
+  /* Usar 'clip' en lugar de 'hidden' para permitir elementos fixed */
+  overflow-x: clip;
+  /* Asegurar que elementos fixed no sean afectados */
+  position: static;
+  /* Prevenir transforms que creen nuevo stacking context */
+  transform: none !important;
+}
+
+html {
+  overflow-x: clip;
+  /* Prevenir transforms */
+  transform: none !important;
+}
+
+/* Asegurar que contenedores principales no interfieran con elementos fixed */
+main,
+.container,
+section {
+  position: relative;
+  /* NO usar overflow: hidden aquí, causa problemas con elementos fixed */
+}
+
+/* Si necesitas ocultar overflow horizontal en secciones específicas,
+   usa estas clases pero NO en el body o elementos padres globales */
+.overflow-hidden-x {
+  overflow-x: hidden;
+}
+
+.overflow-hidden {
+  overflow: hidden;
+}
+
+/* Excepción crítica: el botón flecha SIEMPRE debe estar visible */
+#boton-flecha-inicio,
+.boton-flecha-container {
+  /* Estos estilos están duplicados aquí como respaldo */
+  position: fixed !important;
+  z-index: 2147483647 !important;
+  isolation: isolate !important;
+}
+
+/* Prevenir que transform en contenedores afecte elementos fixed */
+.hero,
+.hero-content,
+.hero-background,
+footer,
+header {
+  /* Si necesitas usar transform en estos elementos, considera el impacto */
+  /* Transform crea un nuevo stacking context que puede afectar elementos fixed */
+}
+
+/* Asegurar que el footer no tenga position: relative si no es necesario */
+footer {
+  /* position: relative solo si es absolutamente necesario */
+}

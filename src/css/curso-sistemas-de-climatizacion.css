@@ -1,0 +1,1466 @@
+/* Variables CSS para Sistemas de Climatización - CONTRASTE MEJORADO */
+:root {
+  /* Colores principales - Azules y verdes fríos MEJORADOS */
+  --primary-color: #1565C0;
+  --primary-light: #42A5F5;
+  --primary-dark: #0D47A1;
+  --secondary-color: #0277BD;
+  --accent-color: #2E7D32;
+  
+  /* Colores técnicos MEJORADOS */
+  --cold-blue: #0066CC;
+  --cool-cyan: #0088AA;
+  --tech-green: #2E7D32;
+  --warning-orange: #D84315;
+  --alert-red: #C62828;
+  
+  /* Grises y blancos técnicos MEJORADOS para mejor contraste */
+  --bg-light: #FFFFFF;
+  --bg-card: #FEFEFE;
+  --bg-section: #F8FAFC;
+  --text-dark: #0D1B2A;
+  --text-medium: #1B263B;
+  --text-light: #415A77;
+  --border-light: #C1D3E4;
+  --border-medium: #8AAEC7;
+  
+  /* Gradientes MEJORADOS */
+  --gradient-primary: linear-gradient(135deg, #1565C0 0%, #0277BD 100%);
+  --gradient-cold: linear-gradient(135deg, #0D47A1 0%, #01579B 100%);
+  --gradient-tech: linear-gradient(45deg, #2E7D32 0%, #388E3C 100%);
+  --gradient-primary-accessible: linear-gradient(135deg, #1565C0 0%, #0277BD 100%);
+  --gradient-cold-accessible: linear-gradient(135deg, #0D47A1 0%, #01579B 100%);
+  --gradient-tech-accessible: linear-gradient(45deg, #2E7D32 0%, #388E3C 100%);
+  
+  /* Sombras */
+  --shadow-light: 0 2px 8px rgba(13, 27, 42, 0.15);
+  --shadow-medium: 0 4px 16px rgba(13, 27, 42, 0.2);
+  --shadow-strong: 0 8px 32px rgba(13, 27, 42, 0.25);
+  
+  /* Transiciones */
+  --transition-fast: 0.3s ease;
+  --transition-medium: 0.5s ease;
+  --transition-slow: 0.8s ease;
+}
+
+/* Tema Oscuro MEJORADO */
+[data-bs-theme="oscuro"] {
+  --primary-color: #5DADE2;
+  --primary-light: #85C1E9;
+  --primary-dark: #3498DB;
+  --secondary-color: #48C9B0;
+  --accent-color: #81C784;
+  
+  --cold-blue: #4FC3F7;
+  --cool-cyan: #4DD0E1;
+  --tech-green: #81C784;
+  --warning-orange: #FF7043;
+  --alert-red: #EF5350;
+  
+  /* Fondos técnicos oscuros MEJORADOS */
+  --bg-light: #0A0F1C;
+  --bg-card: #162031;
+  --bg-section: #1A2332;
+  --text-dark: #F0F8FF;
+  --text-medium: #E1F0F7;
+  --text-light: #B8D4E3;
+  --border-light: #2F4F6F;
+  --border-medium: #4682B4;
+  
+  --gradient-primary: linear-gradient(135deg, #5DADE2 0%, #48C9B0 100%);
+  --gradient-cold: linear-gradient(135deg, #4FC3F7 0%, #4DD0E1 100%);
+  --gradient-tech: linear-gradient(45deg, #81C784 0%, #A5D6A7 100%);
+  --gradient-primary-accessible: linear-gradient(135deg, #42A5F5 0%, #29B6F6 100%);
+  --gradient-cold-accessible: linear-gradient(135deg, #4FC3F7 0%, #4DD0E1 100%);
+  --gradient-tech-accessible: linear-gradient(45deg, #66BB6A 0%, #81C784 100%);
+  
+  /* Sombras para modo oscuro */
+  --shadow-light: 0 2px 8px rgba(0, 0, 0, 0.4);
+  --shadow-medium: 0 4px 16px rgba(0, 0, 0, 0.5);
+  --shadow-strong: 0 8px 32px rgba(0, 0, 0, 0.6);
+}
+
+/* Reset y Base - CORREGIDO PARA SCROLL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* FIX CRÍTICO: HTML y BODY deben permitir scroll normal */
+html {
+  /* IMPORTANTE: overflow visible para permitir scroll natural */
+  overflow-x: hidden; /* Solo ocultar horizontal */
+  overflow-y: visible; /* Permitir scroll vertical */
+  scroll-behavior: smooth;
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  line-height: 1.6;
+  color: var(--text-primary, var(--text-dark));
+  background: var(--bg-body, var(--bg-light));
+  /* FIX CRÍTICO: overflow normal para scroll */
+  overflow-x: hidden;
+  overflow-y: visible; /* Cambiado de auto a visible */
+  width: 100%;
+  min-height: 100vh; /* Cambiado de height a min-height */
+  /* position relative REMOVIDO - estaba causando conflictos */
+}
+
+[data-bs-theme="oscuro"] body {
+  background: var(--bg-body, #0A0F1C) !important;
+  color: var(--text-primary, #F0F8FF) !important;
+}
+
+/* FIX: Main content sin position relative */
+#main-content {
+  width: 100%;
+  max-width: 100vw;
+  overflow-x: hidden;
+  /* position relative REMOVIDO */
+  z-index: 1;
+}
+
+/* Fondo Animado - CORREGIDO para no interferir con scroll */
+.animated-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0; /* Detrás de todo */
+  background: var(--gradient-cold);
+  opacity: 0.05;
+  /* FIX: Desactivar will-change que puede causar problemas */
+  /* will-change: transform; */
+}
+
+.floating-element {
+  position: absolute;
+  font-size: 2rem;
+  color: var(--primary-color);
+  animation: float 6s ease-in-out infinite;
+  opacity: 0.8;
+  /* FIX: will-change removido - causa problemas con scroll */
+  /* will-change: transform; */
+  filter: drop-shadow(2px 2px 4px rgba(13, 27, 42, 0.3));
+}
+
+[data-bs-theme="oscuro"] .floating-element {
+  opacity: 0.9;
+  filter: drop-shadow(2px 2px 6px rgba(0, 0, 0, 0.8));
+}
+
+.floating-element.element-1 {
+  top: 10%;
+  left: 10%;
+  animation-delay: 0s;
+  color: var(--cold-blue);
+}
+
+.floating-element.element-2 {
+  top: 20%;
+  right: 20%;
+  animation-delay: 1s;
+  color: var(--warning-orange);
+}
+
+.floating-element.element-3 {
+  top: 50%;
+  left: 5%;
+  animation-delay: 2s;
+  color: var(--cool-cyan);
+}
+
+.floating-element.element-4 {
+  bottom: 30%;
+  right: 10%;
+  animation-delay: 3s;
+  color: var(--alert-red);
+}
+
+.floating-element.element-5 {
+  bottom: 10%;
+  left: 30%;
+  animation-delay: 4s;
+  color: var(--tech-green);
+}
+
+.floating-element.element-6 {
+  top: 70%;
+  right: 40%;
+  animation-delay: 2.5s;
+  color: var(--primary-color);
+}
+
+.floating-element.element-7 {
+  top: 35%;
+  left: 70%;
+  animation-delay: 1.5s;
+  color: var(--warning-orange);
+}
+
+.floating-element.element-8 {
+  bottom: 60%;
+  right: 60%;
+  animation-delay: 3.5s;
+  color: var(--secondary-color);
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+    opacity: 0.6;
+  }
+  50% {
+    transform: translateY(-20px) rotate(180deg);
+    opacity: 0.9;
+  }
+}
+
+/* Hero Section - CONTRASTE MEJORADO */
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: var(--gradient-primary-accessible);
+  color: white;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="2" fill="rgba(255,255,255,0.1)"/></svg>') repeat;
+  animation: backgroundMove 20s linear infinite;
+}
+
+.hero-section::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(13, 27, 42, 0.4);
+  z-index: 1;
+}
+
+@keyframes backgroundMove {
+  0% { transform: translate(0, 0); }
+  100% { transform: translate(-100px, -100px); }
+}
+
+.hero-content {
+  z-index: 3;
+  position: relative;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+  color: #FFFFFF;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.hero-title .highlight {
+  color: var(--cool-cyan);
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  color: #F0F8FF;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.hero-description {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: #F0F8FF;
+  line-height: 1.6;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Diagrama Técnico */
+.hero-visual {
+  position: relative;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.technical-diagram {
+  position: relative;
+  width: 400px;
+  height: 300px;
+}
+
+.diagram-component {
+  position: absolute;
+  background: rgba(240, 248, 255, 0.15);
+  border: 2px solid var(--cool-cyan);
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  color: #FFFFFF;
+  backdrop-filter: blur(10px);
+  transition: var(--transition-fast);
+  cursor: pointer;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+}
+
+.diagram-component:hover {
+  background: rgba(240, 248, 255, 0.25);
+  transform: scale(1.05);
+  box-shadow: 0 8px 32px rgba(77, 208, 225, 0.4);
+  border-color: #FFFFFF;
+}
+
+.diagram-component i {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 10px;
+  color: var(--cool-cyan);
+  filter: drop-shadow(1px 1px 2px rgba(0, 0, 0, 0.5));
+}
+
+.diagram-component:hover i {
+  color: #FFFFFF;
+}
+
+.diagram-component span {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.compressor {
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.condenser {
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+}
+
+.evaporator {
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.diagram-flow {
+  position: absolute;
+  background: var(--cool-cyan);
+  border-radius: 2px;
+  box-shadow: 0 0 8px rgba(77, 208, 225, 0.6);
+}
+
+.flow-1 {
+  width: 3px;
+  height: 80px;
+  top: 80px;
+  right: 80px;
+  animation: flowPulse 2s ease-in-out infinite;
+}
+
+.flow-2 {
+  width: 80px;
+  height: 3px;
+  bottom: 80px;
+  right: 80px;
+  animation: flowPulse 2s ease-in-out infinite 0.5s;
+}
+
+.flow-3 {
+  width: 3px;
+  height: 80px;
+  bottom: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: flowPulse 2s ease-in-out infinite 1s;
+}
+
+@keyframes flowPulse {
+  0%, 100% { 
+    opacity: 0.6; 
+    box-shadow: 0 0 8px rgba(77, 208, 225, 0.4);
+  }
+  50% { 
+    opacity: 1; 
+    box-shadow: 0 0 16px rgba(77, 208, 225, 0.8);
+  }
+}
+
+/* Botones MEJORADOS */
+.cta-button {
+  background: var(--gradient-tech-accessible);
+  border: 2px solid transparent;
+  padding: 15px 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  transition: var(--transition-fast);
+  box-shadow: var(--shadow-medium);
+  color: #FFFFFF;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.cta-button:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-strong);
+  background: linear-gradient(45deg, #388E3C 0%, #2E7D32 100%);
+  border-color: var(--accent-color);
+}
+
+.cta-button:focus {
+  outline: 3px solid var(--primary-color);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px rgba(33, 150, 243, 0.2);
+}
+
+.btn-outline-light {
+  border: 2px solid rgba(240, 248, 255, 0.8);
+  backdrop-filter: blur(10px);
+  transition: var(--transition-fast);
+  color: #F0F8FF;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.btn-outline-light:hover {
+  background: rgba(240, 248, 255, 0.2);
+  border-color: #FFFFFF;
+  color: #FFFFFF;
+}
+
+/* Secciones */
+.formacion-section {
+  background: var(--bg-section);
+  position: relative;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.section-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 1rem;
+}
+
+.section-subtitle {
+  font-size: 1.3rem;
+  color: var(--text-medium);
+  margin-bottom: 3rem;
+}
+
+/* Tarjetas de Año MEJORADAS */
+.year-card {
+  background: var(--bg-card);
+  border-radius: 20px;
+  padding: 0;
+  box-shadow: var(--shadow-light);
+  transition: var(--transition-medium);
+  overflow: hidden;
+  border: 2px solid var(--border-medium);
+  height: 100%;
+  width: 100%;
+}
+
+.year-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-strong);
+  border-color: var(--primary-color);
+}
+
+.year-card:focus {
+  outline: 3px solid var(--primary-color);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px rgba(33, 150, 243, 0.2);
+}
+
+.year-card[data-year="1"] .year-header {
+  background: var(--gradient-primary-accessible);
+}
+
+.year-card[data-year="2"] .year-header {
+  background: var(--gradient-cold-accessible);
+}
+
+.year-card[data-year="3"] .year-header {
+  background: var(--gradient-tech-accessible);
+}
+
+.year-header {
+  padding: 2rem;
+  color: #FFFFFF;
+  text-align: center;
+  position: relative;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.year-number {
+  font-size: 4rem;
+  font-weight: 800;
+  opacity: 0.4;
+  position: absolute;
+  top: 10px;
+  right: 20px;
+}
+
+.year-header h3 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  width: 100%;
+}
+
+.year-header p {
+  font-size: 1.1rem;
+  opacity: 0.95;
+  text-align: center;
+  width: 100%;
+}
+
+.year-content {
+  padding: 2rem;
+  background: var(--bg-card);
+  border-top: 3px solid var(--primary-color);
+}
+
+.subjects-group,
+.skills-group,
+.competencies {
+  margin-bottom: 2rem;
+}
+
+.subjects-group h4,
+.skills-group h4,
+.competencies h4 {
+  color: var(--primary-color);
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+}
+
+.subjects-group ul {
+  list-style: none;
+  padding: 0;
+}
+
+.subjects-group li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border-light);
+  color: var(--text-medium);
+  position: relative;
+  padding-left: 20px;
+}
+
+.subjects-group li:before {
+  content: '•';
+  color: var(--primary-color);
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.skill-item,
+.competency-item {
+  display: flex;
+  align-items: center;
+  padding: 0.8rem;
+  background: var(--bg-section);
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  margin-bottom: 0.5rem;
+  transition: var(--transition-fast);
+}
+
+.skill-item:hover,
+.competency-item:hover {
+  background: var(--primary-color);
+  color: #FFFFFF;
+  transform: translateX(5px);
+  border-color: var(--primary-dark);
+}
+
+.skill-item i,
+.competency-item i {
+  margin-right: 10px;
+  color: var(--primary-color);
+  width: 20px;
+  text-align: center;
+}
+
+.skill-item:hover i,
+.competency-item:hover i {
+  color: #FFFFFF;
+}
+
+/* Sección de Conceptos MEJORADA */
+.concepts-section {
+  background: var(--bg-light);
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.concept-card {
+  background: var(--bg-card);
+  padding: 2rem;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: var(--shadow-light);
+  transition: var(--transition-fast);
+  height: 100%;
+  border: 2px solid var(--border-light);
+}
+
+.concept-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-medium);
+  border-color: var(--primary-color);
+}
+
+.concept-card:focus {
+  outline: 3px solid var(--primary-color);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px rgba(33, 150, 243, 0.2);
+}
+
+.concept-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: var(--gradient-primary-accessible);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  transition: var(--transition-fast);
+  box-shadow: var(--shadow-light);
+}
+
+.concept-icon i {
+  font-size: 2rem;
+  color: #FFFFFF;
+  filter: drop-shadow(1px 1px 2px rgba(0, 0, 0, 0.3));
+}
+
+.concept-card:hover .concept-icon {
+  transform: scale(1.1);
+  animation: pulse 1s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { 
+    transform: scale(1.1); 
+    box-shadow: var(--shadow-light);
+  }
+  50% { 
+    transform: scale(1.15); 
+    box-shadow: var(--shadow-medium);
+  }
+}
+
+.concept-card h4 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 1rem;
+}
+
+.concept-card p {
+  color: var(--text-medium);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* CTA Section MEJORADA */
+.cta-section {
+  background: var(--gradient-primary-accessible);
+  color: #FFFFFF;
+  position: relative;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.cta-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50"><polygon points="25,5 45,40 5,40" fill="rgba(255,255,255,0.05)"/></svg>') repeat;
+  animation: patternMove 15s linear infinite;
+}
+
+.cta-section::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(13, 27, 42, 0.3);
+  z-index: 1;
+}
+
+@keyframes patternMove {
+  0% { transform: translate(0, 0) rotate(0deg); }
+  100% { transform: translate(50px, 50px) rotate(360deg); }
+}
+
+.cta-content {
+  position: relative;
+  z-index: 2;
+  padding: 2rem;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: var(--shadow-strong);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.cta-content h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  text-align: center;
+  width: 100%;
+}
+
+.cta-content p {
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+  color: #F0F8FF;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  width: 100%;
+}
+
+.cta-button-large {
+  background: var(--gradient-tech-accessible);
+  border: 2px solid transparent;
+  padding: 20px 40px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  border-radius: 50px;
+  transition: var(--transition-fast);
+  box-shadow: var(--shadow-medium);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #FFFFFF;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.cta-button-large:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: var(--shadow-strong);
+  background: linear-gradient(45deg, #388E3C 0%, #2E7D32 100%);
+  border-color: var(--accent-color);
+}
+
+/* Animaciones de entrada */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-left {
+  opacity: 0;
+  transform: translateX(-30px);
+  animation: fadeInLeft 0.6s ease forwards;
+}
+
+@keyframes fadeInLeft {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.fade-in-right {
+  opacity: 0;
+  transform: translateX(30px);
+  animation: fadeInRight 0.6s ease forwards;
+}
+
+@keyframes fadeInRight {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Efectos especiales para elementos técnicos */
+.technical-highlight {
+  position: relative;
+  overflow: hidden;
+}
+
+.technical-highlight::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -100%;
+  width: 100%;
+  height: 2px;
+  background: var(--gradient-primary);
+  animation: scanLine 2s ease-in-out infinite;
+}
+
+@keyframes scanLine {
+  0% { left: -100%; }
+  100% { left: 100%; }
+}
+
+/* Indicadores de temperatura MEJORADOS */
+.temp-indicator {
+  position: relative;
+  display: inline-block;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.temp-cold {
+  background: linear-gradient(135deg, #0D47A1, #01579B);
+  color: #FFFFFF;
+  border: 2px solid #4FC3F7;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.temp-hot {
+  background: linear-gradient(135deg, #D84315, #BF360C);
+  color: #FFFFFF;
+  border: 2px solid #FF7043;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.temp-neutral {
+  background: linear-gradient(135deg, #2E7D32, #1B5E20);
+  color: #FFFFFF;
+  border: 2px solid #66BB6A;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Modo oscuro para indicadores */
+[data-bs-theme="oscuro"] .temp-cold {
+  background: linear-gradient(135deg, #1976D2, #1565C0);
+  border: 2px solid #64B5F6;
+}
+
+[data-bs-theme="oscuro"] .temp-hot {
+  background: linear-gradient(135deg, #E64A19, #D84315);
+  border: 2px solid #FFB74D;
+}
+
+[data-bs-theme="oscuro"] .temp-neutral {
+  background: linear-gradient(135deg, #388E3C, #2E7D32);
+  border: 2px solid #A5D6A7;
+}
+
+/* Animaciones adicionales */
+@keyframes fadeInScale {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes celebrationBurst {
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(
+      calc(cos(var(--angle)) * var(--velocity)),
+      calc(sin(var(--angle)) * var(--velocity))
+    ) scale(0.5);
+    opacity: 0;
+  }
+}
+
+@keyframes particleFloat {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+  50% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-50px) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.animated {
+  animation-fill-mode: forwards !important;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .hero-title {
+    font-size: 3rem;
+  }
+  
+  .technical-diagram {
+    width: 350px;
+    height: 250px;
+  }
+}
+
+@media (max-width: 992px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  
+  .hero-visual {
+    height: 400px;
+  }
+  
+  .technical-diagram {
+    width: 300px;
+    height: 200px;
+  }
+  
+  .floating-element {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+  
+  .hero-description {
+    font-size: 1.1rem;
+  }
+  
+  .section-title {
+    font-size: 2.2rem;
+  }
+  
+  .year-card {
+    margin-bottom: 2rem;
+  }
+  
+  .hero-visual {
+    height: 300px;
+    margin-top: 2rem;
+  }
+  
+  .technical-diagram {
+    width: 250px;
+    height: 180px;
+  }
+  
+  .diagram-component {
+    padding: 10px;
+  }
+  
+  .diagram-component i {
+    font-size: 1.5rem;
+  }
+  
+  .diagram-component span {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-title {
+    font-size: 1.8rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.2rem;
+  }
+  
+  .hero-description {
+    font-size: 1rem;
+  }
+  
+  .section-title {
+    font-size: 1.8rem;
+  }
+  
+  .year-header {
+    padding: 1.5rem;
+  }
+  
+  .year-content {
+    padding: 1.5rem;
+  }
+  
+  .concept-card {
+    padding: 1.5rem;
+  }
+  
+  .cta-content h2 {
+    font-size: 2rem;
+  }
+  
+  .cta-content p {
+    font-size: 1.1rem;
+  }
+  
+  .floating-element {
+    font-size: 1.2rem;
+  }
+}
+
+/* Efectos de performance */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  .floating-element {
+    animation: none !important;
+    transform: none !important;
+  }
+}
+
+
+.hola {
+  text-decoration: none;
+  color: var(--text-light);
+}
+
+/* ========================================
+   FIX CRÍTICO: BOTÓN FLECHA SIEMPRE VISIBLE
+   ======================================== */
+
+/* Garantizar máxima prioridad al botón flecha */
+.boton-flecha-container {
+  position: fixed !important;
+  bottom: 30px !important;
+  right: 30px !important;
+  z-index: 2147483647 !important;
+  pointer-events: auto !important;
+  isolation: isolate !important;
+  will-change: transform, opacity !important;
+  transform: translate3d(0, 0, 0) !important;
+  backface-visibility: hidden !important;
+  contain: layout style paint !important;
+}
+
+.boton-flecha-container.visible {
+  opacity: 1 !important;
+  visibility: visible !important;
+  display: block !important;
+  pointer-events: auto !important;
+}
+/* ========================================
+   ESTILOS DE IMPRESIÓN OPTIMIZADOS
+   ======================================== */
+@media print {
+  /* Reset general para impresión */
+  * {
+    background: transparent !important;
+    color: #000 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  /* Ocultar elementos de navegación e interactivos */
+  #header-placeholder,
+  #footer-placeholder,
+  #theme-toggle-placeholder,
+  #arrow-button-placeholder,
+  .boton-flecha-container,
+  .animated-background,
+  .floating-element,
+  .cta-button,
+  .cta-button-large,
+  .btn,
+  nav,
+  .navbar,
+  .sidebar,
+  #preloader-placeholder,
+  .hero-buttons,
+  button {
+    display: none !important;
+  }
+
+  /* Configuración de página */
+  @page {
+    margin: 2cm;
+    size: A4 portrait;
+  }
+
+  /* Body y contenedores principales */
+  html,
+  body {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+    background: white !important;
+    color: black !important;
+    font-size: 12pt;
+    line-height: 1.5;
+  }
+
+  #main-content {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Hero Section - Simplificado para impresión */
+  .hero-section {
+    background: white !important;
+    min-height: auto !important;
+    padding: 20pt 0 !important;
+    page-break-after: avoid;
+  }
+
+  .hero-section::before,
+  .hero-section::after {
+    display: none !important;
+  }
+
+  .hero-content {
+    color: black !important;
+  }
+
+  .hero-title {
+    font-size: 24pt !important;
+    font-weight: bold !important;
+    color: #000 !important;
+    text-shadow: none !important;
+    margin-bottom: 8pt !important;
+  }
+
+  .hero-title .highlight {
+    color: #000 !important;
+    text-decoration: underline;
+  }
+
+  .hero-subtitle {
+    font-size: 14pt !important;
+    color: #333 !important;
+    text-shadow: none !important;
+    margin-bottom: 8pt !important;
+  }
+
+  .hero-description {
+    font-size: 12pt !important;
+    color: #000 !important;
+    text-shadow: none !important;
+    margin-bottom: 12pt !important;
+  }
+
+  /* Ocultar diagrama técnico visual */
+  .hero-visual,
+  .technical-diagram {
+    display: none !important;
+  }
+
+  /* Secciones */
+  .formacion-section,
+  .concepts-section,
+  .cta-section {
+    background: white !important;
+    padding: 15pt 0 !important;
+    page-break-inside: avoid;
+  }
+
+  .section-title {
+    font-size: 20pt !important;
+    font-weight: bold !important;
+    color: #000 !important;
+    margin-bottom: 10pt !important;
+    border-bottom: 2pt solid #000;
+    padding-bottom: 5pt;
+  }
+
+  .section-subtitle {
+    font-size: 13pt !important;
+    color: #333 !important;
+    margin-bottom: 15pt !important;
+  }
+
+  /* Tarjetas de año */
+  .year-card {
+    background: white !important;
+    border: 1pt solid #000 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    margin-bottom: 15pt !important;
+    page-break-inside: avoid;
+    padding: 0 !important;
+  }
+
+  .year-header {
+    background: #f0f0f0 !important;
+    color: #000 !important;
+    padding: 10pt !important;
+    border-bottom: 1pt solid #000 !important;
+    text-shadow: none !important;
+  }
+
+  .year-number {
+    font-size: 18pt !important;
+    opacity: 0.3 !important;
+    color: #000 !important;
+  }
+
+  .year-header h3 {
+    font-size: 16pt !important;
+    font-weight: bold !important;
+    color: #000 !important;
+    margin-bottom: 5pt !important;
+  }
+
+  .year-header p {
+    font-size: 12pt !important;
+    color: #000 !important;
+    opacity: 1 !important;
+  }
+
+  .year-content {
+    padding: 12pt !important;
+    background: white !important;
+    border: none !important;
+  }
+
+  .subjects-group,
+  .skills-group,
+  .competencies {
+    margin-bottom: 12pt !important;
+  }
+
+  .subjects-group h4,
+  .skills-group h4,
+  .competencies h4 {
+    font-size: 13pt !important;
+    font-weight: bold !important;
+    color: #000 !important;
+    margin-bottom: 8pt !important;
+    border-bottom: 0.5pt solid #666;
+  }
+
+  .subjects-group ul {
+    margin-left: 15pt;
+  }
+
+  .subjects-group li {
+    font-size: 11pt !important;
+    color: #000 !important;
+    padding: 3pt 0 !important;
+    border: none !important;
+  }
+
+  .subjects-group li:before {
+    color: #000 !important;
+  }
+
+  .skill-item,
+  .competency-item {
+    background: white !important;
+    border: 0.5pt solid #ccc !important;
+    color: #000 !important;
+    padding: 6pt !important;
+    margin-bottom: 4pt !important;
+  }
+
+  .skill-item i,
+  .competency-item i {
+    color: #000 !important;
+  }
+
+  /* Tarjetas de conceptos */
+  .concept-card {
+    background: white !important;
+    border: 1pt solid #ccc !important;
+    box-shadow: none !important;
+    page-break-inside: avoid;
+    padding: 12pt !important;
+  }
+
+  .concept-icon {
+    display: none !important;
+  }
+
+  .concept-card h4 {
+    font-size: 14pt !important;
+    font-weight: bold !important;
+    color: #000 !important;
+    margin-bottom: 6pt !important;
+  }
+
+  .concept-card p {
+    font-size: 11pt !important;
+    color: #000 !important;
+  }
+
+  /* CTA Section simplificada */
+  .cta-section {
+    background: #f0f0f0 !important;
+    padding: 15pt !important;
+  }
+
+  .cta-section::before,
+  .cta-section::after {
+    display: none !important;
+  }
+
+  .cta-content {
+    background: transparent !important;
+    border: 1pt solid #000 !important;
+    padding: 12pt !important;
+  }
+
+  .cta-content h2 {
+    font-size: 18pt !important;
+    font-weight: bold !important;
+    color: #000 !important;
+    text-shadow: none !important;
+    margin-bottom: 8pt !important;
+  }
+
+  .cta-content p {
+    font-size: 12pt !important;
+    color: #000 !important;
+    text-shadow: none !important;
+  }
+
+  /* Indicadores de temperatura */
+  .temp-indicator {
+    background: transparent !important;
+    border: 1pt solid #000 !important;
+    color: #000 !important;
+    text-shadow: none !important;
+  }
+
+  .temp-cold::before {
+    content: "[FRÍO] ";
+  }
+
+  .temp-hot::before {
+    content: "[CALIENTE] ";
+  }
+
+  .temp-neutral::before {
+    content: "[NEUTRO] ";
+  }
+
+  /* Enlaces */
+  a {
+    color: #000 !important;
+    text-decoration: underline !important;
+  }
+
+  a[href]:after {
+    content: " (" attr(href) ")";
+    font-size: 10pt;
+    color: #666;
+  }
+
+  a[href^="#"]:after,
+  a[href^="javascript:"]:after {
+    content: "";
+  }
+
+  /* Evitar saltos de página inapropiados */
+  h1, h2, h3, h4, h5, h6 {
+    page-break-after: avoid;
+    page-break-inside: avoid;
+  }
+
+  .row {
+    page-break-inside: avoid;
+  }
+
+  /* Asegurar visibilidad del contenido principal */
+  .container {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+
+  .col-lg-3,
+  .col-lg-4,
+  .col-lg-6,
+  .col-md-6 {
+    width: 100% !important;
+    float: none !important;
+  }
+
+  /* Eliminar animaciones y transiciones */
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  /* Optimizar imágenes (si las hubiera) */
+  img {
+    max-width: 100% !important;
+    page-break-inside: avoid;
+  }
+}

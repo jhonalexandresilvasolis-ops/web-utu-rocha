@@ -1,0 +1,539 @@
+/* =====================================
+   BECAS.CSS - Estilos para la página de becas estudiantiles
+   ===================================== */
+
+/* ============================
+   VARIABLES BASE
+   ============================ */
+:root {
+  /* Colores base - se sobrescriben con colores-temas.css */
+  --scholarship-primary: #0F4C81;
+  --scholarship-secondary: #CA8A04;
+  --scholarship-success: #166534;
+  --scholarship-danger: #B91C1C;
+  --scholarship-info: #0284C7;
+  --scholarship-warning: #D97706;
+  
+  /* Espaciado y tamaños */
+  --container-max-width: 1200px;
+  --card-border-radius: 12px;
+  --card-gap: 1.5rem;
+  --animation-duration: 0.3s;
+  --shadow-light: 0 4px 12px rgba(15, 76, 129, 0.1);
+  --shadow-hover: 0 8px 24px rgba(15, 76, 129, 0.15);
+}
+
+/* ============================
+   CONTENEDOR PRINCIPAL
+   ============================ */
+.becas-section {
+  padding: 3rem 0;
+  min-height: 80vh;
+}
+
+.container {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* ============================
+   HEADER DE LA SECCIÓN
+   ============================ */
+.becas-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.becas-header h2 {
+  color: var(--heading-color);
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  position: relative;
+}
+
+.becas-header h2::after {
+  content: '';
+  position: absolute;
+  bottom: -0.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--accent-blue), var(--accent-yellow));
+  border-radius: 2px;
+}
+
+.becas-intro {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ============================
+   BUSCADOR DE BECAS
+   ============================ */
+.scholarship-search {
+  margin-bottom: 2.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.scholarship-search .search-input {
+  max-width: 400px;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 2px solid var(--input-border);
+  border-radius: 25px;
+  background: var(--input-bg);
+  color: var(--input-fg);
+  transition: all var(--animation-duration) ease;
+}
+
+.scholarship-search .search-input:focus {
+  border-color: var(--focus-outline);
+  outline: 2px solid var(--focus-outline);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px rgba(15, 76, 129, 0.1);
+}
+
+.scholarship-search .search-input::placeholder {
+  color: var(--text-muted);
+  opacity: 0.8;
+}
+
+/* ============================
+   CONTENEDOR DE BECAS
+   ============================ */
+.scholarship-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--card-gap);
+  margin-bottom: 2rem;
+}
+
+/* ============================
+   TARJETAS DE BECAS
+   ============================ */
+.scholarship-card {
+  background: var(--bg-elev-1);
+  border: 2px solid var(--border-soft);
+  border-radius: var(--card-border-radius);
+  box-shadow: var(--shadow-light);
+  transition: all var(--animation-duration) ease;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.scholarship-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--accent-blue);
+}
+
+.scholarship-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--accent-blue), var(--accent-yellow));
+  opacity: 0;
+  transition: opacity var(--animation-duration) ease;
+}
+
+.scholarship-card:hover::before {
+  opacity: 1;
+}
+
+/* ============================
+   HEADER DE LA TARJETA
+   ============================ */
+.card-header {
+  padding: 1.5rem 1.5rem 0 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.card-header h3 {
+  color: var(--heading-color);
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.scholarship-type {
+  background: var(--accent-blue);
+  color: #FFFFFF;
+  padding: 0.25rem 0.75rem;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* Tipos específicos */
+.scholarship-card[data-keywords*="media"] .scholarship-type {
+  background: var(--accent-green);
+}
+
+.scholarship-card[data-keywords*="residencias"] .scholarship-type {
+  background: var(--accent-yellow);
+  color: #0F172A;
+}
+
+.scholarship-card[data-keywords*="vocación"] .scholarship-type {
+  background: var(--accent-red);
+}
+
+.scholarship-card[data-keywords*="solidaridad"] .scholarship-type {
+  background: var(--scholarship-info);
+}
+
+/* ============================
+   CUERPO DE LA TARJETA
+   ============================ */
+.card-body {
+  padding: 1rem 1.5rem;
+  flex-grow: 1;
+}
+
+.scholarship-description {
+  color: var(--text-primary);
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+/* ============================
+   DETALLES EXPANDIBLES
+   ============================ */
+.scholarship-details {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1), 
+              opacity var(--animation-duration) ease,
+              padding var(--animation-duration) ease;
+  opacity: 0;
+  padding: 0;
+}
+
+.scholarship-details[aria-expanded="true"] {
+  max-height: 1000px;
+  opacity: 1;
+  padding: 1rem 0 0 0;
+}
+
+.details-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.details-list > li {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 0.75rem;
+  padding-left: 1.5rem;
+  position: relative;
+  font-style: normal;
+}
+
+.details-list > li::before {
+  content: '•';
+  color: var(--accent-blue);
+  font-size: 1.2rem;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.details-list > li strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* Sublistas */
+.details-list ul {
+  list-style: none;
+  padding-left: 1rem;
+  margin: 0.5rem 0;
+}
+
+.details-list ul li {
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  position: relative;
+  padding-left: 1rem;
+}
+
+.details-list ul li::before {
+  content: '▸';
+  color: var(--accent-yellow);
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+/* ============================
+   FOOTER DE LA TARJETA
+   ============================ */
+.card-footer {
+  padding: 0 1.5rem 1.5rem 1.5rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* ============================
+   BOTONES
+   ============================ */
+.details-toggle {
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  border: 2px solid var(--border-soft);
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--animation-duration) ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-grow: 1;
+  justify-content: center;
+}
+
+.details-toggle:hover,
+.details-toggle:focus {
+  background: var(--accent-blue);
+  color: #FFFFFF;
+  border-color: var(--accent-blue);
+  outline: 2px solid var(--focus-outline);
+  outline-offset: 2px;
+}
+
+.toggle-icon {
+  transition: transform var(--animation-duration) ease;
+  font-size: 0.8rem;
+}
+
+.details-toggle[aria-expanded="true"] .toggle-text::after {
+  content: " Información";
+}
+
+.details-toggle[aria-expanded="true"] .toggle-text::before {
+  content: "Menos ";
+}
+
+.details-toggle[aria-expanded="true"] .toggle-icon {
+  transform: rotate(180deg);
+}
+
+.external-link {
+  background: var(--accent-blue);
+  color: #FFFFFF !important;
+  text-decoration: none;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all var(--animation-duration) ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+}
+
+.external-link:hover,
+.external-link:focus {
+  background: var(--accent-blue-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(15, 76, 129, 0.3);
+  outline: 2px solid var(--focus-outline);
+  outline-offset: 2px;
+}
+
+/* ============================
+   MENSAJE SIN RESULTADOS
+   ============================ */
+.no-results {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.no-results p {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+/* ============================
+   ESTADOS DE FILTRADO
+   ============================ */
+.scholarship-card.hidden {
+  display: none;
+}
+
+.scholarship-card.filtered {
+  animation: fadeInUp 0.4s ease-out;
+}
+
+/* ============================
+   RESPONSIVE DESIGN
+   ============================ */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .scholarship-container {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.25rem;
+  }
+  
+  .becas-header h2 {
+    font-size: 2.2rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .becas-section {
+    padding: 2rem 0;
+  }
+  
+  .container {
+    padding: 0 0.75rem;
+  }
+  
+  .becas-header {
+    margin-bottom: 2rem;
+  }
+  
+  .becas-header h2 {
+    font-size: 1.8rem;
+  }
+  
+  .becas-intro {
+    font-size: 1rem;
+  }
+  
+  .scholarship-search {
+    margin-bottom: 2rem;
+  }
+  
+  .scholarship-container {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .card-header {
+    padding: 1.25rem 1.25rem 0 1.25rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+  
+  .card-body {
+    padding: 0.75rem 1.25rem;
+  }
+  
+  .card-footer {
+    padding: 0 1.25rem 1.25rem 1.25rem;
+    flex-direction: column;
+    gap: 0.75rem;
+    align-items: stretch;
+  }
+  
+  .details-toggle,
+  .external-link {
+    justify-content: center;
+  }
+}
+
+/* Mobile pequeño */
+@media (max-width: 480px) {
+  .container {
+    padding: 0 0.5rem;
+  }
+  
+  .becas-header h2 {
+    font-size: 1.6rem;
+  }
+  
+  .scholarship-search .search-input {
+    font-size: 16px; /* Evita zoom en iOS */
+  }
+  
+  .card-header,
+  .card-body,
+  .card-footer {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  
+  .card-header h3 {
+    font-size: 1.25rem;
+  }
+  
+  .scholarship-description {
+    font-size: 0.95rem;
+  }
+  
+  .details-list > li {
+    font-size: 0.9rem;
+    padding-left: 1.25rem;
+  }
+}
+
+/* ============================
+   ANIMACIONES
+   ============================ */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Reducir animaciones si el usuario lo prefiere */
+@media (prefers-reduced-motion: reduce) {
+  .scholarship-card,
+  .details-toggle,
+  .external-link,
+  .scholarship-details,
+  .toggle-icon {
+    transition: none !important;
+    animation: none !important;
+    transform: none !important;
+  }
+  
+  .scholarship-card:hover {
+    transform: none !important;
+  }
+  
+  .external-link:hover {
+    transform: none !important;
+  }
+}

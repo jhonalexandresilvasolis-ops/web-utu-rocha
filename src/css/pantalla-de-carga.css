@@ -1,0 +1,203 @@
+/* =====================================
+   PANTALLA-DE-CARGA.CSS - Limpiado
+   ===================================== */
+
+/* ELIMINADO: Variables de tema duplicadas (ya están en colores-temas.css) */
+
+/* ============================
+   PRELOADER - ESTRUCTURA Y ANIMACIONES
+   ============================ */
+
+#preloader-placeholder {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 9999;
+  display: flex;            /* para centrar igual que el preloader */
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+/* Preloader */
+.preloader {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--bg-body);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+/* Contenedor del logo */
+.logo-container {
+  position: relative;
+  width: 400px;
+  height: 400px;
+}
+
+/* Fragmentos */
+.logo-part {
+  position: absolute;
+  width: 50%;
+  height: 50%;
+  background-size: 200px 200px; /* escala total de la imagen completa */
+  background-repeat: no-repeat;
+  opacity: 0;
+}
+
+/* Ajuste de cada fragmento para mostrar su parte del logo */
+.part1 { /* Arriba izquierda */
+  top: 0; 
+  left: 0;
+  background-image: url('../img/fragmento1.png');
+}
+
+.part2 { /* Arriba derecha */
+  top: 0; 
+  right: 0;
+  background-image: url('../img/fragmento4.png');
+}
+
+.part4 { /* Abajo derecha */
+  bottom: 0; 
+  right: 0;
+  background-image: url('../img/fragmento3.png');
+}
+
+.part3 { /* Abajo izquierda */
+  bottom: 0; 
+  left: 0;
+  background-image: url('../img/fragmento2.png');
+}
+
+/* ============================
+   KEYFRAMES - ANIMACIONES
+   ============================ */
+
+/* Animaciones de entrada */
+@keyframes from-top { 
+  0% { 
+    transform: translateY(-150%); 
+    opacity: 0; 
+  } 
+  100% { 
+    transform: translateY(0); 
+    opacity: 1; 
+  } 
+}
+
+@keyframes from-right { 
+  0% { 
+    transform: translateX(150%); 
+    opacity: 0; 
+  } 
+  100% { 
+    transform: translateX(0); 
+    opacity: 1; 
+  } 
+}
+
+@keyframes from-left { 
+  0% { 
+    transform: translateX(-150%); 
+    opacity: 0; 
+  } 
+  100% { 
+    transform: translateX(0); 
+    opacity: 1; 
+  } 
+}
+
+@keyframes from-bottom { 
+  0% { 
+    transform: translateY(150%); 
+    opacity: 0; 
+  } 
+  100% { 
+    transform: translateY(0); 
+    opacity: 1; 
+  } 
+}
+
+/* Animación de salida para repetir */
+@keyframes fade-out { 
+  0% { 
+    opacity: 1; 
+  } 
+  100% { 
+    opacity: 0; 
+    transform: scale(0.9); 
+  } 
+}
+
+@keyframes spin { 
+  0% { 
+    transform: rotate(0deg); 
+  } 
+  100% { 
+    transform: rotate(360deg); 
+  } 
+}
+
+/* ============================
+   SECUENCIAS DE ANIMACIÓN
+   ============================ */
+
+/* Secuencia de animación (clase cycle aplicada por JS) */
+.preloader.cycle .part1 { 
+  animation: from-top 0.6s ease forwards 0s; 
+}
+
+.preloader.cycle .part2 { 
+  animation: from-right 0.6s ease forwards 0.6s; 
+}
+
+.preloader.cycle .part4 { 
+  animation: from-bottom 0.6s ease forwards 1.2s; 
+}
+
+.preloader.cycle .part3 { 
+  animation: from-left 0.6s ease forwards 1.8s; 
+}
+
+/* Animación de desvanecimiento */
+.preloader.fade-pieces .logo-part { 
+  animation: fade-out 0.4s ease forwards; 
+}
+
+/* ============================
+   SPINNER CIRCULAR
+   ============================ */
+
+.spinner {
+  margin-top: 1.5rem;
+  width: 48px;
+  height: 48px;
+  border: 4px solid var(--text-secondary);
+  border-top-color: var(--link);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+/* ============================
+   ESTADOS DE VISIBILIDAD
+   ============================ */
+
+/* Desaparecer preloader */
+.preloader.hide { 
+  opacity: 0; 
+  visibility: hidden; 
+}
+
+#preloader-placeholder.hide {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none; /* importante para no bloquear clics */
+}

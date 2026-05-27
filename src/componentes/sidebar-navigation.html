@@ -1,0 +1,262 @@
+<!-- ==========================================
+     COMPONENTE HTML - BARRA LATERAL FLOTANTE CORREGIDO
+     Archivo: sidebar-navigation.html
+     ========================================== -->
+
+<!-- Indicador visual en el borde izquierdo -->
+<div class="sidebar-indicator" 
+     aria-label="Abrir navegación lateral"
+     role="button" 
+     tabindex="0"
+     id="sidebar-indicator"></div>
+
+<!-- Overlay de fondo -->
+<div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+<!-- Barra lateral flotante -->
+<nav class="sidebar-navigation" 
+     id="sidebar-navigation" 
+     role="navigation" 
+     aria-label="Navegación lateral"
+     aria-hidden="true">
+    
+    <!-- Header de la barra lateral -->
+    <div class="sidebar-header">
+        <div class="sidebar-logo">ANEP UTU</div>
+        <div class="sidebar-subtitle">Navegación rápida</div>
+        <button class="sidebar-close" 
+                id="sidebar-close" 
+                aria-label="Cerrar navegación lateral">
+            ✕
+        </button>
+    </div>
+
+    <!-- Contenido scrollable -->
+    <div class="sidebar-content">
+        <!-- Sección del buscador -->
+        <div class="sidebar-search-section">
+            <div class="sidebar-search-container" role="search">
+                <label for="sidebar-search-input" class="sr-only">Buscar en el sitio</label>
+                <input type="text" 
+                       id="sidebar-search-input"
+                       class="sidebar-search-input"
+                       placeholder="Buscar cursos..."
+                       aria-label="Buscar en el sitio"
+                       autocomplete="off">
+                <button class="sidebar-search-btn" 
+                        id="sidebar-search-btn"
+                        aria-label="Buscar">
+                    🔍
+                </button>
+            </div>
+            <ul class="sidebar-search-results" 
+                id="sidebar-search-results"
+                role="listbox">
+                <!-- Los resultados se insertarán dinámicamente -->
+            </ul>
+        </div>
+
+        <!-- Navegación principal -->
+        <ul class="sidebar-nav" role="menu">
+            <!-- Cursos -->
+            <li class="sidebar-nav-item">
+                <button class="sidebar-nav-link sidebar-submenu-toggle"
+                        role="menuitem"
+                        aria-haspopup="true"
+                        aria-expanded="false"
+                        aria-controls="cursos-submenu"
+                        data-submenu="cursos-submenu">
+                    Cursos
+                </button>
+                <ul class="sidebar-submenu collapsed" id="cursos-submenu" role="menu">
+                    <!-- Educación media básica -->
+                    <li class="sidebar-submenu-item">
+                        <button class="sidebar-submenu-link sidebar-submenu-toggle"
+                                role="menuitem"
+                                aria-haspopup="true"
+                                aria-expanded="false"
+                                aria-controls="basica-submenu"
+                                data-submenu="basica-submenu">
+                            Educación media básica
+                        </button>
+                        <ul class="sidebar-submenu sidebar-submenu-level2 collapsed" id="basica-submenu">
+                            <li><a href="./curso-ebi-educacion-basica-integrada.html" class="sidebar-submenu-link">Educación básica integrada</a></li>
+                            <li><a href="./programa-rumbo.html" class="sidebar-submenu-link">Programa Rumbo</a></li>
+                            <li>
+                                <button class="sidebar-submenu-link sidebar-submenu-toggle"
+                                        role="menuitem"
+                                        aria-haspopup="true"
+                                        aria-expanded="false"
+                                        aria-controls="fpb-submenu"
+                                        data-submenu="fpb-submenu">
+                                    Formación profesional básica (FPB)
+                                </button>
+                                <ul class="sidebar-submenu sidebar-submenu-level2 collapsed" id="fpb-submenu">
+                                    <li><a href="./curso-fpb-formacion-profesional-basica-en-audiovisual.html" class="sidebar-submenu-link">FPB - Audiovisual</a></li>
+                                    <li><a href="./curso-fpb-de-robotica.html" class="sidebar-submenu-link">FPB - Robótica</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    
+                    <!-- Educación media superior -->
+                    <li class="sidebar-submenu-item">
+                        <button class="sidebar-submenu-link sidebar-submenu-toggle"
+                                role="menuitem"
+                                aria-haspopup="true"
+                                aria-expanded="false"
+                                aria-controls="superior-submenu"
+                                data-submenu="superior-submenu">
+                            Educación media superior
+                        </button>
+                        <ul class="sidebar-submenu sidebar-submenu-level2 collapsed" id="superior-submenu">
+                            <li>
+                                <button class="sidebar-submenu-link sidebar-submenu-toggle"
+                                        role="menuitem"
+                                        aria-haspopup="true"
+                                        aria-expanded="false"
+                                        aria-controls="bt-submenu"
+                                        data-submenu="bt-submenu">
+                                    Bachillerato tecnológico (BT)
+                                </button>
+                                <ul class="sidebar-submenu sidebar-submenu-level2 collapsed scrollable" id="bt-submenu">
+                                    <li><a href="./curso-bt-gestion-y-administracion.html" class="sidebar-submenu-link">BT - Administración y gestión</a></li>
+                                    <li><a href="./curso-bt-produccion-musical.html" class="sidebar-submenu-link">BT - Composición y producción musical</a></li>
+                                    <li><a href="./curso-bt-deporte-educacion-fisica-y-recreacion.html" class="sidebar-submenu-link">BT - Deporte y recreación</a></li>
+                                </ul>
+                            </li>
+                            <li>
+                                <button class="sidebar-submenu-link sidebar-submenu-toggle"
+                                        role="menuitem"
+                                        aria-haspopup="true"
+                                        aria-expanded="false"
+                                        aria-controls="btp-submenu"
+                                        data-submenu="btp-submenu">
+                                    Bachillerato tecnológico profesional (BTP)
+                                </button>
+                                <ul class="sidebar-submenu sidebar-submenu-level2 collapsed scrollable" id="btp-submenu">
+                                    <li><a href="./curso-btp-gastronomia.html" class="sidebar-submenu-link">BTP - Gastronomía</a></li>
+                                    <li><a href="./curso-btp-carpinteria.html" class="sidebar-submenu-link">BTP - Carpintería - Viviendas, estructura y aberturas en madera</a></li>
+                                    <li><a href="./curso-btp-construccion.html" class="sidebar-submenu-link">BTP - Construcción - Edificaciones - obra civil</a></li>
+                                    <li><a href="./curso-btp-estetica.html" class="sidebar-submenu-link">BTP - Estética personal - estética de salón</a></li>
+                                    <li><a href="./curso-btp-sistemas-de-climatizacion.html" class="sidebar-submenu-link">BTP - Sistemas de climatización - sistemas de refrigeración</a></li>
+                                    <li><a href="./" class="sidebar-submenu-link">BTP - Automotores</a></li>
+                                    <li><a href="./cursos-tecnico-btp-profesional-en-comercio-y-ventas.html" class="sidebar-submenu-link">BTP - Comercio y logística - Comercio y ventas</a></li>
+                                    <li><a href="./cursos-técnico-btp-profesional-en-instalaciones-eléctricas.html" class="sidebar-submenu-link">BTP - Instalaciones eléctricas</a></li>
+                                    <li><a href="./curso-btp-en-carrocería-y-estética-del-automóvil.html" class="sidebar-submenu-link">BTP - Carrocería y estética del automóvil</a></li>
+                                    <li><a href="./curso-btp-reparación-de-vehículos-y-mantenimiento-de-motores-híbridos.html" class="sidebar-submenu-link">BTP - Reparación de vehículos y mantenimiento de motores híbridos</a></li>
+                                    <li><a href="./curso-reparación-de-vehículos-eléctricos-y-mantenimiento-de-sistemas-híbridos.html" class="sidebar-submenu-link">BTP - Reparación de vehículos eléctricos y mantenimiento de sistemas híbridos</a></li>
+                                    <li><a href="./curso-btp-sistemas-de-climatizacion.html" class="sidebar-submenu-link">BTP - Sistemas de climatización</a></li>
+                                    <li><a href="./curso-btp-tecnologias-de-la-informacion.html" class="sidebar-submenu-link">BTP - Tecnologías de la información</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    
+                    <!-- Terciario -->
+                    <li class="sidebar-submenu-item">
+                        <button class="sidebar-submenu-link sidebar-submenu-toggle"
+                                role="menuitem"
+                                aria-haspopup="true"
+                                aria-expanded="false"
+                                aria-controls="terciario-submenu"
+                                data-submenu="terciario-submenu">
+                            Terciario
+                        </button>
+                        <ul class="sidebar-submenu sidebar-submenu-level2 collapsed scrollable" id="terciario-submenu">
+                            <li><a href="./curso-ctt-administracion.html" class="sidebar-submenu-link">Curso técnico terciario administración (CTT)</a></li>
+                            <li><a href="./curso-ctt-recursos-humanos.html" class="sidebar-submenu-link">Curso técnico terciario recursos humanos (CTT)</a></li>
+                            <li><a href="./curso-ctt-itinerarios-turisticos-sostenibles-culturales.html" class="sidebar-submenu-link">Curso técnico terciario itinerarios turísticos (CTT)</a></li>
+                            <li><a href="./curso-ctt-rematador.html" class="sidebar-submenu-link">Curso técnico terciario rematador (CTT)</a></li>
+                            <li><a href="./curso-ctt-deportes-nauticos.html" class="sidebar-submenu-link">Curso técnico terciario deportes náuticos (CTT)</a></li>
+                            <li><a href="./curso-ctt-tecnico-en-recreacion.html" class="sidebar-submenu-link">Curso técnico terciario en recreación (CTT)</a></li>
+                        </ul>
+                    </li>
+                    
+                    <!-- Áreas educativas -->
+                    <li class="sidebar-submenu-item">
+                        <button class="sidebar-submenu-link sidebar-submenu-toggle"
+                                role="menuitem"
+                                aria-haspopup="true"
+                                aria-expanded="false"
+                                aria-controls="areas-submenu"
+                                data-submenu="areas-submenu">
+                            Áreas educativas
+                        </button>
+                        <ul class="sidebar-submenu sidebar-submenu-level2 collapsed scrollable" id="areas-submenu">
+                            <li><a href="./area-educativa-administracion.html" class="sidebar-submenu-link">Administración y oficinas</a></li>
+                            <li><a href="./area-educativa-deporte-recreacion.html" class="sidebar-submenu-link">Deportes y recreación</a></li>
+                            <li><a href="./area-educativa-arte-comunicacion.html" class="sidebar-submenu-link">Artes y comunicación</a></li>
+                            <li><a href="./area-educativa-tecnologia-computacion.html" class="sidebar-submenu-link">Tecnología y computación</a></li>
+                            <li><a href="./area-educativa-educacion-media-basica.html" class="sidebar-submenu-link">Educación media básica</a></li>
+                            <li><a href="./area-educativa-belleza.html" class="sidebar-submenu-link">Belleza y cuidado personal</a></li>
+                            <li><a href="./area-educativa-mantenimiento-y-construccion.html" class="sidebar-submenu-link">Construcción y mantenimiento</a></li>
+                            <li><a href="./area-educativa-gastronomia.html" class="sidebar-submenu-link">Cocina</a></li>
+                            <li><a href="./area-educativa-comercio-y-ventas.html" class="sidebar-submenu-link">Ventas y comercio</a></li>
+                            <li><a href="./area-educativa-turismo.html" class="sidebar-submenu-link">Turismo</a></li>
+                        </ul>
+                    </li>
+                    
+                    <!-- Enlace destacado: Todos los cursos -->
+                    <li class="sidebar-submenu-item">
+                        <a href="./cursos.html" class="sidebar-submenu-link" style="font-weight: bold; color: var(--primary-blue);">
+                            📚 Todos los cursos
+                        </a>
+                    </li>
+                </ul>
+            </li>
+
+            <!-- Enlaces directos -->
+            <li class="sidebar-nav-item">
+                <a href="#pasantias" class="sidebar-nav-link" role="menuitem">Pasantías</a>
+            </li>
+            <li class="sidebar-nav-item">
+                <a href="./novedades.html" class="sidebar-nav-link" role="menuitem">Novedades</a>
+            </li>
+            <li class="sidebar-nav-item">
+                <a href="./momentos_utu.html" class="sidebar-nav-link" role="menuitem">Momentos UTU</a>
+            </li>
+            <li class="sidebar-nav-item">
+                <a href="#exalumnos" class="sidebar-nav-link" role="menuitem">Ex alumnos</a>
+            </li>
+            <li class="sidebar-nav-item">
+                <a href="#cursos2026" class="sidebar-nav-link" role="menuitem">Cursos 2026</a>
+            </li>
+            
+            <!-- Nivel educativo -->
+            <li class="sidebar-nav-item">
+                <button class="sidebar-nav-link sidebar-submenu-toggle"
+                        role="menuitem"
+                        aria-haspopup="true"
+                        aria-expanded="false"
+                        aria-controls="nivel-submenu"
+                        data-submenu="nivel-submenu">
+                    ¿Qué nivel educativo tengo?
+                </button>
+                <ul class="sidebar-submenu collapsed" id="nivel-submenu" role="menu">
+                    <li class="sidebar-submenu-item">
+                        <a href="#footer-accordion-btn-01" 
+                           class="sidebar-submenu-link"
+                           onclick="expandirAcordeonPorId('footer-accordion-btn-01')">
+                            Educación media básica
+                        </a>
+                    </li>
+                    <li class="sidebar-submenu-item">
+                        <a href="#footer-accordion-btn-02" 
+                           class="sidebar-submenu-link"
+                           onclick="expandirAcordeonPorId('footer-accordion-btn-02')">
+                            Educación media superior
+                        </a>
+                    </li>
+                    <li class="sidebar-submenu-item">
+                        <a href="#footer-accordion-btn-03" 
+                           class="sidebar-submenu-link"
+                           onclick="expandirAcordeonPorId('footer-accordion-btn-03')">
+                            Terciario
+                        </a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+</nav>

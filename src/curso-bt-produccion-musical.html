@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="claro">
+
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-K6FZK27B');</script>
+    <!-- End Google Tag Manager -->
+    <link rel="stylesheet" href="./css/acordeon.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Bachillerato Tecnológico en Composición y Producción Musical - UTU. Programa especializado en tecnología musical, producción de audio y composición digital.">
+    <meta name="keywords"
+        content="producción musical, composición, bachillerato tecnológico, UTU, audio digital, DAW, mezcla, masterización">
+    <!-- PRIMER SCRIPT: Compatibilidad -->
+    <script src="js/core-utils.js" defer></script>
+    <script src="js/animations-core.js" defer></script>
+    <script src="js/visual-effects.js" defer></script>
+    <script src="js/particle-system.js" defer></script>
+    <script src="./js/compatibilidad-navegadores.js"></script>
+
+    <link rel="icon" href="img/icono.ico" type="image/x-icon">
+    <title>(BT) Bachillerato Tecnológico en Composición y Producción Musical - UTU</title>
+
+    <!-- Archivos CSS generales -->
+    <link rel="stylesheet" href="./css/generales.css">
+    <link rel="stylesheet" href="./css/barra-de-buscada.css">
+    <link rel="stylesheet" href="./css/botones.css">
+    <link rel="stylesheet" href="./css/boton-tema.css">
+    <link rel="stylesheet" href="./css/pantalla-de-carga.css">
+    <link rel="stylesheet" href="./css/redes-sociales.css">
+
+    <!-- Archivo CSS específico -->
+    <link rel="stylesheet" href="./css/curso-bt-produccion-musical.css">
+
+    <!-- Archivos CSS de soporte -->
+    <link rel="stylesheet" href="./css/colores-temas.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <link rel="stylesheet" href="./css/accesibilidad.css">
+
+
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K6FZK27B" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <div id="preloader-placeholder"></div>
+
+    <div id="header-placeholder"></div>
+
+    <div id="theme-toggle-placeholder"></div>
+    <div id="arrow-button-placeholder"></div>
+
+    <!-- Modal de Proyectos Musicales -->
+    <div id="proyectos-modal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Proyectos Musicales Estudiantes</h3>
+                <button class="modal-close" aria-label="Cerrar ventana">×</button>
+            </div>
+            <div class="modal-body">
+                <div class="proyectos-grid">
+                    <!-- Los proyectos se cargarán dinámicamente aquí -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main id="main-content" tabindex="-1">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-accent">(BT)</span> Bachillerato Tecnológico
+                        <span class="title-main">Composición y Producción Musical</span>
+                        <span class="title-institution">UTU</span>
+                    </h1>
+                    <p class="hero-description">
+                        Forma parte de la nueva generación de productores musicales. Desarrolla tus habilidades en
+                        tecnología de audio, composición digital y producción profesional.
+                    </p>
+                    <div class="hero-actions">
+                        <button class="btn-primary btn-hero">
+                            <span class="btn-icon">🎵</span>
+                            <a href="https://planeamientoeducativo.utu.edu.uy/bt-2023-composicion-y-produccion-musical">Conocer
+                                el programa</a>
+                        </button>
+                        <button class="btn-secondary btn-hero" id="escuchar-proyectos-btn">
+                            <span class="btn-icon">🎧</span>
+                            Escuchar Proyectos
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="studio-mockup">
+                        <div class="mixing-console">
+                            <div class="console-screen"></div>
+                            <div class="console-faders">
+                                <div class="fader" data-level="60"></div>
+                                <div class="fader" data-level="80"></div>
+                                <div class="fader" data-level="45"></div>
+                                <div class="fader" data-level="90"></div>
+                                <div class="fader" data-level="70"></div>
+                            </div>
+                        </div>
+                        <div class="audio-waves">
+                            <div class="wave wave-1"></div>
+                            <div class="wave wave-2"></div>
+                            <div class="wave wave-3"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="floating-elements">
+                <div class="floating-note note-1">♪</div>
+                <div class="floating-note note-2">♫</div>
+                <div class="floating-note note-3">♪</div>
+                <div class="floating-note note-4">♬</div>
+            </div>
+        </section>
+
+        <!-- Program Structure Section -->
+        <section class="program-section">
+            <div class="container">
+                <h2 class="section-title">Estructura del Programa</h2>
+                <div class="program-years">
+                    <!-- 2º Año -->
+                    <div class="year-card year-2" data-year="2">
+                        <div class="year-header">
+                            <div class="year-number">2º</div>
+                            <div class="year-title">Fundamentos Tecnológicos</div>
+                        </div>
+                        <div class="year-content">
+                            <p class="year-description">
+                                El segundo año del programa se enfoca en el desarrollo de competencias tecnológicas y
+                                artísticas.
+                            </p>
+                            <div class="subjects-grid">
+                                <div class="subject-card">
+                                    <div class="subject-icon">🔊</div>
+                                    <h4 class="subject-title">Acústica</h4>
+                                    <p class="subject-description">Fundamentos físicos del sonido y su comportamiento
+                                    </p>
+                                </div>
+                                <div class="subject-card">
+                                    <div class="subject-icon">🎼</div>
+                                    <h4 class="subject-title">Ensamble Musical</h4>
+                                    <p class="subject-description">Interpretación y estrategias de creación musical</p>
+                                </div>
+                                <div class="subject-card">
+                                    <div class="subject-icon">🎛️</div>
+                                    <h4 class="subject-title">Composición y Producción</h4>
+                                    <p class="subject-description">Proceso tecnológico de creación musical</p>
+                                </div>
+                                <div class="subject-card">
+                                    <div class="subject-icon">📝</div>
+                                    <h4 class="subject-title">Lengua y Comunicación</h4>
+                                    <p class="subject-description">Desarrollo de competencias comunicativas</p>
+                                </div>
+                                <div class="subject-card">
+                                    <div class="subject-icon">📊</div>
+                                    <h4 class="subject-title">Matemática</h4>
+                                    <p class="subject-description">Base matemática aplicada al audio</p>
+                                </div>
+                                <div class="subject-card">
+                                    <div class="subject-icon">🌍</div>
+                                    <h4 class="subject-title">Inglés</h4>
+                                    <p class="subject-description">Idioma internacional de la industria</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3º Año -->
+                    <div class="year-card year-3" data-year="3">
+                        <div class="year-header">
+                            <div class="year-number">3º</div>
+                            <div class="year-title">Especialización Profesional</div>
+                        </div>
+                        <div class="year-content">
+                            <p class="year-description">
+                                El tercer año profundiza en la producción musical y sus aspectos profesionales.
+                            </p>
+                            <div class="subjects-grid">
+                                <div class="subject-card">
+                                    <div class="subject-icon">💻</div>
+                                    <h4 class="subject-title">Estaciones de Trabajo (DAWs)</h4>
+                                    <p class="subject-description">Dominio de software profesional de audio</p>
+                                </div>
+                                <div class="subject-card">
+                                    <div class="subject-icon">🎚️</div>
+                                    <h4 class="subject-title">Mezcla y Masterización</h4>
+                                    <p class="subject-description">Finalización profesional de proyectos</p>
+                                </div>
+                                <div class="subject-card">
+                                    <div class="subject-icon">📈</div>
+                                    <h4 class="subject-title">Marketing Musical</h4>
+                                    <p class="subject-description">Distribución y promoción de artistas</p>
+                                </div>
+                                <div class="subject-card">
+                                    <div class="subject-icon">🎹</div>
+                                    <h4 class="subject-title">Arreglo Musical</h4>
+                                    <p class="subject-description">Técnicas avanzadas de arreglos</p>
+                                </div>
+                                <div class="subject-card">
+                                    <div class="subject-icon">✏️</div>
+                                    <h4 class="subject-title">Songwriting Avanzado</h4>
+                                    <p class="subject-description">Composición profesional de temas</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section">
+            <div class="container">
+                <h2 class="section-title">Competencias que Desarrollarás</h2>
+                <div class="skills-grid">
+                    <div class="skill-card" data-skill="recording">
+                        <div class="skill-icon">🎙️</div>
+                        <h3 class="skill-title">Grabación Profesional</h3>
+                        <p class="skill-description">Técnicas de captación de audio con equipos profesionales</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card" data-skill="mixing">
+                        <div class="skill-icon">🎛️</div>
+                        <h3 class="skill-title">Mezcla de Audio</h3>
+                        <p class="skill-description">Balance, ecualización y procesamiento de señales</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card" data-skill="composition">
+                        <div class="skill-icon">🎼</div>
+                        <h3 class="skill-title">Composición Digital</h3>
+                        <p class="skill-description">Creación musical usando tecnología MIDI y samples</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card" data-skill="mastering">
+                        <div class="skill-icon">💿</div>
+                        <h3 class="skill-title">Masterización</h3>
+                        <p class="skill-description">Finalización y optimización para distribución</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" data-progress="75"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technology Section -->
+        <section class="technology-section">
+            <div class="container">
+                <h2 class="section-title">Tecnología de Vanguardia</h2>
+                <div class="tech-showcase">
+                    <div class="tech-item" data-tech="daw">
+                        <div class="tech-visual">
+                            <div class="daw-interface">
+                                <div class="daw-toolbar">
+                                    <div class="tool-icon">⏯️</div>
+                                    <div class="tool-icon">⏹️</div>
+                                    <div class="tool-icon">▶️</div>
+                                </div>
+                                <div class="daw-tracks">
+                                    <div class="track">
+                                        <div class="track-waveform"></div>
+                                    </div>
+                                    <div class="track">
+                                        <div class="track-waveform"></div>
+                                    </div>
+                                    <div class="track">
+                                        <div class="track-waveform"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tech-info">
+                            <h3 class="tech-title">Estaciones de Trabajo de Audio Digital</h3>
+                            <p class="tech-description">Aprende a usar software profesional como Pro Tools, Logic Pro,
+                                Cubase y Ableton Live para crear, editar y producir música a nivel profesional.</p>
+                        </div>
+                    </div>
+
+                    <div class="tech-item" data-tech="equipment">
+                        <div class="tech-visual">
+                            <div class="studio-equipment">
+                                <div class="equipment-rack">
+                                    <div class="equipment-unit interface">Interface</div>
+                                    <div class="equipment-unit preamp">Preamp</div>
+                                    <div class="equipment-unit compressor">Compressor</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tech-info">
+                            <h3 class="tech-title">Equipamiento Profesional</h3>
+                            <p class="tech-description">Acceso a micrófonos de condensador, interfaces de audio,
+                                monitores de estudio, y procesadores de señal para una experiencia de aprendizaje
+                                completa.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">¿Listo para Crear el Futuro de la Música?</h2>
+                    <p class="cta-description">
+                        Únete a una nueva generación de productores musicales preparados para los desafíos de la
+                        industria digital.
+                    </p>
+                    <div class="cta-actions">
+                        <button class="btn-primary btn-large">
+                            <span class="btn-icon">🚀</span>
+                            Inscribirse Ahora
+                        </button>
+                        <button class="btn-outline btn-large">
+                            <span class="btn-icon">📞</span>
+                            <a href="https://planeamientoeducativo.utu.edu.uy/bt-2023-composicion-y-produccion-musical">Más
+                                Información</a>
+                        </button>
+                    </div>
+                </div>
+                <div class="cta-visual">
+                    <div class="sound-visualizer">
+                        <div class="equalizer">
+                            <div class="eq-bar" data-height="40"></div>
+                            <div class="eq-bar" data-height="80"></div>
+                            <div class="eq-bar" data-height="60"></div>
+                            <div class="eq-bar" data-height="90"></div>
+                            <div class="eq-bar" data-height="70"></div>
+                            <div class="eq-bar" data-height="50"></div>
+                            <div class="eq-bar" data-height="85"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <!-- Scripts JavaScript principales -->
+    <script src="js/header.js"></script>
+    <script src="js/footer.js"></script>
+    <script src="js/preloader.js"></script>
+    <script src="js/themeToggle.js"></script>
+    <script src="js/main.js"></script>
+    <script src="./js/errores.js"></script>
+
+    <!-- Script específico de esta página -->
+
+    <script src="./js/curso-bt-produccion-musical.js"></script>
+</body>
+<script src="./js/acordeon.js"></script>
+
+</html>

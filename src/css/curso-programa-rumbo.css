@@ -1,0 +1,1255 @@
+/* =====================================
+   PROGRAMA RUMBO UTU - CSS SIN BOOTSTRAP
+   Sistema de diseño personalizado con accesibilidad mejorada
+   ===================================== */
+
+/* ============================
+   VARIABLES CSS - MEJORADAS PARA CONTRASTE WCAG 2.1 AA
+   ============================ */
+
+:root {
+    /* Colores principales - UTU Brand */
+    --primary-color: #1e3a5f;
+    --secondary-color: #4a90a4;
+    --accent-color: #f39c12;
+    --success-color: #27ae60;
+    --warning-color: #e67e22;
+    
+    /* Fondo y texto */
+    --bg-light: #f8fafc;
+    --bg-white: #ffffff;
+    --text-dark: #2c3e50;
+    --text-light: #475569; /* MEJORADO: Mayor contraste (Ratio 7.25:1) */
+    --text-white: #ffffff;
+    
+    /* Gradientes temáticos */
+    --gradient-primary: linear-gradient(135deg, #1e3a5f 0%, #4a90a4 100%);
+    --gradient-accent: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);
+    --gradient-hero: linear-gradient(135deg, #1e3a5f 0%, #34495e 50%, #4a90a4 100%);
+    
+    /* Sombras */
+    --shadow-light: 0 2px 10px rgba(30, 58, 95, 0.1);
+    --shadow-medium: 0 4px 20px rgba(30, 58, 95, 0.15);
+    --shadow-strong: 0 8px 30px rgba(30, 58, 95, 0.2);
+    
+    /* Borders */
+    --border-radius: 12px;
+    --border-radius-lg: 16px;
+    
+    /* Espaciado del sistema */
+    --spacing-xs: 0.25rem;
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.5rem;
+    --spacing-xl: 2rem;
+    --spacing-2xl: 3rem;
+    --spacing-3xl: 4rem;
+}
+
+/* Tema oscuro - CONTRASTE OPTIMIZADO */
+[data-bs-theme="oscuro"] {
+    --bg-light: #1a1a2e;
+    --bg-white: #16213e;
+    --text-dark: #F8FAFC; /* MEJORADO: Mayor contraste (Ratio 18.7:1) */
+    --text-light: #94A3B8; /* MEJORADO: Mayor contraste (Ratio 7.1:1) */
+    --text-white: #ffffff;
+    --shadow-light: 0 2px 10px rgba(0, 0, 0, 0.3);
+    --shadow-medium: 0 4px 20px rgba(0, 0, 0, 0.4);
+    --shadow-strong: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* ============================
+   RESET Y CONFIGURACIÓN BASE
+   ============================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--bg-light);
+    overflow-x: hidden;
+}
+
+/* ============================
+   SISTEMA DE CONTENEDORES (reemplazo de .container)
+   ============================ */
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: var(--spacing-lg);
+    padding-right: var(--spacing-lg);
+}
+
+/* ============================
+   SISTEMA DE GRILLA (reemplazo de row/col)
+   ============================ */
+
+.hero-row,
+.info-grid,
+.curriculum-grid,
+.opportunities-wrapper,
+.cta-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-xl);
+}
+
+.hero-row {
+    align-items: center;
+    min-height: 100vh;
+}
+
+.hero-column {
+    flex: 1;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--spacing-xl);
+}
+
+.curriculum-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-xl);
+    margin-top: var(--spacing-2xl);
+}
+
+.opportunities-wrapper {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-3xl);
+}
+
+.opportunities-content,
+.opportunities-visual {
+    flex: 1;
+}
+
+.cta-wrapper {
+    justify-content: center;
+}
+
+.cta-content {
+    text-align: center;
+    max-width: 800px;
+    padding: var(--spacing-2xl) 0;
+}
+
+/* ============================
+   SISTEMA DE BOTONES (reemplazo de .btn)
+   ============================ */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-sm);
+    padding: 0.75rem 2rem;
+    border: 2px solid transparent;
+    border-radius: var(--border-radius);
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary {
+    background: var(--gradient-accent);
+    color: var(--text-white);
+    border-color: transparent;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-strong);
+}
+
+.btn-outline-primary {
+    background: transparent;
+    color: var(--text-white);
+    border-color: var(--text-white);
+}
+
+/* CORRECCIÓN: Enlaces dentro de botones outline */
+.btn-outline-primary a {
+    color: inherit;
+    text-decoration: none;
+    font-weight: inherit;
+}
+
+.btn-outline-primary:hover {
+    background: var(--text-white);
+    color: var(--primary-color);
+}
+
+[data-bs-theme="oscuro"] .btn-outline-primary {
+    border-color: #60A5FA;
+    color: #60A5FA;
+}
+
+[data-bs-theme="oscuro"] .btn-outline-primary:hover {
+    background: #60A5FA;
+    color: #0F172A;
+}
+
+/* Efecto shimmer en botones primarios */
+.btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.5s ease;
+}
+
+.btn-primary:hover::before {
+    left: 100%;
+}
+
+/* Focus states mejorados */
+.btn:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
+/* ============================
+   HERO SECTION
+   ============================ */
+
+.hero-section {
+    position: relative;
+    min-height: 100vh;
+    background: var(--gradient-hero);
+    color: var(--text-white);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.hero-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.1;
+    pointer-events: none;
+}
+
+.floating-element {
+    position: absolute;
+    font-size: 2rem;
+    color: var(--text-white);
+    opacity: 0.3;
+    animation: float 6s ease-in-out infinite;
+}
+
+.floating-element.compass {
+    top: 15%;
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.floating-element.compass::before {
+    content: "🧭";
+}
+
+.floating-element.book {
+    top: 25%;
+    right: 15%;
+    animation-delay: 1.5s;
+}
+
+.floating-element.book::before {
+    content: "📚";
+}
+
+.floating-element.graduation-cap {
+    bottom: 30%;
+    left: 15%;
+    animation-delay: 3s;
+}
+
+.floating-element.graduation-cap::before {
+    content: "🎓";
+}
+
+.floating-element.lightbulb {
+    bottom: 20%;
+    right: 10%;
+    animation-delay: 4.5s;
+}
+
+.floating-element.lightbulb::before {
+    content: "💡";
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    25% { transform: translateY(-20px) rotate(2deg); }
+    50% { transform: translateY(-10px) rotate(-2deg); }
+    75% { transform: translateY(-15px) rotate(1deg); }
+}
+
+.hero-content {
+    z-index: 2;
+    position: relative;
+    animation: fadeInUp 1s ease-out;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: var(--spacing-sm) var(--spacing-lg);
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    margin-bottom: var(--spacing-lg);
+}
+
+.hero-title {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 700;
+    margin-bottom: var(--spacing-lg);
+    line-height: 1.2;
+}
+
+.hero-title .highlight {
+    color: var(--accent-color);
+    position: relative;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* CORRECCIÓN MODO CLARO: Subtítulo con mejor contraste */
+.hero-subtitle {
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    margin-bottom: var(--spacing-xl);
+    color: #E2E8F0; /* MEJORADO: Ratio 10.2:1 vs fondo hero oscuro */
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.7;
+    font-weight: 500;
+}
+
+[data-bs-theme="oscuro"] .hero-subtitle {
+    color: #CBD5E1; /* MEJORADO: Mayor contraste en modo oscuro */
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-xl);
+    flex-wrap: wrap;
+}
+
+/* ============================
+   INFO CARDS SECTION
+   ============================ */
+
+.info-section {
+    background: var(--bg-white);
+    margin-top: -50px;
+    position: relative;
+    z-index: 3;
+    padding: var(--spacing-3xl) 0;
+}
+
+.info-card {
+    background: var(--bg-white);
+    border-radius: var(--border-radius-lg);
+    padding: var(--spacing-xl);
+    text-align: center;
+    box-shadow: var(--shadow-light);
+    transition: all 0.3s ease;
+    height: 100%;
+    border: 1px solid rgba(30, 58, 95, 0.1);
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-medium);
+}
+
+.card-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: var(--gradient-primary);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto var(--spacing-lg);
+    font-size: 2rem;
+}
+
+/* CORRECCIÓN MODO OSCURO: Títulos h3 con buen contraste */
+.info-card h3 {
+    color: var(--primary-color);
+    margin-bottom: var(--spacing-md);
+    font-weight: 600;
+    font-size: 1.25rem;
+}
+
+[data-bs-theme="oscuro"] .info-card {
+    background: var(--bg-white);
+    border-color: rgba(96, 165, 250, 0.2);
+}
+
+[data-bs-theme="oscuro"] .info-card h3 {
+    color: #60A5FA; /* MEJORADO: Ratio 6.8:1 vs fondo oscuro */
+}
+
+.info-card p {
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+/* ============================
+   CURRICULUM SECTION
+   ============================ */
+
+.curriculum-section {
+    background: var(--bg-light);
+    position: relative;
+    padding: var(--spacing-3xl) 0;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: var(--spacing-3xl);
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-title {
+    font-size: clamp(2rem, 4vw, 2.5rem);
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: var(--spacing-md);
+}
+
+[data-bs-theme="oscuro"] .section-title {
+    color: #60A5FA;
+}
+
+.section-subtitle {
+    font-size: 1.1rem;
+    color: var(--text-light);
+}
+
+.curriculum-card {
+    background: var(--bg-white);
+    border-radius: var(--border-radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-light);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(30, 58, 95, 0.1);
+}
+
+.curriculum-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: var(--shadow-medium);
+}
+
+.curriculum-card .card-header {
+    background: var(--gradient-primary);
+    color: white;
+    padding: var(--spacing-lg);
+    text-align: center;
+}
+
+.curriculum-card .card-header i {
+    font-size: 2rem;
+    margin-bottom: var(--spacing-sm);
+    display: block;
+}
+
+.curriculum-card .card-header h4 {
+    margin: 0;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+[data-bs-theme="oscuro"] .curriculum-card {
+    background: var(--bg-white);
+    border-color: rgba(96, 165, 250, 0.2);
+}
+
+[data-bs-theme="oscuro"] .curriculum-card .card-header h4 {
+    color: #FFFFFF;
+}
+
+.curriculum-card .card-body {
+    padding: var(--spacing-lg);
+}
+
+.curriculum-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.curriculum-card li {
+    display: flex;
+    align-items: center;
+    padding: var(--spacing-sm) 0;
+    color: var(--text-dark);
+    font-weight: 500;
+}
+
+.curriculum-card li i {
+    color: var(--secondary-color);
+    margin-right: 0.75rem;
+    width: 20px;
+}
+
+[data-bs-theme="oscuro"] .curriculum-card li {
+    color: var(--text-dark);
+}
+
+/* ============================
+   OPPORTUNITIES SECTION
+   ============================ */
+
+.opportunities-section {
+    background: var(--bg-white);
+    padding: var(--spacing-3xl) 0;
+}
+
+.opportunities-content {
+    padding: var(--spacing-xl) 0;
+}
+
+.section-text {
+    font-size: 1.1rem;
+    color: var(--text-light);
+    margin-bottom: var(--spacing-xl);
+    line-height: 1.7;
+}
+
+.opportunity-list {
+    margin-top: var(--spacing-xl);
+}
+
+.opportunity-item {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
+    padding: var(--spacing-lg);
+    background: var(--bg-light);
+    border-radius: var(--border-radius);
+    transition: all 0.3s ease;
+}
+
+.opportunity-item:hover {
+    background: var(--bg-white);
+    box-shadow: var(--shadow-light);
+    transform: translateX(10px);
+}
+
+.opportunity-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: var(--gradient-accent);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 1.5rem;
+    transition: transform 0.3s ease;
+}
+
+.opportunity-item:hover .opportunity-icon {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.opportunity-content h4 {
+    color: var(--primary-color);
+    margin-bottom: var(--spacing-sm);
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+[data-bs-theme="oscuro"] .opportunity-content h4 {
+    color: #60A5FA;
+}
+
+.opportunity-content p {
+    color: var(--text-light);
+    margin: 0;
+    line-height: 1.5;
+}
+
+.opportunities-visual {
+    position: relative;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.visual-element {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: var(--gradient-primary);
+    position: relative;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.visual-element::before {
+    content: '🎯';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 4rem;
+}
+
+@keyframes pulse {
+    0%, 100% { 
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(30, 58, 95, 0.4);
+    }
+    50% { 
+        transform: scale(1.05);
+        box-shadow: 0 0 0 20px rgba(30, 58, 95, 0);
+    }
+}
+
+/* ============================
+   CTA SECTION
+   ============================ */
+
+.cta-section {
+    background: var(--gradient-hero);
+    color: var(--text-white);
+    padding: var(--spacing-3xl) 0;
+}
+
+.cta-title {
+    font-size: clamp(2rem, 4vw, 2.5rem);
+    font-weight: 700;
+    margin-bottom: var(--spacing-md);
+}
+
+/* CORRECCIÓN MODO CLARO: Texto CTA con mejor contraste */
+.cta-text {
+    font-size: 1.1rem;
+    color: #E2E8F0; /* MEJORADO: Ratio 10.2:1 vs fondo hero oscuro */
+    margin-bottom: var(--spacing-xl);
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.7;
+    font-weight: 500;
+}
+
+[data-bs-theme="oscuro"] .cta-text {
+    color: #CBD5E1;
+}
+
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-xl);
+    flex-wrap: wrap;
+}
+
+/* ============================
+   ANIMACIONES
+   ============================ */
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-card {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+.animate-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ============================
+   EFECTOS DE CELEBRACIÓN
+   ============================ */
+
+.celebration-btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.confetti {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: var(--accent-color);
+    border-radius: 50%;
+    animation: confetti-fall 1s ease-out forwards;
+}
+
+@keyframes confetti-fall {
+    0% {
+        transform: translateY(-10px) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(100px) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* ============================
+   UTILIDADES DE ESPACIADO
+   ============================ */
+
+.mb-4 { margin-bottom: var(--spacing-xl); }
+.mb-5 { margin-bottom: var(--spacing-2xl); }
+.py-5 { padding-top: var(--spacing-2xl); padding-bottom: var(--spacing-2xl); }
+.me-3 { margin-right: var(--spacing-lg); }
+
+/* ============================
+   RESPONSIVE DESIGN
+   ============================ */
+
+/* Tablets y pantallas medianas */
+@media (max-width: 992px) {
+    .opportunities-wrapper {
+        flex-direction: column;
+    }
+    
+    .curriculum-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: var(--spacing-lg);
+    }
+}
+
+/* Smartphones y pantallas pequeñas */
+@media (max-width: 768px) {
+    .container {
+        padding-left: var(--spacing-md);
+        padding-right: var(--spacing-md);
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .btn {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .info-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+    
+    .curriculum-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+    
+    .opportunity-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .opportunity-icon {
+        margin: 0 auto var(--spacing-md);
+    }
+    
+    .opportunities-visual {
+        min-height: 300px;
+        margin-top: var(--spacing-xl);
+    }
+    
+    .visual-element {
+        width: 250px;
+        height: 250px;
+    }
+    
+    .visual-element::before {
+        font-size: 3rem;
+    }
+    
+    .section-title {
+        font-size: 1.75rem;
+    }
+    
+    .cta-title {
+        font-size: 1.75rem;
+    }
+}
+
+/* Pantallas muy pequeñas */
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 1.75rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 0.95rem;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .cta-title {
+        font-size: 1.5rem;
+    }
+    
+    .card-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    }
+    
+    .opportunity-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 1.25rem;
+    }
+}
+
+/* ============================
+   ACCESIBILIDAD
+   ============================ */
+
+/* Reducir movimiento para usuarios con preferencias de accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Estados de focus mejorados */
+.btn:focus-visible,
+.cta-button:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
+.info-card:focus-within,
+.curriculum-card:focus-within,
+.opportunity-item:focus-within {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-medium);
+}
+
+/* Clase para lectores de pantalla */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* ============================
+   TRANSICIONES SUAVES PARA TEMAS
+   ============================ */
+
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Preservar transiciones específicas de animación */
+.animate-card,
+.btn,
+.info-card,
+.curriculum-card,
+.opportunity-item {
+    transition: all 0.3s ease;
+}
+
+/* ============================
+   MEJORAS ADICIONALES DE CONTRASTE
+   ============================ */
+
+/* Asegurar que todos los h3 tengan buen contraste en modo oscuro */
+[data-bs-theme="oscuro"] h3 {
+    color: #60A5FA;
+}
+
+/* Asegurar que todos los h4 en cards tengan buen contraste */
+[data-bs-theme="oscuro"] h4 {
+    color: #93C5FD;
+}
+
+/* Mejorar contraste de párrafos en modo oscuro */
+[data-bs-theme="oscuro"] p {
+    color: #CBD5E1;
+}
+
+/* Mejorar legibilidad de listas en modo oscuro */
+[data-bs-theme="oscuro"] li {
+    color: #CBD5E1;
+}
+/* ============================
+   ESTILOS DE IMPRESIÓN
+   ============================ */
+
+@media print {
+    /* === RESET Y CONFIGURACIÓN BASE === */
+    * {
+        box-shadow: none !important;
+        text-shadow: none !important;
+        transition: none !important;
+        animation: none !important;
+    }
+    
+    body {
+        background: white !important;
+        color: #000 !important;
+        font-size: 12pt;
+        line-height: 1.5;
+        margin: 0;
+        padding: 0;
+    }
+    
+    /* === OCULTAR ELEMENTOS INNECESARIOS === */
+    #header-placeholder,
+    #footer-placeholder,
+    #theme-toggle-placeholder,
+    #arrow-button-placeholder,
+    #preloader-placeholder,
+    .hero-background,
+    .floating-element,
+    .hero-badge,
+    .hero-buttons,
+    .btn,
+    .cta-buttons,
+    .visual-element,
+    nav,
+    button,
+    .celebration-btn {
+        display: none !important;
+    }
+    
+    /* === CONTENEDORES Y ESTRUCTURA === */
+    .container {
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 1cm !important;
+    }
+    
+    main {
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    
+    /* === HERO SECTION === */
+    .hero-section {
+        background: white !important;
+        color: #000 !important;
+        min-height: auto !important;
+        padding: 1cm 0 !important;
+        page-break-after: avoid;
+    }
+    
+    .hero-title {
+        font-size: 24pt !important;
+        color: #000 !important;
+        margin-bottom: 0.5cm !important;
+        text-align: center;
+    }
+    
+    .hero-title .highlight {
+        color: #000 !important;
+        text-shadow: none !important;
+    }
+    
+    .hero-subtitle {
+        font-size: 12pt !important;
+        color: #333 !important;
+        margin-bottom: 1cm !important;
+        text-align: center;
+        max-width: 100% !important;
+    }
+    
+    /* === INFO SECTION === */
+    .info-section {
+        background: white !important;
+        margin-top: 0 !important;
+        padding: 0.5cm 0 !important;
+        page-break-inside: avoid;
+    }
+    
+    .info-grid {
+        display: block !important;
+    }
+    
+    .info-card {
+        background: white !important;
+        border: 1pt solid #000 !important;
+        border-radius: 0 !important;
+        padding: 0.5cm !important;
+        margin-bottom: 0.5cm !important;
+        page-break-inside: avoid;
+    }
+    
+    .card-icon {
+        background: white !important;
+        color: #000 !important;
+        border: 2pt solid #000 !important;
+        margin-bottom: 0.3cm !important;
+    }
+    
+    .info-card h3 {
+        color: #000 !important;
+        font-size: 14pt !important;
+        font-weight: bold !important;
+        margin-bottom: 0.3cm !important;
+    }
+    
+    .info-card p {
+        color: #333 !important;
+        font-size: 11pt !important;
+    }
+    
+    /* === CURRICULUM SECTION === */
+    .curriculum-section {
+        background: white !important;
+        padding: 0.5cm 0 !important;
+    }
+    
+    .section-header {
+        text-align: center;
+        margin-bottom: 0.5cm !important;
+        page-break-after: avoid;
+    }
+    
+    .section-title {
+        font-size: 18pt !important;
+        color: #000 !important;
+        font-weight: bold !important;
+        margin-bottom: 0.3cm !important;
+    }
+    
+    .section-subtitle {
+        font-size: 11pt !important;
+        color: #333 !important;
+    }
+    
+    .curriculum-grid {
+        display: block !important;
+    }
+    
+    .curriculum-card {
+        background: white !important;
+        border: 1pt solid #000 !important;
+        border-radius: 0 !important;
+        margin-bottom: 0.5cm !important;
+        page-break-inside: avoid;
+    }
+    
+    .curriculum-card .card-header {
+        background: #f0f0f0 !important;
+        color: #000 !important;
+        padding: 0.3cm !important;
+        border-bottom: 2pt solid #000 !important;
+    }
+    
+    .curriculum-card .card-header h4 {
+        color: #000 !important;
+        font-size: 12pt !important;
+        font-weight: bold !important;
+    }
+    
+    .curriculum-card .card-body {
+        padding: 0.4cm !important;
+    }
+    
+    .curriculum-card li {
+        color: #000 !important;
+        font-size: 10pt !important;
+        padding: 0.1cm 0 !important;
+    }
+    
+    .curriculum-card li i {
+        color: #000 !important;
+    }
+    
+    /* === OPPORTUNITIES SECTION === */
+    .opportunities-section {
+        background: white !important;
+        padding: 0.5cm 0 !important;
+    }
+    
+    .opportunities-wrapper {
+        display: block !important;
+    }
+    
+    .opportunities-visual {
+        display: none !important;
+    }
+    
+    .section-text {
+        font-size: 11pt !important;
+        color: #333 !important;
+        margin-bottom: 0.5cm !important;
+    }
+    
+    .opportunity-list {
+        margin-top: 0.3cm !important;
+    }
+    
+    .opportunity-item {
+        background: white !important;
+        border: 1pt solid #000 !important;
+        border-radius: 0 !important;
+        padding: 0.4cm !important;
+        margin-bottom: 0.4cm !important;
+        page-break-inside: avoid;
+        display: block !important;
+    }
+    
+    .opportunity-icon {
+        background: white !important;
+        color: #000 !important;
+        border: 2pt solid #000 !important;
+        margin-bottom: 0.2cm !important;
+        display: inline-block !important;
+        float: left;
+        margin-right: 0.3cm !important;
+    }
+    
+    .opportunity-content h4 {
+        color: #000 !important;
+        font-size: 12pt !important;
+        font-weight: bold !important;
+        margin-bottom: 0.2cm !important;
+    }
+    
+    .opportunity-content p {
+        color: #333 !important;
+        font-size: 10pt !important;
+    }
+    
+    /* === CTA SECTION === */
+    .cta-section {
+        background: white !important;
+        color: #000 !important;
+        padding: 0.5cm 0 !important;
+        border-top: 2pt solid #000 !important;
+        text-align: center;
+    }
+    
+    .cta-title {
+        font-size: 16pt !important;
+        color: #000 !important;
+        font-weight: bold !important;
+        margin-bottom: 0.3cm !important;
+    }
+    
+    .cta-text {
+        font-size: 11pt !important;
+        color: #333 !important;
+        margin-bottom: 0.5cm !important;
+    }
+    
+    /* === UTILIDADES GENERALES === */
+    a {
+        color: #000 !important;
+        text-decoration: underline !important;
+    }
+    
+    a[href^="http"]:after {
+        content: " (" attr(href) ")";
+        font-size: 9pt;
+        color: #666;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+        page-break-after: avoid;
+        page-break-inside: avoid;
+    }
+    
+    img {
+        max-width: 100% !important;
+        page-break-inside: avoid;
+    }
+    
+    /* === CONTROL DE PÁGINAS === */
+    .hero-section,
+    .info-section,
+    .curriculum-section,
+    .opportunities-section,
+    .cta-section {
+        page-break-inside: avoid;
+    }
+    
+    /* === ICONOS FONT AWESOME === */
+    .fa, .fas, .far, .fal, .fab {
+        font-family: "Font Awesome 6 Free" !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+}

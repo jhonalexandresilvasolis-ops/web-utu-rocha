@@ -1,0 +1,1388 @@
+/* Variables CSS para Curso Rematador - OPTIMIZADO PARA ACCESIBILIDAD WCAG 2.1 AA */
+:root {
+  /* Colores primarios con contraste mejorado */
+  --primary-color: #0F4C81;          /* Ratio 7.8:1 vs blanco */
+  --secondary-color: #1E40AF;        /* Ratio 5.9:1 vs blanco */
+  --accent-color: #CA8A04;           /* Ratio 5.2:1 vs blanco */
+  --bg-light: #F8FAFC;
+  --bg-dark: #0F172A;
+  --text-light: #FFFFFF;
+  --text-dark: #0F172A;             /* Ratio 19.85:1 vs blanco */
+  --text-muted: #475569;            /* Ratio 7.25:1 vs blanco */
+  --border-light: #CBD5E1;
+  --shadow-light: rgba(15, 23, 42, 0.15);
+  --shadow-dark: rgba(0, 0, 0, 0.4);
+  
+  /* Gradientes con mejor contraste */
+  --gradient-primary: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  --gradient-gold: linear-gradient(135deg, #CA8A04 0%, #D97706 100%);
+  --gradient-hero: linear-gradient(135deg, rgba(15, 76, 129, 0.95) 0%, rgba(30, 64, 175, 0.92) 100%);
+}
+
+/* Tema Oscuro con contraste optimizado */
+[data-bs-theme="oscuro"] {
+  --primary-color: #60A5FA;          /* Ratio 6.8:1 vs fondo oscuro */
+  --secondary-color: #3B82F6;        /* Ratio 4.7:1 vs fondo oscuro */
+  --accent-color: #FCD34D;           /* Ratio 12.5:1 vs fondo oscuro */
+  --bg-light: #1E293B;
+  --bg-dark: #0F172A;
+  --text-light: #F8FAFC;            /* Ratio 18.7:1 vs fondo oscuro */
+  --text-dark: #F8FAFC;
+  --text-muted: #94A3B8;            /* Ratio 7.1:1 vs fondo oscuro */
+  --border-light: #475569;
+  --shadow-light: rgba(0, 0, 0, 0.4);
+  --shadow-dark: rgba(0, 0, 0, 0.7);
+  
+  --gradient-primary: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  --gradient-hero: linear-gradient(135deg, rgba(30, 41, 59, 0.95) 0%, rgba(51, 65, 85, 0.92) 100%);
+}
+
+/* Reset y Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+  color: var(--text-dark);
+  background-color: var(--bg-light);
+  transition: all 0.3s ease;
+  font-weight: 400;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Sección Hero con contraste mejorado */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--gradient-hero);
+  color: var(--text-light);
+}
+
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  opacity: 0.3; /* Incrementado desde 0.1 para mejor visibilidad */
+}
+
+.floating-element {
+  position: absolute;
+  font-size: 2rem;
+  animation: float 6s ease-in-out infinite;
+  opacity: 0.4; /* Mejorado para visibilidad */
+}
+
+.floating-element.hammer {
+  top: 20%;
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.floating-element.hammer::before {
+  content: "🔨";
+}
+
+.floating-element.scale {
+  top: 60%;
+  right: 15%;
+  animation-delay: 1s;
+}
+
+.floating-element.scale::before {
+  content: "⚖️";
+}
+
+.floating-element.house {
+  top: 30%;
+  right: 25%;
+  animation-delay: 2s;
+}
+
+.floating-element.house::before {
+  content: "🏠";
+}
+
+.floating-element.gavel {
+  bottom: 30%;
+  left: 20%;
+  animation-delay: 3s;
+}
+
+.floating-element.gavel::before {
+  content: "📢";
+}
+
+.floating-element.dollar {
+  top: 70%;
+  left: 60%;
+  animation-delay: 4s;
+}
+
+.floating-element.dollar::before {
+  content: "💰";
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-20px) rotate(5deg); }
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  padding: 2rem;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 800; /* Peso aumentado para mejor legibilidad */
+  margin-bottom: 1rem;
+  background: var(--gradient-gold);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 1.2;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* Añadido para contraste */
+}
+
+[data-bs-theme="oscuro"] .hero-title {
+  color: var(--accent-color); /* Fallback sólido para modo oscuro */
+  background: none;
+  -webkit-text-fill-color: var(--accent-color);
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  font-weight: 600; /* Incrementado */
+  margin-bottom: 1.5rem;
+  opacity: 1; /* Cambiado desde 0.9 */
+  color: var(--text-light);
+}
+
+.hero-description {
+  font-size: 1.2rem;
+  margin-bottom: 2.5rem;
+  opacity: 1; /* Cambiado desde 0.8 para mejor legibilidad */
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+.hero-cta {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Botones con contraste mejorado */
+.btn-primary, .btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem 2rem;
+  border: 3px solid transparent; /* Borde más grueso */
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 700; /* Peso aumentado */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: var(--accent-color);
+  color: var(--bg-dark); /* Color oscuro sobre fondo amarillo para máximo contraste */
+  box-shadow: 0 4px 15px rgba(202, 138, 4, 0.4);
+  border-color: var(--accent-color);
+}
+
+.btn-primary:hover, .btn-primary:focus {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(202, 138, 4, 0.5);
+  outline: 3px solid var(--text-light);
+  outline-offset: 2px;
+}
+
+[data-bs-theme="oscuro"] .btn-primary {
+  background: var(--accent-color);
+  color: var(--bg-dark); /* Mantiene contraste alto */
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--text-light);
+  border-color: var(--accent-color);
+  border-width: 3px;
+}
+
+.btn-secondary:hover, .btn-secondary:focus {
+  background: var(--accent-color);
+  color: var(--bg-dark);
+  transform: translateY(-2px);
+  outline: 3px solid var(--text-light);
+  outline-offset: 2px;
+}
+
+/* Visual Hero mejorado */
+.hero-visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auction-scene {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15); /* Opacidad aumentada */
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  animation: pulse 4s ease-in-out infinite;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+}
+
+.auctioneer {
+  font-size: 3rem;
+  color: var(--accent-color);
+  margin-bottom: 1rem;
+  filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+.podium {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.gavel-animation {
+  font-size: 2.5rem;
+  color: var(--accent-color);
+  animation: hammer 2s ease-in-out infinite;
+  filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+@keyframes hammer {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-15deg); }
+  50% { transform: rotate(0deg); }
+  75% { transform: rotate(15deg); }
+}
+
+.audience {
+  display: flex;
+  gap: 1rem;
+}
+
+.bidder {
+  font-size: 1.5rem;
+  opacity: 0.8; /* Incrementado desde 0.7 */
+  animation: bid 3s ease-in-out infinite;
+  color: var(--text-light);
+  filter: drop-shadow(1px 1px 2px rgba(0, 0, 0, 0.3));
+}
+
+.bidder:nth-child(2) { animation-delay: 0.5s; }
+.bidder:nth-child(3) { animation-delay: 1s; }
+
+@keyframes bid {
+  0%, 100% { transform: translateY(0); opacity: 0.8; }
+  50% { transform: translateY(-10px); opacity: 1; }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+/* Secciones con títulos mejorados */
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 800; /* Peso aumentado */
+  text-align: center;
+  margin-bottom: 3rem;
+  color: var(--primary-color); /* Color sólido en lugar de gradient */
+}
+
+[data-bs-theme="oscuro"] .section-title {
+  color: var(--primary-color);
+}
+
+.program-overview {
+  padding: 5rem 0;
+  background: var(--bg-light);
+}
+
+.program-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+
+.year-card {
+  background: var(--text-light);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 10px 30px var(--shadow-light);
+  transition: all 0.3s ease;
+  border: 3px solid var(--border-light); /* Borde más grueso */
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.year-card.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.year-card:hover, .year-card:focus-within {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px var(--shadow-dark);
+  outline: 3px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+[data-bs-theme="oscuro"] .year-card {
+  background: var(--bg-light);
+  border-color: var(--border-light);
+}
+
+.year-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 3px solid var(--accent-color); /* Borde más grueso */
+}
+
+.year-number {
+  font-size: 3rem;
+  font-weight: 900; /* Peso máximo */
+  color: var(--accent-color);
+  margin-bottom: 0.5rem;
+}
+
+.year-header h3 {
+  font-size: 1.8rem;
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+[data-bs-theme="oscuro"] .year-header h3 {
+  color: var(--primary-color);
+}
+
+.semesters {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.semester h4 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+}
+
+[data-bs-theme="oscuro"] .semester h4 {
+  color: var(--primary-color);
+}
+
+.subjects {
+  list-style: none;
+}
+
+.subjects li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0;
+  color: var(--text-muted);
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.subjects li:hover, .subjects li:focus-within {
+  color: var(--primary-color);
+  padding-left: 0.5rem;
+  font-weight: 600;
+}
+
+[data-bs-theme="oscuro"] .subjects li {
+  color: var(--text-muted);
+}
+
+[data-bs-theme="oscuro"] .subjects li:hover {
+  color: var(--primary-color);
+}
+
+.subjects li i {
+  color: var(--accent-color);
+  width: 20px;
+  font-weight: 600;
+}
+
+/* Materias Optativas con contraste mejorado */
+.optional-subjects {
+  text-align: center;
+  padding: 2rem;
+  background: var(--text-light);
+  border-radius: 15px;
+  box-shadow: 0 5px 20px var(--shadow-light);
+  border: 2px solid var(--border-light);
+}
+
+[data-bs-theme="oscuro"] .optional-subjects {
+  background: var(--bg-light);
+  border-color: var(--border-light);
+}
+
+.optional-subjects h3 {
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 700;
+}
+
+[data-bs-theme="oscuro"] .optional-subjects h3 {
+  color: var(--primary-color);
+}
+
+.optional-grid {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.optional-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  border-radius: 10px;
+  background: var(--bg-light);
+  transition: all 0.3s ease;
+  border: 2px solid var(--border-light);
+  color: var(--text-dark);
+  font-weight: 600;
+}
+
+.optional-item:hover, .optional-item:focus {
+  background: var(--accent-color);
+  color: var(--bg-dark);
+  transform: translateY(-3px);
+  outline: 3px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+[data-bs-theme="oscuro"] .optional-item {
+  background: var(--bg-light);
+  color: var(--text-light);
+}
+
+[data-bs-theme="oscuro"] .optional-item:hover {
+  color: var(--bg-dark);
+}
+
+.optional-item i {
+  font-size: 2rem;
+  color: var(--accent-color);
+}
+
+.optional-item:hover i {
+  color: var(--bg-dark);
+}
+
+[data-bs-theme="oscuro"] .optional-item i {
+  color: var(--accent-color);
+}
+
+[data-bs-theme="oscuro"] .optional-item:hover i {
+  color: var(--bg-dark);
+}
+
+/* Beneficios con contraste optimizado */
+.benefits {
+  padding: 5rem 0;
+  background: var(--gradient-primary);
+  color: var(--text-light);
+}
+
+.benefits .section-title {
+  color: var(--text-light);
+  background: none;
+  -webkit-text-fill-color: var(--text-light);
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.benefit-card {
+  text-align: center;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.15); /* Opacidad aumentada */
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  opacity: 0;
+  transform: translateY(30px);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.benefit-card.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.benefit-card:hover, .benefit-card:focus-within {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.25);
+  outline: 3px solid var(--accent-color);
+  outline-offset: 2px;
+}
+
+.benefit-icon {
+  font-size: 3rem;
+  color: var(--accent-color);
+  margin-bottom: 1rem;
+  filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+.benefit-card h3 {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-light);
+}
+
+.benefit-card p {
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+/* Proceso con elementos más visibles */
+.process {
+  padding: 5rem 0;
+  background: var(--bg-light);
+}
+
+.process-flow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.process-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-width: 200px;
+  opacity: 0;
+  transform: scale(0.8);
+}
+
+.process-step.animate {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.step-number {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--accent-color);
+  color: var(--bg-dark); /* Contraste alto */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 900; /* Peso máximo */
+  margin-bottom: 1rem;
+  border: 3px solid var(--primary-color);
+}
+
+.step-content h3 {
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+[data-bs-theme="oscuro"] .step-content h3 {
+  color: var(--primary-color);
+}
+
+.step-content p {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+[data-bs-theme="oscuro"] .step-content p {
+  color: var(--text-muted);
+}
+
+.process-arrow {
+  font-size: 2rem;
+  color: var(--accent-color);
+  opacity: 0;
+  transform: translateX(-20px);
+  font-weight: 700;
+}
+
+.process-arrow.animate {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* CTA con contraste mejorado */
+.cta {
+  padding: 5rem 0;
+  background: var(--gradient-hero);
+  color: var(--text-light);
+  text-align: center;
+}
+
+.cta-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  font-weight: 800;
+  color: var(--text-light);
+}
+
+.cta-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  opacity: 1; /* Cambiado desde 0.9 */
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Estados de enfoque mejorados */
+*:focus-visible {
+  outline: 3px solid var(--accent-color);
+  outline-offset: 2px;
+}
+
+button:focus-visible,
+.btn-primary:focus-visible,
+.btn-secondary:focus-visible {
+  outline: 3px solid var(--text-light);
+  outline-offset: 2px;
+}
+
+[data-bs-theme="oscuro"] button:focus-visible,
+[data-bs-theme="oscuro"] .btn-primary:focus-visible,
+[data-bs-theme="oscuro"] .btn-secondary:focus-visible {
+  outline: 3px solid var(--accent-color);
+  outline-offset: 2px;
+}
+
+/* Responsive Design con mejores contrastes */
+@media (max-width: 768px) {
+  .hero-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  
+  .program-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .process-flow {
+    flex-direction: column;
+  }
+  
+  .process-arrow {
+    transform: rotate(90deg);
+  }
+  
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .hero-cta, .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .btn-primary, .btn-secondary {
+    width: 100%;
+    max-width: 300px;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .container {
+    padding: 0 15px;
+  }
+  
+  .year-card, .optional-subjects {
+    padding: 1.5rem;
+  }
+  
+  .auction-scene {
+    width: 250px;
+    height: 250px;
+  }
+  
+  /* Asegurar contraste en pantallas pequeñas */
+  .floating-element {
+    opacity: 0.5;
+  }
+}
+
+/* Animaciones adicionales mejoradas */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Efectos de hover mejorados con mejor accesibilidad */
+.year-card:hover .year-number {
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+  color: var(--primary-color);
+}
+
+.benefit-card:hover .benefit-icon {
+  transform: scale(1.2) rotate(10deg);
+  transition: transform 0.3s ease;
+}
+
+.process-step:hover .step-number {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(202, 138, 4, 0.6);
+  transition: all 0.3s ease;
+}
+
+/* Estados de carga con mejor visibilidad */
+.loading {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease;
+}
+
+.loaded {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Mejoras adicionales para accesibilidad */
+.high-contrast-mode {
+  filter: contrast(1.5);
+}
+
+.reduced-motion {
+  animation: none !important;
+  transition: none !important;
+}
+
+/* Elementos interactivos mejorados */
+.interactive-element {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.interactive-element:hover,
+.interactive-element:focus {
+  transform: translateY(-2px);
+  outline: 3px solid var(--accent-color);
+  outline-offset: 2px;
+}
+
+/* Estados deshabilitados con contraste adecuado */
+.disabled,
+[disabled] {
+  opacity: 0.6 !important;
+  cursor: not-allowed !important;
+  background: var(--border-light) !important;
+  color: var(--text-muted) !important;
+}
+
+/* Mensajes de estado con contraste optimizado */
+.alert {
+  padding: 1rem;
+  border-radius: 8px;
+  border: 2px solid;
+  font-weight: 600;
+  margin: 1rem 0;
+}
+
+.alert-success {
+  background: #DCFCE7;
+  color: #166534;
+  border-color: #16A34A;
+}
+
+[data-bs-theme="oscuro"] .alert-success {
+  background: #166534;
+  color: #DCFCE7;
+  border-color: #4ADE80;
+}
+
+.alert-error {
+  background: #FEE2E2;
+  color: #991B1B;
+  border-color: #DC2626;
+}
+
+[data-bs-theme="oscuro"] .alert-error {
+  background: #991B1B;
+  color: #FEE2E2;
+  border-color: #F87171;
+}
+
+.alert-warning {
+  background: #FEF3C7;
+  color: #92400E;
+  border-color: #D97706;
+}
+
+[data-bs-theme="oscuro"] .alert-warning {
+  background: #92400E;
+  color: #FEF3C7;
+  border-color: #FCD34D;
+}
+
+.alert-info {
+  background: #DBEAFE;
+  color: #1E40AF;
+  border-color: #3B82F6;
+}
+
+[data-bs-theme="oscuro"] .alert-info {
+  background: #1E40AF;
+  color: #DBEAFE;
+  border-color: #60A5FA;
+}
+
+/* Skiplinks para navegación con teclado */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 6px;
+  background: var(--primary-color);
+  color: var(--text-light);
+  padding: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 4px;
+  z-index: 1000;
+}
+
+.skip-link:focus {
+  top: 6px;
+  outline: 3px solid var(--accent-color);
+  outline-offset: 2px;
+}
+
+/* Mejoras para lectores de pantalla */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Indicadores de estado más visibles */
+.loading-indicator {
+  border: 4px solid var(--border-light);
+  border-top: 4px solid var(--primary-color);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin: 20px auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Validación final de contraste para elementos críticos */
+.critical-text {
+  color: var(--text-dark);
+  font-weight: 600;
+}
+
+[data-bs-theme="oscuro"] .critical-text {
+  color: var(--text-light);
+}
+
+.critical-background {
+  background: var(--text-light);
+  color: var(--text-dark);
+}
+
+[data-bs-theme="oscuro"] .critical-background {
+  background: var(--bg-light);
+  color: var(--text-light);
+}
+/* ========================================
+   ESTILOS DE IMPRESIÓN - CURSO REMATADOR CTT
+   ======================================== */
+
+@media print {
+  /* Reset general para impresión */
+  * {
+    background: transparent !important;
+    color: #000 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  /* Ocultar elementos innecesarios para impresión */
+  #preloader-placeholder,
+  #header-placeholder,
+  #theme-toggle-placeholder,
+  #arrow-button-placeholder,
+  #footer-placeholder,
+  .skip-link,
+  .hero-background,
+  .floating-element,
+  .hero-visual,
+  .auction-scene,
+  .hero-cta,
+  .cta,
+  .btn-primary,
+  .btn-secondary,
+  .cta-buttons,
+  nav,
+  .sidebar,
+  .social-media,
+  button,
+  [role="complementary"],
+  .loading-indicator {
+    display: none !important;
+  }
+
+  /* Configuración de página */
+  @page {
+    margin: 2cm;
+    size: A4;
+  }
+
+  /* Body y contenedor principal */
+  body {
+    font-family: 'Times New Roman', Times, serif !important;
+    font-size: 12pt !important;
+    line-height: 1.5 !important;
+    color: #000 !important;
+    background: #fff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .container {
+    max-width: 100% !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Hero Section - Solo texto esencial */
+  .hero {
+    min-height: auto !important;
+    padding: 1cm 0 !important;
+    background: #fff !important;
+    color: #000 !important;
+    page-break-after: avoid;
+  }
+
+  .hero-content {
+    display: block !important;
+    grid-template-columns: 1fr !important;
+    gap: 0 !important;
+    padding: 0 !important;
+  }
+
+  .hero-title {
+    font-size: 24pt !important;
+    font-weight: bold !important;
+    margin-bottom: 0.5cm !important;
+    color: #000 !important;
+    background: none !important;
+    -webkit-text-fill-color: #000 !important;
+    text-shadow: none !important;
+    border-bottom: 2pt solid #000 !important;
+    padding-bottom: 0.3cm !important;
+  }
+
+  .hero-subtitle {
+    font-size: 14pt !important;
+    font-weight: bold !important;
+    margin-bottom: 0.3cm !important;
+    color: #000 !important;
+  }
+
+  .hero-description {
+    font-size: 12pt !important;
+    margin-bottom: 0.5cm !important;
+    color: #000 !important;
+    font-weight: normal !important;
+  }
+
+  /* Títulos de sección */
+  .section-title {
+    font-size: 18pt !important;
+    font-weight: bold !important;
+    margin: 0.8cm 0 0.4cm 0 !important;
+    color: #000 !important;
+    border-bottom: 1pt solid #000 !important;
+    padding-bottom: 0.2cm !important;
+    page-break-after: avoid;
+  }
+
+  /* Program Overview */
+  .program-overview {
+    padding: 0.5cm 0 !important;
+    background: #fff !important;
+  }
+
+  .program-grid {
+    display: block !important;
+    grid-template-columns: 1fr !important;
+    gap: 0.5cm !important;
+  }
+
+  .year-card {
+    background: #fff !important;
+    border: 1pt solid #000 !important;
+    border-radius: 0 !important;
+    padding: 0.5cm !important;
+    box-shadow: none !important;
+    margin-bottom: 0.5cm !important;
+    page-break-inside: avoid;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .year-header {
+    margin-bottom: 0.4cm !important;
+    padding-bottom: 0.3cm !important;
+    border-bottom: 1pt solid #333 !important;
+  }
+
+  .year-number {
+    font-size: 20pt !important;
+    font-weight: bold !important;
+    color: #000 !important;
+    margin-bottom: 0.2cm !important;
+  }
+
+  .year-header h3 {
+    font-size: 16pt !important;
+    color: #000 !important;
+    font-weight: bold !important;
+    margin-bottom: 0.1cm !important;
+  }
+
+  .year-header p {
+    font-size: 11pt !important;
+    color: #333 !important;
+  }
+
+  .semester h4 {
+    font-size: 13pt !important;
+    color: #000 !important;
+    font-weight: bold !important;
+    margin: 0.3cm 0 0.2cm 0 !important;
+  }
+
+  .subjects {
+    margin: 0 0 0.4cm 0.5cm !important;
+    list-style: disc !important;
+  }
+
+  .subjects li {
+    font-size: 11pt !important;
+    color: #000 !important;
+    padding: 0.1cm 0 !important;
+    font-weight: normal !important;
+    page-break-inside: avoid;
+  }
+
+  .subjects li i {
+    display: none !important;
+  }
+
+  /* Asignaturas Optativas */
+  .optional-subjects {
+    background: #fff !important;
+    border: 1pt solid #000 !important;
+    border-radius: 0 !important;
+    padding: 0.5cm !important;
+    box-shadow: none !important;
+    margin-top: 0.5cm !important;
+    page-break-inside: avoid;
+  }
+
+  .optional-subjects h3 {
+    font-size: 14pt !important;
+    color: #000 !important;
+    font-weight: bold !important;
+    margin-bottom: 0.3cm !important;
+  }
+
+  .optional-grid {
+    display: block !important;
+  }
+
+  .optional-item {
+    display: inline !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    background: transparent !important;
+    font-size: 11pt !important;
+    color: #000 !important;
+  }
+
+  .optional-item::after {
+    content: " • ";
+  }
+
+  .optional-item:last-child::after {
+    content: "";
+  }
+
+  .optional-item i {
+    display: none !important;
+  }
+
+  /* Benefits Section */
+  .benefits {
+    padding: 0.5cm 0 !important;
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  .benefits-grid {
+    display: block !important;
+    grid-template-columns: 1fr !important;
+  }
+
+  .benefit-card {
+    background: #fff !important;
+    border: 1pt solid #000 !important;
+    border-radius: 0 !important;
+    padding: 0.4cm !important;
+    margin-bottom: 0.3cm !important;
+    opacity: 1 !important;
+    transform: none !important;
+    page-break-inside: avoid;
+  }
+
+  .benefit-icon {
+    display: none !important;
+  }
+
+  .benefit-card h3 {
+    font-size: 13pt !important;
+    font-weight: bold !important;
+    color: #000 !important;
+    margin-bottom: 0.2cm !important;
+  }
+
+  .benefit-card h3::before {
+    content: "✓ ";
+    font-weight: bold;
+  }
+
+  .benefit-card p {
+    font-size: 11pt !important;
+    color: #000 !important;
+    font-weight: normal !important;
+  }
+
+  /* Process Section */
+  .process {
+    padding: 0.5cm 0 !important;
+    background: #fff !important;
+  }
+
+  .process-flow {
+    display: block !important;
+  }
+
+  .process-step {
+    display: block !important;
+    margin-bottom: 0.4cm !important;
+    opacity: 1 !important;
+    transform: none !important;
+    page-break-inside: avoid;
+  }
+
+  .step-number {
+    display: inline-block !important;
+    width: auto !important;
+    height: auto !important;
+    border-radius: 0 !important;
+    background: #fff !important;
+    color: #000 !important;
+    border: 1pt solid #000 !important;
+    padding: 0.1cm 0.3cm !important;
+    font-size: 12pt !important;
+    font-weight: bold !important;
+    margin-right: 0.2cm !important;
+  }
+
+  .step-content {
+    display: inline-block !important;
+  }
+
+  .step-content h3 {
+    display: inline !important;
+    font-size: 12pt !important;
+    color: #000 !important;
+    font-weight: bold !important;
+  }
+
+  .step-content p {
+    font-size: 11pt !important;
+    color: #000 !important;
+    margin: 0.1cm 0 0 1.2cm !important;
+  }
+
+  .process-arrow {
+    display: none !important;
+  }
+
+  /* Ocultar elementos decorativos e iconos */
+  i[class*="fa-"],
+  [aria-hidden="true"] {
+    display: none !important;
+  }
+
+  /* Mostrar URLs de enlaces importantes */
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 9pt;
+    color: #666;
+  }
+
+  /* Ajustes de saltos de página */
+  h1, h2, h3, h4, h5, h6 {
+    page-break-after: avoid;
+    page-break-inside: avoid;
+  }
+
+  article, section {
+    page-break-inside: avoid;
+  }
+
+  /* Remover transiciones y animaciones */
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  /* Optimización de contraste para impresión */
+  .critical-text,
+  .critical-background {
+    color: #000 !important;
+    background: #fff !important;
+  }
+
+  /* Pie de página informativo */
+  body::after {
+    content: "Curso Técnico Terciario en Rematador - Universidad del Trabajo del Uruguay (UTU)";
+    display: block;
+    text-align: center;
+    font-size: 9pt;
+    color: #666;
+    margin-top: 1cm;
+    padding-top: 0.3cm;
+    border-top: 1pt solid #ccc;
+  }
+}

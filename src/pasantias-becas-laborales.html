@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="claro">
+
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-K6FZK27B');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Información completa sobre becas y pasantías laborales reguladas por la Ley 18719 - Universidad del Trabajo del Uruguay">
+    <meta name="keywords"
+        content="becas laborales, pasantías, UTU, Ley 18719, estudiantes, egresados, organismos estatales">
+    <meta name="author" content="Universidad del Trabajo del Uruguay">
+    <!-- PRIMER SCRIPT: Compatibilidad -->
+    <script src="js/core-utils.js" defer></script>
+    <script src="js/animations-core.js" defer></script>
+    <script src="js/visual-effects.js" defer></script>
+    <script src="js/particle-system.js" defer></script>
+    <script src="./js/compatibilidad-navegadores.js"></script>
+
+    <link rel="icon" href="./img/icono.ico" type="image/x-icon">
+    <title>Becas y Pasantías Laborales - UTU</title>
+
+    <!-- Archivos CSS Generales -->
+    <link rel="stylesheet" href="./css/generales.css">
+    <link rel="stylesheet" href="./css/barra-de-buscada.css">
+    <link rel="stylesheet" href="./css/botones.css">
+    <link rel="stylesheet" href="./css/boton-tema.css">
+    <link rel="stylesheet" href="./css/pantalla-de-carga.css">
+    <link rel="stylesheet" href="./css/redes-sociales.css">
+    <link rel="stylesheet" href="./css/acordeon.css">
+
+    <!-- CSS Específico de esta página -->
+    <link rel="stylesheet" href="./css/pasantias-becas-laborales.css">
+
+    <!-- Archivos CSS de Soporte -->
+    <link rel="stylesheet" href="./css/colores-temas.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <link rel="stylesheet" href="./css/accesibilidad.css">
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K6FZK27B" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <!-- Elementos dinámicos del sistema -->
+    <div id="preloader-placeholder"></div>
+    <div id="header-placeholder"></div>
+    <div id="theme-toggle-placeholder"></div>
+
+    <!-- Contenido principal -->
+    <main id="main-content" tabindex="-1">
+        <!-- Fondo animado -->
+        <div class="fondo-animado">
+            <div class="elemento-flotante icono-documento"></div>
+            <div class="elemento-flotante icono-graduacion"></div>
+            <div class="elemento-flotante icono-maletín"></div>
+            <div class="elemento-flotante icono-reloj"></div>
+            <div class="elemento-flotante icono-dinero"></div>
+        </div>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="contenedor-hero">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        Becas y Pasantías Laborales
+                        <span class="hero-subtitle">Ley 18719, Art. 51</span>
+                    </h1>
+                    <p class="hero-description">
+                        Oportunidades laborales para estudiantes y egresados en organismos estatales
+                    </p>
+                    <div class="hero-badges">
+                        <span class="badge badge-primary">
+                            <i class="icon-document"></i>
+                            Regulado por Ley
+                        </span>
+                        <span class="badge badge-secondary">
+                            <i class="icon-clock"></i>
+                            Hasta 18 meses
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Definiciones -->
+        <section class="definiciones-section">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="definiciones-grid">
+                            <div class="definicion-card becario-card">
+                                <div class="card-icon">
+                                    <i class="icon-graduation"></i>
+                                </div>
+                                <h3 class="card-title">Becario</h3>
+                                <p class="card-description">
+                                    Estudiante contratado por un Organismo Estatal para realizar un aprendizaje laboral
+                                    con finalidad de brindar ayuda económica.
+                                </p>
+                                <div class="card-details">
+                                    <span class="detail-item">
+                                        <i class="icon-user"></i>
+                                        Estudiante activo
+                                    </span>
+                                    <span class="detail-item">
+                                        <i class="icon-clock"></i>
+                                        Hasta 30h semanales
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="definicion-card pasante-card">
+                                <div class="card-icon">
+                                    <i class="icon-briefcase"></i>
+                                </div>
+                                <h3 class="card-title">Pasante</h3>
+                                <p class="card-description">
+                                    Egresado que desarrolla una primera experiencia laboral relacionada con los
+                                    objetivos educativos de la formación recibida.
+                                </p>
+                                <div class="card-details">
+                                    <span class="detail-item">
+                                        <i class="icon-diploma"></i>
+                                        Egresado
+                                    </span>
+                                    <span class="detail-item">
+                                        <i class="icon-clock"></i>
+                                        Hasta 40h semanales
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tabla Comparativa -->
+        <section class="comparativa-section">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <h2 class="section-title">
+                            <i class="icon-compare"></i>
+                            Comparativa Detallada
+                        </h2>
+
+                        <div class="tabla-comparativa-wrapper">
+                            <table class="tabla-comparativa">
+                                <thead>
+                                    <tr>
+                                        <th>Aspecto</th>
+                                        <th class="becario-column">
+                                            <i class="icon-graduation"></i>
+                                            Becario (estudiante)
+                                        </th>
+                                        <th class="pasante-column">
+                                            <i class="icon-briefcase"></i>
+                                            Pasante (egresado)
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="aspecto-cell">
+                                            <i class="icon-clock"></i>
+                                            Jornada
+                                        </td>
+                                        <td>Hasta 30 h/semana</td>
+                                        <td>Hasta 40 h/semana</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="aspecto-cell">
+                                            <i class="icon-calendar"></i>
+                                            Contrato
+                                        </td>
+                                        <td>Hasta 18 meses</td>
+                                        <td>Hasta 18 meses</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="aspecto-cell">
+                                            <i class="icon-money"></i>
+                                            Remuneración
+                                        </td>
+                                        <td>Art. 51 (Ley 18719)</td>
+                                        <td>Art. 51 (Ley 18719)</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="aspecto-cell">
+                                            <i class="icon-shield"></i>
+                                            Aportes
+                                        </td>
+                                        <td>FONASA + BPS</td>
+                                        <td>FONASA + BPS</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="aspecto-cell">
+                                            <i class="icon-gift"></i>
+                                            Beneficios sociales
+                                        </td>
+                                        <td class="no-benefit">
+                                            <i class="icon-x"></i>
+                                            No
+                                        </td>
+                                        <td class="no-benefit">
+                                            <i class="icon-x"></i>
+                                            No
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="nota-especial">
+                            <div class="nota-icon">
+                                <i class="icon-info"></i>
+                            </div>
+                            <div class="nota-content">
+                                <h4>Nota Especial - ANEP</h4>
+                                <p>En ANEP solo se contratan BECARIOS con 20 horas semanales por un período de hasta 18
+                                    meses y por excepción con 30 horas semanales (ej. parador de Pta. del Este)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Acordeón de Procedimientos -->
+        <section class="procedimientos-section">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+
+                        <section class="procedimientos-section">
+                            <div class="container">
+                                <div class="row justify-content-center">
+                                    <div class="col-lg-10">
+                                        <h2 class="section-title">
+                                            <i class="icon-process"></i>
+                                            Procedimientos y Gestión
+                                        </h2>
+                                        <div class="contenedor-acordeon siempre-visible">
+                                            <div class="acordeon" role="region"
+                                                aria-label="Información sobre procedimientos y gestión">
+
+                                                <!-- Sección 1: Solicitud de Becarios -->
+                                                <section>
+                                                    <h3>
+                                                        <button onclick='muestraOcultaAcordeon("proc-cont-01", this)'
+                                                            id="proc-btn-01" aria-controls="proc-cont-01"
+                                                            aria-expanded="false" class="titulo-acordeon">
+                                                            <span class="titulo-text">
+                                                                <i class="icon-form"></i>
+                                                                Cómo Solicitar Becarios en la DGETP
+                                                            </span>
+                                                        </button>
+                                                    </h3>
+
+                                                    <div class="bloque" id="proc-cont-01" aria-labelledby="proc-btn-01"
+                                                        role="region">
+                                                        <div class="contenido-acordeon">
+                                                            <p><strong>Información para el Centro Educativo/Dependencia
+                                                                    Institucional</strong></p>
+
+                                                            <h4>01. Formulario de Solicitud</h4>
+                                                            <p>Se completa en caso de necesitar nuevos cupos de
+                                                                becarios. Las renovaciones de becarios que cesan por
+                                                                finalización de contrato se tramitan directamente por la
+                                                                Sección de Pasantías.</p>
+
+                                                            <div class="boton-enlace-wrapper">
+                                                                <a href="https://www.utu.edu.uy/formularios-institucionales/"
+                                                                    class="boton-enlace NO" target="_blank"
+                                                                    rel="noopener noreferrer">
+                                                                    <i class="icon-external-link"></i>
+                                                                    Ver Formularios Institucionales
+                                                                </a>
+                                                            </div>
+
+                                                            <h4>02. Autorización</h4>
+                                                            <p>Si la DGETP autoriza el cupo, la Sección de Pasantías se
+                                                                comunicará al Centro Educativo o a la Dependencia y
+                                                                agregará el procedimiento a seguir.</p>
+
+                                                            <h5>Becarios de Servicios Generales</h5>
+                                                            <p>El llamado a aspirantes lo realiza el Centro
+                                                                Educativo/Dependencia.</p>
+
+                                                            <h5>Becarios Especializados</h5>
+                                                            <p>Será la Sección de Pasantías quien tramite la solicitud
+                                                                de llamados públicos con inscripción de aspirantes en la
+                                                                página web institucional. Esta Sección enviará a las
+                                                                dependencias, los nombres de los alumnos aspirantes
+                                                                ordenados por curso y promedio de escolaridad, para
+                                                                posibles entrevistas o realizar actos de elección de
+                                                                vacantes.</p>
+                                                        </div>
+                                                    </div>
+                                                </section>
+
+                                                <!-- Sección 2: Ingreso / Toma de Posesión -->
+                                                <section>
+                                                    <h3>
+                                                        <button onclick='muestraOcultaAcordeon("proc-cont-02", this)'
+                                                            id="proc-btn-02" aria-controls="proc-cont-02"
+                                                            aria-expanded="false" class="titulo-acordeon">
+                                                            <span class="titulo-text">
+                                                                <i class="icon-login"></i>
+                                                                Ingreso / Toma de Posesión
+                                                            </span>
+                                                        </button>
+                                                    </h3>
+
+                                                    <div class="bloque" id="proc-cont-02" aria-labelledby="proc-btn-02"
+                                                        role="region">
+                                                        <div class="contenido-acordeon">
+                                                            <p><strong>Información para el Centro Educativo/Dependencia
+                                                                    Institucional</strong></p>
+
+                                                            <div class="proceso-pasos">
+                                                                <div class="paso">
+                                                                    <div class="paso-numero">1</div>
+                                                                    <div class="paso-content">
+                                                                        <h4>Resolución de Designación</h4>
+                                                                        <p>El alumno podrá tomar posesión a partir de la
+                                                                            fecha que estipula la Resolución que lo
+                                                                            designa.</p>
+                                                                    </div>
+                                                                </div>
+
+                                                                <div class="paso">
+                                                                    <div class="paso-numero">2</div>
+                                                                    <div class="paso-content">
+                                                                        <h4>Documentación Obligatoria</h4>
+                                                                        <ul>
+                                                                            <li>TOMA DE POSESIÓN</li>
+                                                                            <li>Fotocopia de la Cédula de Identidad</li>
+                                                                            <li>Permiso del menor (si corresponde)</li>
+                                                                            <li>Credencial cívica</li>
+                                                                        </ul>
+                                                                    </div>
+                                                                </div>
+
+                                                                <div class="paso">
+                                                                    <div class="paso-numero">3</div>
+                                                                    <div class="paso-content">
+                                                                        <h4>Envío a Sección de Pasantías</h4>
+                                                                        <p>La dependencia deberá enviar toda la
+                                                                            documentación a la Sección de Pasantías.</p>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+
+                                                            <div class="alerta-importante">
+                                                                <i class="icon-warning"></i>
+                                                                <strong>Importante:</strong> NO se le dará al alumno
+                                                                ninguna beca sin esta documentación o con documentación
+                                                                vencida.
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </section>
+
+                                                <!-- Sección 3: Renuncia o Cese de Becas -->
+                                                <section>
+                                                    <h3>
+                                                        <button onclick='muestraOcultaAcordeon("proc-cont-03", this)'
+                                                            id="proc-btn-03" aria-controls="proc-cont-03"
+                                                            aria-expanded="false" class="titulo-acordeon">
+                                                            <span class="titulo-text">
+                                                                <i class="icon-exit"></i>
+                                                                Renuncia o Cese de Becas
+                                                            </span>
+                                                        </button>
+                                                    </h3>
+
+                                                    <div class="bloque" id="proc-cont-03" aria-labelledby="proc-btn-03"
+                                                        role="region">
+                                                        <div class="contenido-acordeon">
+                                                            <p><strong>Información para el Centro Educativo/Dependencia
+                                                                    Institucional</strong></p>
+
+                                                            <div class="tipos-cese">
+                                                                <div class="tipo-cese renuncia">
+                                                                    <div class="tipo-header">
+                                                                        <i class="icon-edit"></i>
+                                                                        <h4>01. Renuncia Voluntaria</h4>
+                                                                    </div>
+                                                                    <div class="proceso-lista">
+                                                                        <ol>
+                                                                            <li>El becario presenta nota a su jefe
+                                                                                inmediato superior aclarando la fecha de
+                                                                                renuncia</li>
+                                                                            <li>En máximo 48 horas, el Centro Educativo
+                                                                                tramita la renuncia a la Sección de
+                                                                                Pasantías</li>
+                                                                            <li>Pasantías envía el trámite a Legajos
+                                                                                para cálculo de licencia generada</li>
+                                                                            <li>Legajos se comunica a FONASA y envía al
+                                                                                Programa Financiero Contable</li>
+                                                                            <li>Financiero Contable devuelve a Pasantías
+                                                                                para archivo y actualización de sistemas
+                                                                            </li>
+                                                                        </ol>
+                                                                    </div>
+                                                                </div>
+
+                                                                <div class="tipo-cese articulos">
+                                                                    <div class="tipo-header">
+                                                                        <i class="icon-warning"></i>
+                                                                        <h4>02. Cese por Artículos</h4>
+                                                                    </div>
+                                                                    <p>El becario que no cumpla con lo estipulado en el
+                                                                        Reglamento se le podrá solicitar el cese de la
+                                                                        beca.</p>
+
+                                                                    <h5>Causales:</h5>
+                                                                    <ul>
+                                                                        <li>5 o más inasistencias</li>
+                                                                        <li>Evaluaciones semestrales inferiores al 50%
+                                                                        </li>
+                                                                    </ul>
+
+                                                                    <h5>Procedimiento:</h5>
+                                                                    <ol>
+                                                                        <li>Notificar al alumno por escrito sobre la
+                                                                            solicitud de baja</li>
+                                                                        <li>Solicitar cese a la Sección de Pasantías
+                                                                        </li>
+                                                                        <li>Pasantías tramita hacia la DGETP sugiriendo
+                                                                            la baja</li>
+                                                                        <li>DGETP da la baja por RESOLUCIÓN</li>
+                                                                    </ol>
+                                                                </div>
+                                                            </div>
+
+                                                            <div class="nota-final">
+                                                                <p><strong>Para todos los casos:</strong> La Sección
+                                                                    Pasantías tramitará paralelamente la solicitud de
+                                                                    autorización para cubrir la/s vacante/s.</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </section>
+
+                                                <!-- Sección 4: Evaluación Semestral -->
+                                                <section>
+                                                    <h3>
+                                                        <button onclick='muestraOcultaAcordeon("proc-cont-04", this)'
+                                                            id="proc-btn-04" aria-controls="proc-cont-04"
+                                                            aria-expanded="false" class="titulo-acordeon">
+                                                            <span class="titulo-text">
+                                                                <i class="icon-check"></i>
+                                                                Evaluación Semestral
+                                                            </span>
+                                                        </button>
+                                                    </h3>
+
+                                                    <div class="bloque" id="proc-cont-04" aria-labelledby="proc-btn-04"
+                                                        role="region">
+                                                        <div class="contenido-acordeon">
+                                                            <p><strong>Becarios ya designados por Resolución de la
+                                                                    DGETP</strong></p>
+                                                            <p><em>Información para Centro Educativo/Dependencia
+                                                                    Institucional</em></p>
+
+                                                            <div class="evaluacion-info">
+                                                                <div class="evaluacion-card">
+                                                                    <div class="card-icon">
+                                                                        <i class="icon-calendar"></i>
+                                                                    </div>
+                                                                    <div class="card-content">
+                                                                        <h4>Periodicidad</h4>
+                                                                        <p>Los BECARIOS deberán ser evaluados
+                                                                            semestralmente.</p>
+                                                                    </div>
+                                                                </div>
+
+                                                                <div class="evaluacion-card">
+                                                                    <div class="card-icon">
+                                                                        <i class="icon-document"></i>
+                                                                    </div>
+                                                                    <div class="card-content">
+                                                                        <h4>Formulario</h4>
+                                                                        <p>El formulario de Evaluación Semestral se
+                                                                            deberá enviar a la Sección de Pasantías del
+                                                                            Programa de Gestión de Recursos Humanos.</p>
+                                                                    </div>
+                                                                </div>
+
+                                                                <div class="evaluacion-card">
+                                                                    <div class="card-icon">
+                                                                        <i class="icon-signature"></i>
+                                                                    </div>
+                                                                    <div class="card-content">
+                                                                        <h4>Firmas Requeridas</h4>
+                                                                        <p>Debe estar firmado por la Dirección y contar
+                                                                            con la firma de notificación del Becario.
+                                                                        </p>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </section>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Contacto y Enlaces -->
+                        <section class="contacto-section">
+                            <div class="container">
+                                <div class="row justify-content-center">
+                                    <div class="col-lg-8">
+                                        <div class="contacto-card">
+                                            <div class="contacto-header">
+                                                <i class="icon-contact"></i>
+                                                <h2>Contacto - Sección Pasantías</h2>
+                                            </div>
+                                            <div class="contacto-content">
+                                                <p>Para consultas específicas sobre becas y pasantías laborales,
+                                                    comunícate con:</p>
+                                                <div class="contacto-info">
+                                                    <div class="info-item">
+                                                        <i class="icon-department"></i>
+                                                        <span>Programa de Gestión de Recursos Humanos</span>
+                                                    </div>
+                                                    <div class="info-item">
+                                                        <i class="icon-section"></i>
+                                                        <span>Sección Pasantías</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="contacto-actions">
+                                                <a href="https://www.utu.edu.uy/formularios-institucionales/"
+                                                    class="boton-contacto primario" target="_blank"
+                                                    rel="noopener noreferrer">
+                                                    <i class="icon-form"></i>
+                                                    Formularios Institucionales
+                                                </a>
+                                                <a href="https://www.utu.edu.uy/normativas/"
+                                                    class="boton-contacto secundario" target="_blank"
+                                                    rel="noopener noreferrer">
+                                                    <i class="icon-law"></i>
+                                                    Ver Normativas
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <!-- JavaScript Principal -->
+    <script src="js/header.js"></script>
+    <script src="js/footer.js"></script>
+    <script src="js/preloader.js"></script>
+    <script src="js/themeToggle.js"></script>
+    <script src="js/main.js"></script>
+    <script src="./js/errores.js"></script>
+    <script src="./js/acordeon.js"></script>
+
+    <!-- JavaScript Específico -->
+    <script src="./js/pasantias-becas-laborales.js"></script>
+</body>
+
+</html>

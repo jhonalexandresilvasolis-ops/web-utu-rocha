@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="claro">
+
+<head>
+
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-K6FZK27B');</script>
+    <!-- End Google Tag Manager -->
+    <link rel="stylesheet" href="./css/acordeon.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Descubre la oferta educativa de la Escuela Técnica UTU Rocha. Cursos de Media Básica, Media Superior y Terciarios en diferentes horarios.">
+    <meta name="keywords"
+        content="UTU Rocha, cursos, formación profesional, bachillerato tecnológico, Educación terciaria, horarios, Rocha">
+    <meta name="author" content="UTU Rocha">
+    <meta name="robots" content="index, follow">
+    <!-- PRIMER SCRIPT: Compatibilidad -->
+    <script src="js/core-utils.js" defer></script>
+    <script src="js/animations-core.js" defer></script>
+    <script src="js/visual-effects.js" defer></script>
+    <script src="js/particle-system.js" defer></script>
+    <script src="./js/compatibilidad-navegadores.js"></script>
+
+    <link rel="icon" href="./img/icono.ico" type="image/x-icon">
+    <title>Nuestros Cursos - UTU Rocha</title>
+
+    <link rel="stylesheet" href="./css/generales.css">
+    <link rel="stylesheet" href="./css/barra-de-buscada.css">
+    <link rel="stylesheet" href="./css/sidebar-navigation.css">
+    <link rel="stylesheet" href="./css/botones.css">
+    <link rel="stylesheet" href="./css/boton-tema.css">
+    <link rel="stylesheet" href="./css/pantalla-de-carga.css">
+    <link rel="stylesheet" href="./css/redes-sociales.css">
+    <link rel="stylesheet" href="./css/cursos.css">
+
+    <link rel="stylesheet" href="./css/responsive.css">
+    <link rel="stylesheet" href="./css/accesibilidad.css">
+    <link rel="stylesheet" href="./css/colores-temas.css">
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K6FZK27B" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <div id="preloader-placeholder"></div>
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+    <div id="header-placeholder"></div>
+    <div id="theme-toggle-placeholder"></div>
+    <div id="arrow-button-placeholder"></div>
+
+    <main id="main-content">
+        <h1 class="page-title" tabindex="0">Nuestra Oferta Educativa</h1>
+        <p class="intro-text" tabindex="0">Explora las diferentes propuestas educativas que ofrecemos en la UTU Rocha,
+            organizadas por nivel y horario. Utiliza los filtros para encontrar el curso que mejor se adapte a ti.</p>
+
+        <nav class="course-filter-nav">
+            <h2 class="sr-only">Filtrar Cursos por Horario</h2>
+            <div class="filter-buttons" role="radiogroup" aria-label="Filtrar cursos por horario">
+                <button id="filter-all" class="filter-btn" role="radio" aria-checked="true" aria-controls="course-list">
+                    Todos
+                </button>
+                <button id="filter-morning" class="filter-btn" role="radio" aria-checked="false"
+                    aria-controls="course-list">
+                    Matutino
+                </button>
+                <button id="filter-afternoon" class="filter-btn" role="radio" aria-checked="false"
+                    aria-controls="course-list">
+                    Vespertino
+                </button>
+                <button id="filter-night" class="filter-btn" role="radio" aria-checked="false"
+                    aria-controls="course-list">
+                    Nocturno
+                </button>
+            </div>
+        </nav>
+
+        <nav class="course-filter-nav">
+            <h2 class="sr-only">Filtrar Cursos por Duración</h2>
+            <div class="filter-buttons" role="radiogroup" aria-label="Filtrar cursos por duración">
+                <button id="filter-all-duration" class="filter-btn" role="radio" aria-checked="true"
+                    aria-controls="course-list">
+                    Todos
+                </button>
+                <button id="filter-1-year" class="filter-btn" role="radio" aria-checked="false"
+                    aria-controls="course-list" data-duracion-value="1-ano">
+                    1 año
+                </button>
+                <button id="filter-2-years" class="filter-btn" role="radio" aria-checked="false"
+                    aria-controls="course-list" data-duracion-value="2-anos">
+                    2 años
+                </button>
+                <button id="filter-3-years" class="filter-btn" role="radio" aria-checked="false"
+                    aria-controls="course-list" data-duracion-value="3-anos">
+                    3 años
+                </button>
+                <button id="filter-4-years" class="filter-btn" role="radio" aria-checked="false"
+                    aria-controls="course-list" data-duracion-value="4-anos">
+                    4 años
+                </button>
+            </div>
+        </nav>
+
+        <section id="course-list" class="course-section" aria-label="Listado de cursos" aria-live="polite">
+
+            <div class="course-group">
+                <h2 class="level-heading" tabindex="0">Educación Media Básica</h2>
+                <div class="course-grid">
+                    <div class="curso-card" data-course-id="ebi" data-horario="matutino" data-duracion="3-anos"
+                        data-ano="1,2,3">
+                        <img src="./img/Ebi.webp" alt="Aula de clase con alumnos y docentes de espaldas."
+                            loading="lazy" />
+                        <div class="card-info">
+                            <h3>E.B.I - Educación Básica Integrada</h3>
+                            <p>Ciclo de 3 años con perfil tecnológico, talleres optativos y uso de kits de robótica y PC
+                                en el Aula Ceibal. Algunos grupos de 9° año son vespertinos.</p>
+                            <span class="nivel">Educación Media Básica</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                    <div class="curso-card" data-course-id="rumbo" data-horario="nocturno" data-duracion="1-ano"
+                        data-ano="1">
+                        <img src="./img/rumbo.webp"
+                            alt="Jóvenes adultos estudiando en un entorno nocturno con iluminación de estudio."
+                            loading="lazy" />
+                        <div class="card-info">
+                            <h3>Rumbo</h3>
+                            <p>Programa de 1 año para mayores de 18 años, estructurado en 3 módulos, enfocado en
+                                acreditar el ciclo básico.</p>
+                            <span class="nivel">Educación Media Básica</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                    <div class="curso-card" data-course-id="fpb-audiovisual" data-horario="vespertino"
+                        data-duracion="2-anos" data-ano="1,2">
+                        <img src="./img/audiovisual.webp"
+                            alt="Estudiante en un taller de edición de video con audífonos y pantalla."
+                            loading="lazy" />
+                        <div class="card-info">
+                            <h3>F.P.B - Audiovisual</h3>
+                            <p>Formación orientada a jóvenes de 14 a 21 años. Ofrece una base profesional en el área
+                                audiovisual para egresados de primaria.</p>
+                            <span class="nivel">Educación Media Básica</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                    <div class="curso-card" data-course-id="fpb-robotica" data-horario="vespertino"
+                        data-duracion="2-anos" data-ano="1,2">
+                        <img src="./img/robotica.webp" alt="Alumno programando un robot con kit de robótica."
+                            loading="lazy" />
+                        <div class="card-info">
+                            <h3>F.P.B - Robótica</h3>
+                            <p>Formación profesional básica que enseña los fundamentos de la robótica. Ideal para
+                                jóvenes con trayectorias educativas discontinuas.</p>
+                            <span class="nivel">Educación Media Básica</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="course-group">
+                <h2 class="level-heading" tabindex="0">Educación Media Superior</h2>
+                <div class="course-grid">
+                    <div class="curso-card" data-course-id="btp-gastronomia" data-horario="vespertino,nocturno"
+                        data-duracion="3-anos" data-ano="1,2,3">
+                        <img src="./img/Gastronomia_2.webp"
+                            alt="Joven con delantal de cocina, decorando un plato de comida." loading="lazy" />
+                        <div class="card-info">
+                            <h3>B.T.P - Gastronomía</h3>
+                            <p>Bachillerato de 3 años que forma profesionales en el área de cocina. 1° año: Gastronomía,
+                                2° y 3° año: Cocina.</p>
+                            <span class="nivel">Educación Media Superior</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                    <div class="curso-card" data-course-id="btp-construccion" data-horario="nocturno,matutino"
+                        data-duracion="3-anos" data-ano="1,2,3">
+                        <img src="./img/construccion.webp"
+                            alt="Vista de un plano arquitectónico con herramientas de construcción y casco de seguridad."
+                            loading="lazy" />
+                        <div class="card-info">
+                            <h3>B.T.P - Construcción</h3>
+                            <p>Bachillerato Técnico en Edificaciones y Obra Civil. Se enfoca en la teoría y práctica de
+                                la construcción.</p>
+                            <span class="nivel">Educación Media Superior</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                    <div class="curso-card" data-course-id="btp-carpinteria" data-horario="vespertino,nocturno"
+                        data-duracion="3-anos" data-ano="1,2,3">
+                        <img src="./img/carpinteria.webp"
+                            alt="Herramientas de carpintería y trozos de madera en un taller." loading="lazy" />
+                        <div class="card-info">
+                            <h3>B.T.P - Carpintería</h3>
+                            <p>Formación técnica especializada en la construcción de viviendas, estructuras y aberturas
+                                en madera.</p>
+                            <span class="nivel">Educación Media Superior</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                    <div class="curso-card" data-course-id="btp-estetica" data-horario="matutino,nocturno,vespertino"
+                        data-duracion="3-anos" data-ano="1,2,3">
+                        <img src="./img/Estetica_personal_2.webp"
+                            alt="Esteticista aplicando un tratamiento facial a una clienta." loading="lazy" />
+                        <div class="card-info">
+                            <h3>B.T.P - Estética Personal</h3>
+                            <p>Bachillerato enfocado en las técnicas de estética de salón. 1° año: Educación Personal,
+                                2° año: Estética de Salón.</p>
+                            <span class="nivel">Educación Media Superior</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                    <div class="curso-card" data-course-id="btp-climatizacion" data-horario="nocturno"
+                        data-duracion="3-anos" data-ano="1,2,3">
+                        <img src="./img/Sistemas_de_climatización.webp"
+                            alt="Esquema técnico de un sistema de aire acondicionado y climatización." loading="lazy" />
+                        <div class="card-info">
+                            <h3>B.T.P - Sistemas de Climatización</h3>
+                            <p>Bachillerato para quienes desean especializarse en la instalación y mantenimiento de
+                                sistemas de refrigeración y aire acondicionado.</p>
+                            <span class="nivel">Educación Media Superior</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                    <div class="curso-card" data-course-id="btp-automotores" data-horario="nocturno"
+                        data-duracion="3-anos" data-ano="1,2,3">
+                        <img src="./img/Automotores.webp"
+                            alt="Mecánico automotriz revisando el motor de un coche en un taller." loading="lazy" />
+                        <div class="card-info">
+                            <h3>B.T.P - Automotores</h3>
+                            <p>Programa que capacita en la reparación y mantenimiento de vehículos automotores, con un
+                                perfil de egreso técnico y práctico.</p>
+                            <span class="nivel">Educación Media Superior</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                    <div class="curso-card" data-course-id="btp-comercio" data-horario="nocturno" data-duracion="3-anos"
+                        data-ano="1,2,3">
+                        <img src="./img/Comercio_y_logistica_2.webp"
+                            alt="Persona joven usando un lector de código de barras en un mostrador." loading="lazy" />
+                        <div class="card-info">
+                            <h3>B.T.P - Comercio y Logística</h3>
+                            <p>Bachillerato técnico enfocado en la gestión de comercio, ventas y los principios de la
+                                logística empresarial.</p>
+                            <span class="nivel">Educación Media Superior</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                    <div class="curso-card" data-course-id="bt-administracion" data-horario="matutino"
+                        data-duracion="3-anos" data-ano="1,2,3">
+                        <img src="./img/administracion_bt.webp"
+                            alt="Estudiantes trabajando en computadoras en una clase de informática." loading="lazy" />
+                        <div class="card-info">
+                            <h3>B.T - Administración</h3>
+                            <p>Bachillerato tecnológico que prepara al estudiante en el área de gestión y administración
+                                de empresas.</p>
+                            <span class="nivel">Educación Media Superior</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                    <div class="curso-card" data-course-id="bt-musica" data-horario="vespertino" data-duracion="3-anos"
+                        data-ano="1,2,3">
+                        <img src="./img/musica.webp"
+                            alt="Jóvenes en un aula de música tocando instrumentos como guitarras y teclados."
+                            loading="lazy" />
+                        <div class="card-info">
+                            <h3>B.T - Música</h3>
+                            <p>Bachillerato con orientación en música que abarca composición y producción musical,
+                                preparando al estudiante para estudios superiores en el área.</p>
+                            <span class="nivel">Educación Media Superior</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                    <div class="curso-card" data-course-id="bt-deporte" data-horario="matutino,vespertino"
+                        data-duracion="3-anos" data-ano="1,2,3">
+                        <img src="./img/deporte_y_recreacion_2.webp"
+                            alt="Estudiantes jugando al voleibol en el patio de la escuela." loading="lazy" />
+                        <div class="card-info">
+                            <h3>B.T - Deporte y Recreación</h3>
+                            <p>Bachillerato con orientación en deporte, educación física y recreación, ideal para
+                                quienes buscan una carrera en estas áreas.</p>
+                            <span class="nivel">Educación Media Superior</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                    <div class="curso-card" data-course-id="bt-informatica" data-horario="matutino,nocturno"
+                        data-duracion="3-anos" data-ano="1,2,3">
+                        <img src="./img/tecnologias_de_la_informacion.webp"
+                            alt="Estudiantes programando en computadoras modernas en un laboratorio de informática."
+                            loading="lazy" />
+                        <div class="card-info">
+                            <h3>B.T - Tecnologías de la Información</h3>
+                            <p>Bachillerato tecnológico especializado en desarrollo de software, programación y gestión
+                                de sistemas informáticos.</p>
+                            <span class="nivel">Educación Media Superior</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                    <div class="curso-card" data-course-id="bt-mecanica" data-horario="nocturno" data-duracion="3-anos"
+                        data-ano="1,2,3">
+                        <img src="./img/sistemas_mecanicos_automatizados.webp"
+                            alt="Estudiantes trabajando con maquinaria automatizada en un taller industrial."
+                            loading="lazy" />
+                        <div class="card-info">
+                            <h3>B.T - Sistemas Mecánicos Automatizados</h3>
+                            <p>Bachillerato tecnológico que forma técnicos en el diseño, instalación y mantenimiento de
+                                sistemas mecánicos automatizados.</p>
+                            <span class="nivel">Educación Media Superior</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                    <div class="curso-card" data-course-id="btp-electricidad" data-horario="nocturno"
+                        data-duracion="3-anos" data-ano="1,2,3">
+                        <img src="./img/instalaciones_electricas.webp"
+                            alt="Técnico electricista trabajando en un panel eléctrico con herramientas especializadas."
+                            loading="lazy" />
+                        <div class="card-info">
+                            <h3>B.T.P - Instalaciones Eléctricas</h3>
+                            <p>Bachillerato técnico profesional que capacita en el diseño, instalación y mantenimiento
+                                de sistemas eléctricos residenciales e industriales.</p>
+                            <span class="nivel">Educación Media Superior</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="course-group">
+                <h2 class="level-heading" tabindex="0">Educación Terciaria</h2>
+                <div class="course-grid">
+                    <div class="curso-card" data-course-id="ctt-gestion-humana" data-horario="nocturno"
+                        data-duracion="4-anos" data-ano="1,2,3,4">
+                        <img src="./img/Gestion_humana.webp"
+                            alt="Joven profesional en una reunión de negocios con un grupo de colegas."
+                            loading="lazy" />
+                        <div class="card-info">
+                            <h3>CTT - Gestión Humana</h3>
+                            <p>Curso técnico terciario que capacita a los estudiantes en la gestión de personal,
+                                procesos de selección y desarrollo organizacional.</p>
+                            <span class="nivel">Educación Terciaria</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                    <div class="curso-card" data-course-id="tecnologo-turismo" data-horario="nocturno"
+                        data-duracion="2-anos" data-ano="1,2">
+                        <img src="./img/turismo_2.webp" alt="Un grupo de turistas caminando por un sendero con un guía."
+                            loading="lazy" />
+                        <div class="card-info">
+                            <h3>Tecnólogo en Itinerarios Turísticos</h3>
+                            <p>Carrera terciaria que forma profesionales en el diseño de itinerario turístico
+                                sostenible, enfocada en el patrimonio local.</p>
+                            <span class="nivel">Educación Terciaria</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                    <div class="curso-card" data-course-id="ctt-administracion" data-horario="nocturno"
+                        data-duracion="4-anos" data-ano="1,2,3,4">
+                        <img src="./img/administracion_de_empresas.webp"
+                            alt="Seis profesionales diversos reunidos alrededor de una mesa redonda blanca, discutiendo gráficos y datos de negocios presentados en una laptop y documentos."
+                            loading="lazy" />
+                        <div class="card-info">
+                            <h3>CTT - Administración</h3>
+                            <p>Curso técnico terciario que forma profesionales en administración de empresas,
+                                planificación estratégica y gestión organizacional.</p>
+                            <span class="nivel">Educación Terciaria</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                    <div class="curso-card" data-course-id="ctt-recreacion" data-horario="nocturno"
+                        data-duracion="4-anos" data-ano="1,2,3,4">
+                        <img src="./img/recreacion.webp"
+                            alt="Grupo de jóvenes participando en actividades recreativas al aire libre con instructor."
+                            loading="lazy" />
+                        <div class="card-info">
+                            <h3>CTT - Recreación</h3>
+                            <p>Curso técnico terciario que forma profesionales en el diseño y coordinación de programas
+                                recreativos y de tiempo libre.</p>
+                            <span class="nivel">Educación Terciaria</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                    <div class="curso-card" data-course-id="ctt-deportes-nauticos" data-horario="vespertino"
+                        data-duracion="4-anos" data-ano="1,2,3,4">
+                        <img src="./img/deportes_nauticos.webp"
+                            alt="Instructor de deportes náuticos enseñando técnicas de navegación a estudiantes en un lago."
+                            loading="lazy" />
+                        <div class="card-info">
+                            <h3>CTT - Deportes Náuticos</h3>
+                            <p>Curso técnico terciario especializado en la enseñanza y coordinación de actividades
+                                deportivas acuáticas y náuticas.</p>
+                            <span class="nivel">Educación Terciaria</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                    <div class="curso-card" data-course-id="ctt-rematador" data-horario="nocturno"
+                        data-duracion="2-anos" data-ano="1,2">
+                        <img src="./img/rematador.webp"
+                            alt="Profesional rematador dirigiendo una subasta con martillo y documentos en mano."
+                            loading="lazy" />
+                        <div class="card-info">
+                            <h3>CTT - Rematador</h3>
+                            <p>Curso técnico terciario que forma profesionales habilitados para conducir remates y
+                                subastas públicas.</p>
+                            <span class="nivel">Educación Terciaria</span>
+                            <span class="year-info" style="display: none;"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="./js/cargarComponentes.js"></script>
+    <script src="./js/filtroCursos.js"></script>
+    <script src="./js/muestraOcultaElementos.js"></script>
+    <script src="./js/errores.js"></script>
+</body>
+<script src="./js/acordeon.js"></script>
+<script src="./js/sidebar-navigation.js"></script>
+
+</html>
